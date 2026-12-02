@@ -273,17 +273,6 @@ export default function HomePage() {
 
       {/* Main Open Canvas */}
       <main className="mx-auto w-full max-w-6xl flex-1 px-6 py-2 sm:py-4">
-        {aiAvailable === false && !evaluation && (
-          <div
-            role="status"
-            className="mb-3 rounded-xl border border-dashed border-[#D97706]/60 bg-[#E9C46A]/20 px-4 py-2.5 text-xs text-[#1F2937] no-print"
-          >
-            <strong className="font-bold text-[#92400E]">
-              Funcionalidad con IA no disponible:{" "}
-            </strong>
-            El módulo de inteligencia artificial está bloqueado porque no tiene una clave de acceso configurada. Puede continuar usando la evaluación vocacional local.
-          </div>
-        )}
         {!evaluation || !activeProfile || !explanation ? (
           <GuidedChat
             cities={cities}
