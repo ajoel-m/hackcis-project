@@ -1,0 +1,30 @@
+[
+  {
+    "id": "B01",
+    "nombre": "Beca 18",
+    "entidad": "PRONABEC",
+    "tipo": "Beca integral",
+    "url": "https://www.pronabec.gob.pe/Beca-18/"
+  },
+  {
+    "id": "B02",
+    "nombre": "Beca Perú",
+    "entidad": "PRONABEC y entidades cooperantes",
+    "tipo": "Becas financiadas por instituciones cooperantes",
+    "url": "https://www.pronabec.gob.pe/beca-peru/"
+  },
+  {
+    "id": "B03",
+    "nombre": "Beca Permanencia",
+    "entidad": "PRONABEC",
+    "tipo": "Apoyo para continuidad de estudios universitarios",
+    "url": "https://www.pronabec.gob.pe/beca-permanencia/"
+  },
+  {
+    "id": "B04",
+    "nombre": "Becas BCP",
+    "entidad": "Fundación y entidades del programa",
+    "tipo": "Becas y oportunidades de formación según programa",
+    "url": "https://www.viabcp.com/becasbcp"
+  }
+]

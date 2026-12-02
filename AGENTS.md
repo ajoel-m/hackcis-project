@@ -1,0 +1,1 @@
+1. Escribir solo en español peruano formal, sin voseo

@@ -1,0 +1,267 @@
+"use client";
+
+import { useMemo, useRef, useState } from "react";
+import { X } from "lucide-react";
+import carrerasData from "@/data/carreras_maestro.json";
+import institucionesData from "@/data/instituciones_region.json";
+import perfilesData from "@/data/perfiles_prueba.json";
+import { evaluateProfile } from "@/lib/scoring";
+import {
+  buildFallbackExplanation,
+  type ExplainedResult,
+} from "@/lib/explanations";
+import type {
+  Career,
+  EvaluationResult,
+  Institution,
+  StudentProfile,
+} from "@/lib/types";
+import { BrandIsotype } from "@/components/HandDrawnAssets";
+import { GuidedChat } from "@/components/GuidedChat";
+import { ResultsView } from "@/components/ResultsView";
+import { MinigameDialog } from "@/components/MinigameDialog";
+import { VoiceToggle, speakShort } from "@/components/VoiceControls";
+import { RocketTransition } from "@/components/RocketTransition";
+
+const carreras = carrerasData as Career[];
+const instituciones = institucionesData as Institution[];
+const perfilesDemo = perfilesData as StudentProfile[];
+
+export default function HomePage() {
+  const [voiceEnabled, setVoiceEnabled] = useState(false);
+  const [viewMode, setViewMode] = useState<"estudiante" | "familia">("estudiante");
+  const [activeProfile, setActiveProfile] = useState<StudentProfile | null>(null);
+  const [evaluation, setEvaluation] = useState<EvaluationResult | null>(null);
+  const [explanation, setExplanation] = useState<ExplainedResult | null>(null);
+  const [loading, setLoading] = useState(false);
+  const [minigameCareer, setMinigameCareer] = useState<Career | null>(null);
+  const juryDialogRef = useRef<HTMLDialogElement>(null);
+
+  const cities = useMemo(
+    () => Array.from(new Set(instituciones.map((i) => i.ciudad))).sort(),
+    []
+  );
+
+  const runEvaluation = async (profile: StudentProfile) => {
+    setLoading(true);
+
+    const evalRes = evaluateProfile(profile, carreras, instituciones);
+    const fallback = buildFallbackExplanation(profile, evalRes);
+
+    const minDelay = new Promise((resolve) => setTimeout(resolve, 1750));
+    let finalExplanation = fallback;
+
+    try {
+      const [res] = await Promise.all([
+        fetch("/api/chat", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ profile, evaluation: evalRes }),
+        }),
+        minDelay,
+      ]);
+      if (res.ok) {
+        finalExplanation = (await res.json()) as ExplainedResult;
+      }
+    } catch {
+      await minDelay;
+    }
+
+    setActiveProfile(profile);
+    setEvaluation(evalRes);
+    setExplanation(finalExplanation);
+    speakShort(finalExplanation.empathyMessage, voiceEnabled);
+    setLoading(false);
+  };
+
+  const handleSelectDemo = (profileId: string) => {
+    const found = perfilesDemo.find((p) => p.id === profileId);
+    if (found) {
+      juryDialogRef.current?.close();
+      void runEvaluation(found);
+    }
+  };
+
+  const handleSelectAffine = (careerId: string) => {
+    const found = carreras.find((c) => c.id === careerId);
+    if (found) {
+      setMinigameCareer(found);
+    }
+  };
+
+  const handleReset = () => {
+    setActiveProfile(null);
+    setEvaluation(null);
+    setExplanation(null);
+  };
+
+  return (
+    <div className="min-h-screen flex flex-col">
+      <RocketTransition active={loading} />
+      {/* Uncluttered Header: Left Isotype | Center Student/Family Switch | Right Quiet Jury Mode */}
+      <header className="w-full px-6 py-5 no-print">
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4">
+          <button
+            type="button"
+            onClick={handleReset}
+            className="inline-flex items-center gap-2.5 text-left"
+          >
+            <BrandIsotype />
+            <span className="font-editorial text-lg font-bold text-[#1F2937]">
+              Ruta Vocacional
+            </span>
+          </button>
+
+          {/* Center Informal Sliding Switch */}
+          <div
+            role="group"
+            aria-label="Modo de lectura"
+            className="inline-flex items-center rounded-full border border-[#CBD5E1] bg-white/70 p-1 text-xs font-semibold"
+          >
+            <button
+              type="button"
+              onClick={() => setViewMode("estudiante")}
+              className={`rounded-full px-4 py-1.5 transition-colors ${
+                viewMode === "estudiante"
+                  ? "bg-[#2A9D8F] text-white"
+                  : "text-[#52606D] hover:text-[#1F2937]"
+              }`}
+            >
+              Estudiante
+            </button>
+            <button
+              type="button"
+              onClick={() => setViewMode("familia")}
+              className={`rounded-full px-4 py-1.5 transition-colors ${
+                viewMode === "familia"
+                  ? "bg-[#1E40AF] text-white"
+                  : "text-[#52606D] hover:text-[#1F2937]"
+              }`}
+            >
+              Familia
+            </button>
+          </div>
+
+          {/* Right Quiet Controls */}
+          <div className="flex items-center gap-4">
+            <VoiceToggle
+              enabled={voiceEnabled}
+              onToggle={() => setVoiceEnabled((v) => !v)}
+            />
+            <button
+              type="button"
+              onClick={() => juryDialogRef.current?.showModal()}
+              className="text-[11px] font-medium text-[#94A3B8] hover:text-[#1F2937] transition-colors"
+            >
+              Modo jurado
+            </button>
+          </div>
+        </div>
+      </header>
+
+      {/* Main Open Canvas */}
+      <main className="mx-auto w-full max-w-6xl flex-1 px-6 py-4 sm:py-8">
+        {!evaluation || !activeProfile || !explanation ? (
+          <GuidedChat
+            cities={cities}
+            voiceEnabled={voiceEnabled}
+            onComplete={(profile) => void runEvaluation(profile)}
+          />
+        ) : (
+          <div className="space-y-4">
+            {loading && (
+              <p className="text-xs text-[#52606D] animate-pulse no-print">
+                Ajustando recomendaciones...
+              </p>
+            )}
+            <ResultsView
+              profile={activeProfile}
+              evaluation={evaluation}
+              explanation={explanation}
+              viewMode={viewMode}
+              voiceEnabled={voiceEnabled}
+              onReset={handleReset}
+              onPlayMinigame={(c) => setMinigameCareer(c)}
+              onSelectAffine={handleSelectAffine}
+            />
+          </div>
+        )}
+      </main>
+
+      {/* Quiet Technical Dialog for Jury / Observability */}
+      <dialog
+        ref={juryDialogRef}
+        aria-labelledby="jury-dialog-title"
+        onCancel={(e) => {
+          e.preventDefault();
+          juryDialogRef.current?.close();
+        }}
+        className="m-auto w-[92vw] max-w-2xl rounded-xl border border-[#CBD5E1] bg-[#FAF7F2] p-6 text-[#1F2937] shadow-xl"
+      >
+        <div className="flex items-center justify-between border-b border-dashed border-[#CBD5E1] pb-3 mb-4">
+          <h1 id="jury-dialog-title" className="font-editorial text-lg font-bold">
+            Modo jurado · Perfiles ficticios y Observabilidad
+          </h1>
+          <button
+            type="button"
+            onClick={() => juryDialogRef.current?.close()}
+            aria-label="Cerrar modo jurado"
+            className="p-1 text-[#52606D] hover:text-[#1F2937]"
+          >
+            <X className="w-5 h-5" />
+          </button>
+        </div>
+
+        <div className="space-y-5 text-xs">
+          <div>
+            <p className="font-semibold text-[#52606D] mb-2">
+              Cargar cualquiera de los 10 perfiles de prueba (sin datos reales de menores):
+            </p>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              {perfilesDemo.map((p) => (
+                <button
+                  key={p.id}
+                  type="button"
+                  onClick={() => handleSelectDemo(p.id)}
+                  className="text-left rounded-lg border border-[#CBD5E1] bg-white px-3 py-2 hover:border-[#1E40AF]"
+                >
+                  <span className="font-bold text-[#1E40AF]">{p.id}</span> ·{" "}
+                  <strong>{p.ciudad}</strong> (S/ {p.presupuesto_mensual_soles})
+                  <span className="block text-[11px] text-[#52606D] truncate">
+                    {p.intereses.join(", ")} — {p.preocupacion}
+                  </span>
+                </button>
+              ))}
+            </div>
+          </div>
+
+          {evaluation && explanation && (
+            <div className="border-t border-dashed border-[#CBD5E1] pt-3 space-y-2">
+              <p className="font-semibold text-[#1F2937]">
+                Observabilidad del cálculo actual ({explanation.source})
+              </p>
+              <p className="text-[#52606D]">
+                Pesos: Vocación 30% · Notas 20% · FinOps 25% · Ubicación 15% · Futuro IA 10%.
+              </p>
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
+                {evaluation.top3.map((item) => (
+                  <div key={item.id} className="rounded-lg bg-white p-2.5 border border-slate-200">
+                    <p className="font-bold">{item.nombre}</p>
+                    <p className="text-[11px] text-[#52606D]">
+                      A:{item.desglose.afinidad} · N:{item.desglose.academica} · F:{item.desglose.economica} · U:{item.desglose.geografica} · IA:{item.desglose.prospectiva}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+        </div>
+      </dialog>
+
+      <MinigameDialog
+        career={minigameCareer}
+        onClose={() => setMinigameCareer(null)}
+      />
+    </div>
+  );
+}

@@ -1,0 +1,3702 @@
+[
+  {
+    "id": "C01",
+    "nombre": "Ingeniería de Sistemas",
+    "tipo": "Carrera universitaria",
+    "area": "Tecnología",
+    "duracion_anios": 5,
+    "duracion_detalle": "5 años (10 ciclos)",
+    "pension_min_soles": 0,
+    "pension_max_soles": 2200,
+    "tiene_opcion_publica": true,
+    "riasec": {
+      "R": 4,
+      "I": 9,
+      "A": 3,
+      "S": 3,
+      "E": 5,
+      "C": 7
+    },
+    "grupo_mtpe": "Sistemas y Cómputo",
+    "puestos_proyectados_2026": 4105,
+    "cursos_relacionados": [
+      "Matemática",
+      "Inglés"
+    ],
+    "intereses_afines": [
+      "tecnología",
+      "resolver problemas"
+    ],
+    "salario_egresado_min_soles": 1650,
+    "salario_egresado_max_soles": 7600,
+    "salario_fuente": "Mi Carrera MTPE 2024",
+    "demanda_laboral": "Alta",
+    "tendencia_sector": "En alza fuerte",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE 2024 / INEI Encuesta Egresados",
+    "tiempo_primer_empleo_ref": "~4.4 meses prom. general formal (<1 mes con prácticas); área de inserción rápida",
+    "tiempo_primer_empleo_fuente": "SUNEDU III/IV Informe Bienal / INEI Egresados (dato por área, no por carrera)",
+    "impacto_ia": "Media-Alta",
+    "impacto_ia_detalle": "Automatiza tareas repetitivas de código; potencia roles en IA/ML y arquitectura de sistemas",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Becas institucionales PUCP/UNI",
+    "universidades_referencia_publica": [
+      "UNI",
+      "UNMSM",
+      "UNFV"
+    ],
+    "universidades_referencia_privada": [
+      "PUCP",
+      "UPC",
+      "UTP",
+      "USIL"
+    ],
+    "disponibilidad_regiones": [
+      "Lima",
+      "Arequipa",
+      "Trujillo",
+      "Cusco",
+      "Huancayo",
+      "Iquitos",
+      "Chiclayo",
+      "Puno",
+      "Huaraz",
+      "Chimbote",
+      "Cajamarca",
+      "Tacna",
+      "Ica",
+      "Tingo María",
+      "Huánuco",
+      "Pucallpa",
+      "Tarapoto",
+      "Moquegua",
+      "Abancay",
+      "Andahuaylas",
+      "Puerto Maldonado",
+      "Chachapoyas"
+    ],
+    "modalidad": [
+      "Presencial",
+      "Virtual"
+    ],
+    "instituciones_becas_fuente": "SUNEDU Licenciadas / QS Latam 2024-2025 / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C03",
+      "C02",
+      "C04"
+    ],
+    "ruta_continuidad": "Posgrado en Ciencias de Datos o Ciberseguridad; Certificaciones AWS/Google Cloud",
+    "cursos_representativos": [
+      "Programación",
+      "Bases de datos",
+      "Redes",
+      "Gestión de proyectos TI"
+    ],
+    "salidas_laborales": [
+      "Desarrollo de software",
+      "Análisis de sistemas",
+      "Gestión de proyectos TI"
+    ],
+    "requisitos": [
+      "Secundaria completa",
+      "examen de admisión"
+    ]
+  },
+  {
+    "id": "C02",
+    "nombre": "Ciencia de Datos",
+    "tipo": "Carrera universitaria",
+    "area": "Tecnología",
+    "duracion_anios": 5,
+    "duracion_detalle": "5 años (10 ciclos)",
+    "pension_min_soles": 0,
+    "pension_max_soles": 2400,
+    "tiene_opcion_publica": true,
+    "riasec": {
+      "R": 2,
+      "I": 10,
+      "A": 2,
+      "S": 2,
+      "E": 4,
+      "C": 8
+    },
+    "grupo_mtpe": "Sistemas y Cómputo",
+    "puestos_proyectados_2026": 4105,
+    "cursos_relacionados": [
+      "Matemática",
+      "Ciencia y Tecnología"
+    ],
+    "intereses_afines": [
+      "datos",
+      "investigar",
+      "tecnología"
+    ],
+    "salario_egresado_min_soles": 2000,
+    "salario_egresado_max_soles": 8000,
+    "salario_fuente": "Mi Carrera MTPE 2024 / referencial sector",
+    "demanda_laboral": "Alta",
+    "tendencia_sector": "En alza muy fuerte",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE 2024 / INEI Encuesta Egresados",
+    "tiempo_primer_empleo_ref": "~4.4 meses prom. general formal (<1 mes con prácticas); área de inserción rápida",
+    "tiempo_primer_empleo_fuente": "SUNEDU III/IV Informe Bienal / INEI Egresados (dato por área, no por carrera)",
+    "impacto_ia": "Baja-Media",
+    "impacto_ia_detalle": "La IA amplifica el rol: se necesitan humanos para interpretar resultados y tomar decisiones éticas",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Becas institucionales",
+    "universidades_referencia_publica": [
+      "UNI",
+      "UNMSM"
+    ],
+    "universidades_referencia_privada": [
+      "PUCP",
+      "UPC",
+      "UTEC"
+    ],
+    "disponibilidad_regiones": [
+      "Lima"
+    ],
+    "modalidad": [
+      "Presencial",
+      "Virtual"
+    ],
+    "instituciones_becas_fuente": "SUNEDU Licenciadas / QS Latam 2024-2025 / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C01",
+      "C03",
+      "C18"
+    ],
+    "ruta_continuidad": "Especializaciones en ML / Big Data / Cloud; Certificaciones Google / AWS",
+    "cursos_representativos": [
+      "Estadística",
+      "Machine Learning",
+      "Visualización de datos",
+      "Programación Python/R"
+    ],
+    "salidas_laborales": [
+      "Análisis de datos",
+      "Ciencia de datos",
+      "Análisis de negocios"
+    ],
+    "requisitos": [
+      "Secundaria completa",
+      "examen de admisión",
+      "fuerte base en Matemática"
+    ]
+  },
+  {
+    "id": "C03",
+    "nombre": "Ingeniería de Software",
+    "tipo": "Carrera universitaria",
+    "area": "Tecnología",
+    "duracion_anios": 5,
+    "duracion_detalle": "5 años (10 ciclos)",
+    "pension_min_soles": 900,
+    "pension_max_soles": 2500,
+    "tiene_opcion_publica": false,
+    "riasec": {
+      "R": 3,
+      "I": 9,
+      "A": 5,
+      "S": 2,
+      "E": 4,
+      "C": 7
+    },
+    "grupo_mtpe": "Sistemas y Cómputo",
+    "puestos_proyectados_2026": 4105,
+    "cursos_relacionados": [
+      "Matemática",
+      "Inglés"
+    ],
+    "intereses_afines": [
+      "programar",
+      "crear aplicaciones"
+    ],
+    "salario_egresado_min_soles": 1800,
+    "salario_egresado_max_soles": 8500,
+    "salario_fuente": "Mi Carrera MTPE 2024 / referencial sector",
+    "demanda_laboral": "Alta",
+    "tendencia_sector": "En alza muy fuerte",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE 2024 / INEI Encuesta Egresados",
+    "tiempo_primer_empleo_ref": "~4.4 meses prom. general formal (<1 mes con prácticas); área de inserción rápida",
+    "tiempo_primer_empleo_fuente": "SUNEDU III/IV Informe Bienal / INEI Egresados (dato por área, no por carrera)",
+    "impacto_ia": "Media-Alta",
+    "impacto_ia_detalle": "Automatiza partes del desarrollo (GitHub Copilot); el diseño de sistemas y arquitectura siguen siendo humanos",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Becas institucionales",
+    "universidades_referencia_publica": [
+      "UNI"
+    ],
+    "universidades_referencia_privada": [
+      "PUCP",
+      "UPC",
+      "UTEC",
+      "UTP"
+    ],
+    "disponibilidad_regiones": [
+      "Lima",
+      "Arequipa"
+    ],
+    "modalidad": [
+      "Presencial",
+      "Virtual"
+    ],
+    "instituciones_becas_fuente": "SUNEDU Licenciadas / QS Latam 2024-2025 / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C01",
+      "C02",
+      "C27"
+    ],
+    "ruta_continuidad": "Especialización en Cloud o Ciberseguridad; Maestría en Ing. de Software",
+    "cursos_representativos": [
+      "Programación",
+      "Diseño de software",
+      "Bases de datos",
+      "Control de calidad"
+    ],
+    "salidas_laborales": [
+      "Desarrollo web o móvil",
+      "Control de calidad",
+      "Arquitectura de software"
+    ],
+    "requisitos": [
+      "Secundaria completa",
+      "examen de admisión"
+    ]
+  },
+  {
+    "id": "C04",
+    "nombre": "Ciberseguridad",
+    "tipo": "Carrera universitaria",
+    "area": "Tecnología",
+    "duracion_anios": 5,
+    "duracion_detalle": "5 años (10 ciclos)",
+    "pension_min_soles": 900,
+    "pension_max_soles": 2400,
+    "tiene_opcion_publica": false,
+    "riasec": {
+      "R": 4,
+      "I": 10,
+      "A": 1,
+      "S": 2,
+      "E": 3,
+      "C": 8
+    },
+    "grupo_mtpe": "Sistemas y Cómputo",
+    "puestos_proyectados_2026": 4105,
+    "cursos_relacionados": [
+      "Matemática",
+      "Inglés"
+    ],
+    "intereses_afines": [
+      "seguridad digital",
+      "investigar",
+      "tecnología"
+    ],
+    "salario_egresado_min_soles": 2000,
+    "salario_egresado_max_soles": 9000,
+    "salario_fuente": "Referencial sector / LinkedIn Salary 2024",
+    "demanda_laboral": "Alta",
+    "tendencia_sector": "En alza muy fuerte",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE (referencial área) / INEI / LinkedIn Perú 2024",
+    "tiempo_primer_empleo_ref": "~4.4 meses prom. general formal (<1 mes con prácticas); área de inserción rápida",
+    "tiempo_primer_empleo_fuente": "SUNEDU III/IV Informe Bienal / INEI Egresados (dato por área, no por carrera)",
+    "impacto_ia": "Baja",
+    "impacto_ia_detalle": "La IA genera nuevas amenazas: se necesitan más expertos en seguridad, no menos",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Becas institucionales",
+    "universidades_referencia_publica": [
+      "UNI"
+    ],
+    "universidades_referencia_privada": [
+      "PUCP",
+      "UPC",
+      "UDEP"
+    ],
+    "disponibilidad_regiones": [
+      "Lima"
+    ],
+    "modalidad": [
+      "Presencial",
+      "Virtual"
+    ],
+    "instituciones_becas_fuente": "SUNEDU Licenciadas / QS Latam 2024-2025 / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C01",
+      "C03",
+      "C28"
+    ],
+    "ruta_continuidad": "Certificaciones CEH · CISSP · CompTIA Security+; Maestría en Ciberseguridad",
+    "cursos_representativos": [
+      "Redes",
+      "Ethical Hacking",
+      "Criptografía",
+      "Gestión de riesgos"
+    ],
+    "salidas_laborales": [
+      "Análisis de seguridad",
+      "Auditoría de sistemas",
+      "Respuesta a incidentes"
+    ],
+    "requisitos": [
+      "Secundaria completa",
+      "examen de admisión",
+      "inglés recomendado"
+    ]
+  },
+  {
+    "id": "C05",
+    "nombre": "Ingeniería Electrónica",
+    "tipo": "Carrera universitaria",
+    "area": "Ingeniería",
+    "duracion_anios": 5,
+    "duracion_detalle": "5 años (10 ciclos)",
+    "pension_min_soles": 0,
+    "pension_max_soles": 2200,
+    "tiene_opcion_publica": true,
+    "riasec": {
+      "R": 8,
+      "I": 9,
+      "A": 2,
+      "S": 1,
+      "E": 3,
+      "C": 6
+    },
+    "grupo_mtpe": "Electricidad y Energía",
+    "puestos_proyectados_2026": 1142,
+    "cursos_relacionados": [
+      "Matemática",
+      "Ciencia y Tecnología"
+    ],
+    "intereses_afines": [
+      "circuitos",
+      "robótica",
+      "armar cosas"
+    ],
+    "salario_egresado_min_soles": 1500,
+    "salario_egresado_max_soles": 6684,
+    "salario_fuente": "Mi Carrera MTPE 2024 (Cibertec referencia)",
+    "demanda_laboral": "Alta",
+    "tendencia_sector": "En alza",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE 2024 / INEI Encuesta Egresados",
+    "tiempo_primer_empleo_ref": "~4.4 meses prom. general formal (<1 mes con prácticas); área de inserción rápida",
+    "tiempo_primer_empleo_fuente": "SUNEDU III/IV Informe Bienal / INEI Egresados (dato por área, no por carrera)",
+    "impacto_ia": "Media",
+    "impacto_ia_detalle": "Automatización y robótica crecen; el diseño y supervisión de sistemas siguen siendo humanos",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Becas institucionales UNI",
+    "universidades_referencia_publica": [
+      "UNI",
+      "UNMSM"
+    ],
+    "universidades_referencia_privada": [
+      "PUCP",
+      "UPC",
+      "UPN"
+    ],
+    "disponibilidad_regiones": [
+      "Lima",
+      "Arequipa",
+      "Trujillo",
+      "Cusco",
+      "Piura",
+      "Huancayo",
+      "Iquitos",
+      "Chiclayo",
+      "Puno",
+      "Huaraz",
+      "Chimbote",
+      "Cajamarca",
+      "Jaén",
+      "Tacna",
+      "Ica",
+      "Ayacucho",
+      "Huánuco",
+      "Tingo María",
+      "Pucallpa",
+      "Tarapoto",
+      "Moquegua",
+      "Tumbes",
+      "Abancay",
+      "Andahuaylas",
+      "Puerto Maldonado",
+      "Chachapoyas"
+    ],
+    "modalidad": [
+      "Presencial"
+    ],
+    "instituciones_becas_fuente": "SUNEDU Licenciadas / QS Latam 2024-2025 / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C06",
+      "C31",
+      "C08"
+    ],
+    "ruta_continuidad": "Certificaciones en PLC · Automatización · IoT; Maestría en Telecomunicaciones",
+    "cursos_representativos": [
+      "Electrónica analógica",
+      "Microprocesadores",
+      "Telecomunicaciones",
+      "Automatización"
+    ],
+    "salidas_laborales": [
+      "Diseño electrónico",
+      "Automatización",
+      "Telecomunicaciones"
+    ],
+    "requisitos": [
+      "Secundaria completa",
+      "examen de admisión"
+    ]
+  },
+  {
+    "id": "C06",
+    "nombre": "Ingeniería Industrial",
+    "tipo": "Carrera universitaria",
+    "area": "Ingeniería",
+    "duracion_anios": 5,
+    "duracion_detalle": "5 años (10 ciclos)",
+    "pension_min_soles": 0,
+    "pension_max_soles": 2300,
+    "tiene_opcion_publica": true,
+    "riasec": {
+      "R": 5,
+      "I": 7,
+      "A": 2,
+      "S": 4,
+      "E": 8,
+      "C": 8
+    },
+    "grupo_mtpe": "Industria y Productos Transformados",
+    "puestos_proyectados_2026": 2403,
+    "cursos_relacionados": [
+      "Matemática",
+      "Ciencia y Tecnología"
+    ],
+    "intereses_afines": [
+      "organizar",
+      "mejorar procesos",
+      "negocios"
+    ],
+    "salario_egresado_min_soles": 1500,
+    "salario_egresado_max_soles": 6800,
+    "salario_fuente": "Mi Carrera MTPE 2024",
+    "demanda_laboral": "Alta",
+    "tendencia_sector": "En alza",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE 2024 / INEI Encuesta Egresados",
+    "tiempo_primer_empleo_ref": "~4.4 meses prom. general formal (<1 mes con prácticas); área de inserción rápida",
+    "tiempo_primer_empleo_fuente": "SUNEDU III/IV Informe Bienal / INEI Egresados (dato por área, no por carrera)",
+    "impacto_ia": "Media",
+    "impacto_ia_detalle": "Optimización de procesos con IA creciente; el liderazgo de equipos y toma de decisiones siguen siendo humanos",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Becas institucionales",
+    "universidades_referencia_publica": [
+      "UNI",
+      "UNMSM",
+      "UNFV"
+    ],
+    "universidades_referencia_privada": [
+      "PUCP",
+      "UPC",
+      "UTP",
+      "UPN"
+    ],
+    "disponibilidad_regiones": [
+      "Lima",
+      "Arequipa",
+      "Trujillo",
+      "Cusco",
+      "Piura",
+      "Huancayo",
+      "Iquitos",
+      "Chiclayo",
+      "Puno",
+      "Huaraz",
+      "Chimbote",
+      "Cajamarca",
+      "Jaén",
+      "Tacna",
+      "Ica",
+      "Ayacucho",
+      "Huánuco",
+      "Tingo María",
+      "Pucallpa",
+      "Tarapoto",
+      "Moquegua",
+      "Tumbes",
+      "Abancay",
+      "Andahuaylas",
+      "Puerto Maldonado",
+      "Chachapoyas"
+    ],
+    "modalidad": [
+      "Presencial",
+      "Virtual"
+    ],
+    "instituciones_becas_fuente": "SUNEDU Licenciadas / QS Latam 2024-2025 / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C09",
+      "C16",
+      "C38"
+    ],
+    "ruta_continuidad": "MBA o Maestría en Supply Chain; Certificaciones Lean Six Sigma / PMP",
+    "cursos_representativos": [
+      "Gestión de operaciones",
+      "Logística",
+      "Control de calidad",
+      "Estadística industrial"
+    ],
+    "salidas_laborales": [
+      "Mejora de procesos",
+      "Logística",
+      "Producción"
+    ],
+    "requisitos": [
+      "Secundaria completa",
+      "examen de admisión"
+    ]
+  },
+  {
+    "id": "C07",
+    "nombre": "Ingeniería Civil",
+    "tipo": "Carrera universitaria",
+    "area": "Ingeniería",
+    "duracion_anios": 5,
+    "duracion_detalle": "5 años (10 ciclos)",
+    "pension_min_soles": 0,
+    "pension_max_soles": 2400,
+    "tiene_opcion_publica": true,
+    "riasec": {
+      "R": 8,
+      "I": 7,
+      "A": 4,
+      "S": 2,
+      "E": 5,
+      "C": 6
+    },
+    "grupo_mtpe": "Construcción e Ingeniería Civil",
+    "puestos_proyectados_2026": 3163,
+    "cursos_relacionados": [
+      "Matemática",
+      "Ciencia y Tecnología"
+    ],
+    "intereses_afines": [
+      "construcción",
+      "diseño",
+      "trabajo de campo"
+    ],
+    "salario_egresado_min_soles": 1590,
+    "salario_egresado_max_soles": 6869,
+    "salario_fuente": "Mi Carrera MTPE 2024",
+    "demanda_laboral": "Alta",
+    "tendencia_sector": "Estable-En alza",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE 2024 / INEI Encuesta Egresados",
+    "tiempo_primer_empleo_ref": "~4.4 meses prom. general formal (<1 mes con prácticas); área de inserción rápida",
+    "tiempo_primer_empleo_fuente": "SUNEDU III/IV Informe Bienal / INEI Egresados (dato por área, no por carrera)",
+    "impacto_ia": "Baja-Media",
+    "impacto_ia_detalle": "Diseño asistido por IA; la supervisión en campo y dirección de obras siguen siendo presenciales e irreemplazables",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Becas institucionales",
+    "universidades_referencia_publica": [
+      "UNI",
+      "UNMSM",
+      "UNFV",
+      "UNC (Cajamarca)"
+    ],
+    "universidades_referencia_privada": [
+      "PUCP",
+      "UPC",
+      "UTP",
+      "UPN",
+      "UDEP"
+    ],
+    "disponibilidad_regiones": [
+      "Lima",
+      "Arequipa",
+      "Trujillo",
+      "Cusco",
+      "Piura",
+      "Huancayo",
+      "Iquitos",
+      "Chiclayo",
+      "Puno",
+      "Huaraz",
+      "Chimbote",
+      "Cajamarca",
+      "Jaén",
+      "Tacna",
+      "Ica",
+      "Ayacucho",
+      "Huánuco",
+      "Tingo María",
+      "Pucallpa",
+      "Tarapoto",
+      "Moquegua",
+      "Tumbes",
+      "Abancay",
+      "Andahuaylas",
+      "Puerto Maldonado",
+      "Chachapoyas"
+    ],
+    "modalidad": [
+      "Presencial"
+    ],
+    "instituciones_becas_fuente": "SUNEDU Licenciadas / QS Latam 2024-2025 / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C09",
+      "C25",
+      "C06"
+    ],
+    "ruta_continuidad": "Maestría en Gestión de Proyectos o Estructuras; Certificaciones BIM",
+    "cursos_representativos": [
+      "Topografía",
+      "Estructuras",
+      "Hidráulica",
+      "Materiales de construcción"
+    ],
+    "salidas_laborales": [
+      "Obras",
+      "Proyectos",
+      "Supervisión"
+    ],
+    "requisitos": [
+      "Secundaria completa",
+      "examen de admisión"
+    ]
+  },
+  {
+    "id": "C08",
+    "nombre": "Ingeniería Mecánica",
+    "tipo": "Carrera universitaria",
+    "area": "Ingeniería",
+    "duracion_anios": 5,
+    "duracion_detalle": "5 años (10 ciclos)",
+    "pension_min_soles": 0,
+    "pension_max_soles": 2200,
+    "tiene_opcion_publica": true,
+    "riasec": {
+      "R": 9,
+      "I": 8,
+      "A": 2,
+      "S": 1,
+      "E": 3,
+      "C": 6
+    },
+    "grupo_mtpe": "Mecánica y Metalúrgica",
+    "puestos_proyectados_2026": 1467,
+    "cursos_relacionados": [
+      "Matemática",
+      "Ciencia y Tecnología"
+    ],
+    "intereses_afines": [
+      "máquinas",
+      "armar cosas"
+    ],
+    "salario_egresado_min_soles": 1604,
+    "salario_egresado_max_soles": 6929,
+    "salario_fuente": "Mi Carrera MTPE 2024",
+    "demanda_laboral": "Alta",
+    "tendencia_sector": "Estable",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE 2024 / INEI Encuesta Egresados",
+    "tiempo_primer_empleo_ref": "~4.4 meses prom. general formal (<1 mes con prácticas); área de inserción rápida",
+    "tiempo_primer_empleo_fuente": "SUNEDU III/IV Informe Bienal / INEI Egresados (dato por área, no por carrera)",
+    "impacto_ia": "Media",
+    "impacto_ia_detalle": "Diseño 3D y simulación asistidos por IA; mantenimiento e inspección en planta siguen requiriendo presencia humana",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Becas institucionales",
+    "universidades_referencia_publica": [
+      "UNI",
+      "UNMSM",
+      "UNFV"
+    ],
+    "universidades_referencia_privada": [
+      "PUCP",
+      "UPC",
+      "UTP"
+    ],
+    "disponibilidad_regiones": [
+      "Lima",
+      "Arequipa",
+      "Trujillo",
+      "Cusco",
+      "Piura",
+      "Huancayo",
+      "Iquitos",
+      "Chiclayo",
+      "Puno",
+      "Huaraz",
+      "Chimbote",
+      "Cajamarca",
+      "Jaén",
+      "Tacna",
+      "Ica",
+      "Ayacucho",
+      "Huánuco",
+      "Tingo María",
+      "Pucallpa",
+      "Tarapoto",
+      "Moquegua",
+      "Tumbes",
+      "Abancay",
+      "Andahuaylas",
+      "Puerto Maldonado",
+      "Chachapoyas"
+    ],
+    "modalidad": [
+      "Presencial"
+    ],
+    "instituciones_becas_fuente": "SUNEDU Licenciadas / QS Latam 2024-2025 / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C05",
+      "C10",
+      "C31"
+    ],
+    "ruta_continuidad": "Especialización en Energías Renovables o Mantenimiento Industrial",
+    "cursos_representativos": [
+      "Termodinámica",
+      "Mecánica de fluidos",
+      "Diseño de máquinas",
+      "Materiales"
+    ],
+    "salidas_laborales": [
+      "Mantenimiento",
+      "Diseño mecánico",
+      "Energía"
+    ],
+    "requisitos": [
+      "Secundaria completa",
+      "examen de admisión"
+    ]
+  },
+  {
+    "id": "C09",
+    "nombre": "Ingeniería Ambiental",
+    "tipo": "Carrera universitaria",
+    "area": "Ingeniería",
+    "duracion_anios": 5,
+    "duracion_detalle": "5 años (10 ciclos)",
+    "pension_min_soles": 0,
+    "pension_max_soles": 1900,
+    "tiene_opcion_publica": true,
+    "riasec": {
+      "R": 7,
+      "I": 8,
+      "A": 2,
+      "S": 5,
+      "E": 4,
+      "C": 5
+    },
+    "grupo_mtpe": null,
+    "puestos_proyectados_2026": null,
+    "cursos_relacionados": [
+      "Ciencia y Tecnología",
+      "Matemática"
+    ],
+    "intereses_afines": [
+      "medio ambiente",
+      "naturaleza",
+      "investigar"
+    ],
+    "salario_egresado_min_soles": 1500,
+    "salario_egresado_max_soles": 3500,
+    "salario_fuente": "Referencial MTPE / sector ambiental Perú",
+    "demanda_laboral": "Media",
+    "tendencia_sector": "En alza",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE (referencial área) / INEI / LinkedIn Perú 2024",
+    "tiempo_primer_empleo_ref": "~4.4 meses prom. general formal (<1 mes con prácticas); área de inserción rápida",
+    "tiempo_primer_empleo_fuente": "SUNEDU III/IV Informe Bienal / INEI Egresados (dato por área, no por carrera)",
+    "impacto_ia": "Baja",
+    "impacto_ia_detalle": "Monitoreo con drones e IA creciente; la evaluación de campo e impacto social siguen siendo humanos",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Becas institucionales",
+    "universidades_referencia_publica": [
+      "UNMSM",
+      "UNFV",
+      "UNALM",
+      "UNAS"
+    ],
+    "universidades_referencia_privada": [
+      "PUCP",
+      "UPC",
+      "UPN",
+      "UDEP"
+    ],
+    "disponibilidad_regiones": [
+      "Lima",
+      "Arequipa",
+      "Trujillo",
+      "Cusco",
+      "Piura",
+      "Huancayo",
+      "Iquitos",
+      "Chiclayo",
+      "Puno",
+      "Huaraz",
+      "Chimbote",
+      "Cajamarca",
+      "Jaén",
+      "Tacna",
+      "Ica",
+      "Ayacucho",
+      "Huánuco",
+      "Tingo María",
+      "Pucallpa",
+      "Tarapoto",
+      "Moquegua",
+      "Tumbes",
+      "Abancay",
+      "Andahuaylas",
+      "Puerto Maldonado",
+      "Chachapoyas"
+    ],
+    "modalidad": [
+      "Presencial"
+    ],
+    "instituciones_becas_fuente": "SUNEDU Licenciadas / QS Latam 2024-2025 / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C07",
+      "C06",
+      "C10"
+    ],
+    "ruta_continuidad": "Maestría en Gestión Ambiental; Certificaciones ISO 14001",
+    "cursos_representativos": [
+      "Gestión ambiental",
+      "Monitoreo",
+      "Legislación ambiental",
+      "Ecología"
+    ],
+    "salidas_laborales": [
+      "Gestión ambiental",
+      "Consultoría",
+      "Fiscalización"
+    ],
+    "requisitos": [
+      "Secundaria completa",
+      "examen de admisión"
+    ]
+  },
+  {
+    "id": "C10",
+    "nombre": "Ingeniería de Minas",
+    "tipo": "Carrera universitaria",
+    "area": "Ingeniería",
+    "duracion_anios": 5,
+    "duracion_detalle": "5 años (10 ciclos) + examen médico",
+    "pension_min_soles": 0,
+    "pension_max_soles": 2300,
+    "tiene_opcion_publica": true,
+    "riasec": {
+      "R": 9,
+      "I": 7,
+      "A": 1,
+      "S": 2,
+      "E": 5,
+      "C": 6
+    },
+    "grupo_mtpe": "Ciencias de la Tierra",
+    "puestos_proyectados_2026": 2700,
+    "cursos_relacionados": [
+      "Matemática",
+      "Ciencia y Tecnología"
+    ],
+    "intereses_afines": [
+      "trabajo de campo",
+      "naturaleza",
+      "máquinas"
+    ],
+    "salario_egresado_min_soles": 1200,
+    "salario_egresado_max_soles": 6800,
+    "salario_fuente": "Mi Carrera MTPE 2024 / sector minero",
+    "demanda_laboral": "Alta",
+    "tendencia_sector": "Estable",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE 2024 / INEI Encuesta Egresados",
+    "tiempo_primer_empleo_ref": "~4.4 meses prom. general formal (<1 mes con prácticas); área de inserción rápida",
+    "tiempo_primer_empleo_fuente": "SUNEDU III/IV Informe Bienal / INEI Egresados (dato por área, no por carrera)",
+    "impacto_ia": "Baja-Media",
+    "impacto_ia_detalle": "Monitoreo y planificación asistidos por software; operaciones en campo y seguridad requieren presencia humana",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Becas institucionales",
+    "universidades_referencia_publica": [
+      "UNI",
+      "UNMSM",
+      "UNSAAC",
+      "UNSA"
+    ],
+    "universidades_referencia_privada": [
+      "PUCP",
+      "UPC",
+      "UTP"
+    ],
+    "disponibilidad_regiones": [
+      "Lima",
+      "Arequipa",
+      "Trujillo",
+      "Cusco",
+      "Piura",
+      "Huancayo",
+      "Iquitos",
+      "Chiclayo",
+      "Puno",
+      "Huaraz",
+      "Chimbote",
+      "Cajamarca",
+      "Jaén",
+      "Tacna",
+      "Ica",
+      "Ayacucho",
+      "Huánuco",
+      "Tingo María",
+      "Pucallpa",
+      "Tarapoto",
+      "Moquegua",
+      "Tumbes",
+      "Abancay",
+      "Andahuaylas",
+      "Puerto Maldonado",
+      "Chachapoyas"
+    ],
+    "modalidad": [
+      "Presencial"
+    ],
+    "instituciones_becas_fuente": "SUNEDU Licenciadas / QS Latam 2024-2025 / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C08",
+      "C09",
+      "C06"
+    ],
+    "ruta_continuidad": "Especialización en Seguridad Minera o Geomecánica; Certificaciones internacionales",
+    "cursos_representativos": [
+      "Geomecánica",
+      "Topografía minera",
+      "Ventilación",
+      "Seguridad industrial"
+    ],
+    "salidas_laborales": [
+      "Operaciones mineras",
+      "Seguridad",
+      "Planeamiento de mina"
+    ],
+    "requisitos": [
+      "Secundaria completa",
+      "examen de admisión",
+      "examen médico para prácticas"
+    ]
+  },
+  {
+    "id": "C11",
+    "nombre": "Medicina Humana",
+    "tipo": "Carrera universitaria",
+    "area": "Salud",
+    "duracion_anios": 7,
+    "duracion_detalle": "7 años (14 ciclos) + 1 año SERUMS",
+    "pension_min_soles": 0,
+    "pension_max_soles": 4500,
+    "tiene_opcion_publica": true,
+    "riasec": {
+      "R": 4,
+      "I": 9,
+      "A": 1,
+      "S": 9,
+      "E": 3,
+      "C": 5
+    },
+    "grupo_mtpe": null,
+    "puestos_proyectados_2026": null,
+    "cursos_relacionados": [
+      "Ciencia y Tecnología",
+      "Comunicación"
+    ],
+    "intereses_afines": [
+      "salud",
+      "ayudar a personas",
+      "investigar"
+    ],
+    "salario_egresado_min_soles": 3383,
+    "salario_egresado_max_soles": 9715,
+    "salario_fuente": "Mi Carrera MTPE 2024",
+    "demanda_laboral": "Alta",
+    "tendencia_sector": "En alza",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE 2024 / INEI Encuesta Egresados",
+    "tiempo_primer_empleo_ref": "~4.4 meses prom. general formal (<1 mes con prácticas); alta inserción en sector salud",
+    "tiempo_primer_empleo_fuente": "SUNEDU III/IV Informe Bienal / INEI Egresados (dato por área, no por carrera)",
+    "impacto_ia": "Baja",
+    "impacto_ia_detalle": "IA apoya diagnóstico por imágenes; el trato humano, diagnóstico clínico y cirugía siguen siendo insustituibles",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Becas institucionales UPCH",
+    "universidades_referencia_publica": [
+      "UNMSM",
+      "UNT",
+      "UNSA",
+      "UNSAAC"
+    ],
+    "universidades_referencia_privada": [
+      "UPCH",
+      "UPC",
+      "USMP",
+      "UAP"
+    ],
+    "disponibilidad_regiones": [
+      "Lima",
+      "Arequipa",
+      "Trujillo",
+      "Cusco",
+      "Piura",
+      "Huancayo",
+      "Iquitos",
+      "Chiclayo",
+      "Puno",
+      "Cajamarca",
+      "Tacna",
+      "Ica",
+      "Ayacucho",
+      "Huánuco",
+      "Pucallpa",
+      "Tarapoto",
+      "Moquegua",
+      "Tumbes",
+      "Puerto Maldonado",
+      "Chachapoyas"
+    ],
+    "modalidad": [
+      "Presencial"
+    ],
+    "instituciones_becas_fuente": "SUNEDU Licenciadas / QS Latam 2024-2025 / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C12",
+      "C15",
+      "C13"
+    ],
+    "ruta_continuidad": "Residencia médica y especialización (3-5 años adicionales)",
+    "cursos_representativos": [
+      "Anatomía",
+      "Fisiología",
+      "Clínica médica",
+      "Farmacología",
+      "Cirugía"
+    ],
+    "salidas_laborales": [
+      "Medicina general",
+      "Especialidades",
+      "Salud pública"
+    ],
+    "requisitos": [
+      "Secundaria completa",
+      "examen de admisión muy competitivo",
+      "alto puntaje"
+    ]
+  },
+  {
+    "id": "C12",
+    "nombre": "Enfermería",
+    "tipo": "Carrera universitaria",
+    "area": "Salud",
+    "duracion_anios": 5,
+    "duracion_detalle": "5 años (10 ciclos) + SERUMS",
+    "pension_min_soles": 0,
+    "pension_max_soles": 1800,
+    "tiene_opcion_publica": true,
+    "riasec": {
+      "R": 5,
+      "I": 6,
+      "A": 1,
+      "S": 10,
+      "E": 3,
+      "C": 6
+    },
+    "grupo_mtpe": null,
+    "puestos_proyectados_2026": null,
+    "cursos_relacionados": [
+      "Ciencia y Tecnología",
+      "Comunicación"
+    ],
+    "intereses_afines": [
+      "salud",
+      "ayudar a personas"
+    ],
+    "salario_egresado_min_soles": 1800,
+    "salario_egresado_max_soles": 6012,
+    "salario_fuente": "Mi Carrera MTPE 2024",
+    "demanda_laboral": "Alta",
+    "tendencia_sector": "En alza",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE 2024 / INEI Encuesta Egresados",
+    "tiempo_primer_empleo_ref": "~4.4 meses prom. general formal (<1 mes con prácticas); alta inserción en sector salud",
+    "tiempo_primer_empleo_fuente": "SUNEDU III/IV Informe Bienal / INEI Egresados (dato por área, no por carrera)",
+    "impacto_ia": "Baja",
+    "impacto_ia_detalle": "El cuidado humano y la empatía son irreemplazables; IA apoya en monitoreo de signos vitales",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Becas institucionales",
+    "universidades_referencia_publica": [
+      "UNMSM",
+      "UNSA",
+      "UNT",
+      "UNSAAC"
+    ],
+    "universidades_referencia_privada": [
+      "UPCH",
+      "UPC",
+      "USMP"
+    ],
+    "disponibilidad_regiones": [
+      "Lima",
+      "Arequipa",
+      "Trujillo",
+      "Cusco",
+      "Piura",
+      "Huancayo",
+      "Iquitos",
+      "Chiclayo",
+      "Puno",
+      "Huaraz",
+      "Chimbote",
+      "Cajamarca",
+      "Ica",
+      "Ayacucho",
+      "Huánuco",
+      "Pucallpa",
+      "Tumbes",
+      "Abancay",
+      "Andahuaylas",
+      "Puerto Maldonado",
+      "Chachapoyas"
+    ],
+    "modalidad": [
+      "Presencial"
+    ],
+    "instituciones_becas_fuente": "SUNEDU Licenciadas / QS Latam 2024-2025 / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C11",
+      "C15",
+      "C34"
+    ],
+    "ruta_continuidad": "Especialización en Enfermería Intensiva · UCI · Neonatología; Maestría en Salud Pública",
+    "cursos_representativos": [
+      "Anatomía",
+      "Clínica de enfermería",
+      "Salud comunitaria",
+      "Farmacología"
+    ],
+    "salidas_laborales": [
+      "Hospitales y clínicas",
+      "Salud comunitaria",
+      "Salud ocupacional"
+    ],
+    "requisitos": [
+      "Secundaria completa",
+      "examen de admisión"
+    ]
+  },
+  {
+    "id": "C13",
+    "nombre": "Psicología",
+    "tipo": "Carrera universitaria",
+    "area": "Salud",
+    "duracion_anios": 5,
+    "duracion_detalle": "5 años (10 ciclos)",
+    "pension_min_soles": 0,
+    "pension_max_soles": 2000,
+    "tiene_opcion_publica": true,
+    "riasec": {
+      "R": 1,
+      "I": 7,
+      "A": 3,
+      "S": 10,
+      "E": 4,
+      "C": 4
+    },
+    "grupo_mtpe": null,
+    "puestos_proyectados_2026": null,
+    "cursos_relacionados": [
+      "Comunicación",
+      "Ciencias Sociales"
+    ],
+    "intereses_afines": [
+      "escuchar",
+      "ayudar a personas",
+      "investigar"
+    ],
+    "salario_egresado_min_soles": 1200,
+    "salario_egresado_max_soles": 4701,
+    "salario_fuente": "Mi Carrera MTPE 2024",
+    "demanda_laboral": "Media",
+    "tendencia_sector": "En alza",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE 2024 / INEI Encuesta Egresados",
+    "tiempo_primer_empleo_ref": "~4.4 meses prom. general formal (<1 mes con prácticas); alta inserción en sector salud",
+    "tiempo_primer_empleo_fuente": "SUNEDU III/IV Informe Bienal / INEI Egresados (dato por área, no por carrera)",
+    "impacto_ia": "Baja",
+    "impacto_ia_detalle": "La escucha activa y la relación terapéutica son insustituibles; IA apoya en evaluaciones y análisis de datos",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Becas institucionales",
+    "universidades_referencia_publica": [
+      "UNMSM",
+      "UNT",
+      "UNSA"
+    ],
+    "universidades_referencia_privada": [
+      "PUCP",
+      "UPC",
+      "UPN",
+      "USIL"
+    ],
+    "disponibilidad_regiones": [
+      "Lima",
+      "Arequipa",
+      "Trujillo",
+      "Cusco",
+      "Huancayo",
+      "Chiclayo",
+      "Puno",
+      "Chimbote",
+      "Tacna",
+      "Ica",
+      "Huánuco",
+      "Pucallpa",
+      "Moquegua",
+      "Andahuaylas"
+    ],
+    "modalidad": [
+      "Presencial",
+      "Virtual"
+    ],
+    "instituciones_becas_fuente": "SUNEDU Licenciadas / QS Latam 2024-2025 / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C22",
+      "C24",
+      "C12"
+    ],
+    "ruta_continuidad": "Especialización Clínica o Psicología Organizacional; Maestría en Psicología",
+    "cursos_representativos": [
+      "Psicología clínica",
+      "Psicología social",
+      "Neurociencia",
+      "Estadística aplicada"
+    ],
+    "salidas_laborales": [
+      "Psicología clínica",
+      "Psicología educativa",
+      "Recursos humanos"
+    ],
+    "requisitos": [
+      "Secundaria completa",
+      "examen de admisión"
+    ]
+  },
+  {
+    "id": "C14",
+    "nombre": "Odontología",
+    "tipo": "Carrera universitaria",
+    "area": "Salud",
+    "duracion_anios": 5,
+    "duracion_detalle": "5 años (10 ciclos) + internado",
+    "pension_min_soles": 0,
+    "pension_max_soles": 3000,
+    "tiene_opcion_publica": true,
+    "riasec": {
+      "R": 7,
+      "I": 7,
+      "A": 3,
+      "S": 8,
+      "E": 4,
+      "C": 6
+    },
+    "grupo_mtpe": null,
+    "puestos_proyectados_2026": null,
+    "cursos_relacionados": [
+      "Ciencia y Tecnología"
+    ],
+    "intereses_afines": [
+      "salud",
+      "trabajo manual de precisión"
+    ],
+    "salario_egresado_min_soles": 1500,
+    "salario_egresado_max_soles": 5000,
+    "salario_fuente": "Referencial MTPE / sector salud",
+    "demanda_laboral": "Media",
+    "tendencia_sector": "Estable",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE (referencial área) / INEI / LinkedIn Perú 2024",
+    "tiempo_primer_empleo_ref": "~4.4 meses prom. general formal (<1 mes con prácticas); alta inserción en sector salud",
+    "tiempo_primer_empleo_fuente": "SUNEDU III/IV Informe Bienal / INEI Egresados (dato por área, no por carrera)",
+    "impacto_ia": "Baja",
+    "impacto_ia_detalle": "El trabajo manual de precisión y trato con pacientes es irreemplazable; IA apoya en imagenología dental",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Becas institucionales",
+    "universidades_referencia_publica": [
+      "UNMSM",
+      "UNFV",
+      "UNT"
+    ],
+    "universidades_referencia_privada": [
+      "UPCH",
+      "UPC",
+      "USMP",
+      "UPN"
+    ],
+    "disponibilidad_regiones": [
+      "Lima",
+      "Arequipa",
+      "Trujillo",
+      "Cusco",
+      "Huancayo",
+      "Iquitos",
+      "Chiclayo",
+      "Tacna",
+      "Huánuco",
+      "Abancay"
+    ],
+    "modalidad": [
+      "Presencial"
+    ],
+    "instituciones_becas_fuente": "SUNEDU Licenciadas / QS Latam 2024-2025 / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C11",
+      "C15",
+      "C12"
+    ],
+    "ruta_continuidad": "Especialización en Ortodoncia · Implantología · Endodoncia",
+    "cursos_representativos": [
+      "Anatomía oral",
+      "Radiología dental",
+      "Clínica odontológica",
+      "Materiales dentales"
+    ],
+    "salidas_laborales": [
+      "Consultorio",
+      "Clínicas",
+      "Salud pública"
+    ],
+    "requisitos": [
+      "Secundaria completa",
+      "examen de admisión",
+      "costo de instrumental propio"
+    ]
+  },
+  {
+    "id": "C15",
+    "nombre": "Nutrición y Dietética",
+    "tipo": "Carrera universitaria",
+    "area": "Salud",
+    "duracion_anios": 5,
+    "duracion_detalle": "5 años (10 ciclos)",
+    "pension_min_soles": 0,
+    "pension_max_soles": 1900,
+    "tiene_opcion_publica": true,
+    "riasec": {
+      "R": 2,
+      "I": 7,
+      "A": 2,
+      "S": 8,
+      "E": 4,
+      "C": 6
+    },
+    "grupo_mtpe": null,
+    "puestos_proyectados_2026": null,
+    "cursos_relacionados": [
+      "Ciencia y Tecnología"
+    ],
+    "intereses_afines": [
+      "salud",
+      "deporte",
+      "alimentación"
+    ],
+    "salario_egresado_min_soles": 1500,
+    "salario_egresado_max_soles": 4000,
+    "salario_fuente": "Referencial MTPE / sector salud",
+    "demanda_laboral": "Media",
+    "tendencia_sector": "En alza",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE (referencial área) / INEI / LinkedIn Perú 2024",
+    "tiempo_primer_empleo_ref": "~4.4 meses prom. general formal (<1 mes con prácticas); alta inserción en sector salud",
+    "tiempo_primer_empleo_fuente": "SUNEDU III/IV Informe Bienal / INEI Egresados (dato por área, no por carrera)",
+    "impacto_ia": "Baja-Media",
+    "impacto_ia_detalle": "IA genera planes nutricionales base; el seguimiento personalizado y consejería siguen siendo humanos",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Becas institucionales",
+    "universidades_referencia_publica": [
+      "UNMSM",
+      "UNALM",
+      "UNT"
+    ],
+    "universidades_referencia_privada": [
+      "UPCH",
+      "UPC",
+      "USIL"
+    ],
+    "disponibilidad_regiones": [
+      "Lima",
+      "Trujillo",
+      "Iquitos",
+      "Puno"
+    ],
+    "modalidad": [
+      "Presencial"
+    ],
+    "instituciones_becas_fuente": "SUNEDU Licenciadas / QS Latam 2024-2025 / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C12",
+      "C11",
+      "C13"
+    ],
+    "ruta_continuidad": "Especialización en Nutrición Deportiva o Clínica; Certificaciones en dietética hospitalaria",
+    "cursos_representativos": [
+      "Bioquímica nutricional",
+      "Dietética clínica",
+      "Nutrición deportiva",
+      "Tecnología de alimentos"
+    ],
+    "salidas_laborales": [
+      "Nutrición clínica",
+      "Nutrición deportiva",
+      "Industria alimentaria"
+    ],
+    "requisitos": [
+      "Secundaria completa",
+      "examen de admisión"
+    ]
+  },
+  {
+    "id": "C16",
+    "nombre": "Administración",
+    "tipo": "Carrera universitaria",
+    "area": "Negocios",
+    "duracion_anios": 5,
+    "duracion_detalle": "5 años (10 ciclos)",
+    "pension_min_soles": 0,
+    "pension_max_soles": 2100,
+    "tiene_opcion_publica": true,
+    "riasec": {
+      "R": 1,
+      "I": 4,
+      "A": 3,
+      "S": 6,
+      "E": 9,
+      "C": 8
+    },
+    "grupo_mtpe": "Gestión y Administración",
+    "puestos_proyectados_2026": 3889,
+    "cursos_relacionados": [
+      "Matemática",
+      "Comunicación"
+    ],
+    "intereses_afines": [
+      "liderar",
+      "negocios",
+      "organizar"
+    ],
+    "salario_egresado_min_soles": 1000,
+    "salario_egresado_max_soles": 4100,
+    "salario_fuente": "Mi Carrera MTPE 2024",
+    "demanda_laboral": "Alta",
+    "tendencia_sector": "Estable",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE 2024 / INEI Encuesta Egresados",
+    "tiempo_primer_empleo_ref": "~4.4 meses prom. general formal (<1 mes con prácticas); área de inserción rápida",
+    "tiempo_primer_empleo_fuente": "SUNEDU III/IV Informe Bienal / INEI Egresados (dato por área, no por carrera)",
+    "impacto_ia": "Media-Alta",
+    "impacto_ia_detalle": "Tareas administrativas rutinarias se automatizan; el liderazgo estratégico y gestión de personas permanecen",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Becas institucionales",
+    "universidades_referencia_publica": [
+      "UNMSM",
+      "UNFV",
+      "UNT"
+    ],
+    "universidades_referencia_privada": [
+      "PUCP",
+      "UP",
+      "UPC",
+      "UPN"
+    ],
+    "disponibilidad_regiones": [
+      "Lima",
+      "Arequipa",
+      "Trujillo",
+      "Cusco",
+      "Piura",
+      "Huancayo",
+      "Iquitos",
+      "Chiclayo",
+      "Puno",
+      "Huaraz",
+      "Chimbote",
+      "Jaén",
+      "Tacna",
+      "Ica",
+      "Ayacucho",
+      "Huánuco",
+      "Tingo María",
+      "Pucallpa",
+      "Tarapoto",
+      "Moquegua",
+      "Tumbes",
+      "Abancay",
+      "Andahuaylas",
+      "Puerto Maldonado",
+      "Chachapoyas"
+    ],
+    "modalidad": [
+      "Presencial",
+      "Virtual"
+    ],
+    "instituciones_becas_fuente": "SUNEDU Licenciadas / QS Latam 2024-2025 / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C06",
+      "C17",
+      "C18"
+    ],
+    "ruta_continuidad": "MBA; Certificaciones PMP · Scrum · Lean",
+    "cursos_representativos": [
+      "Administración de empresas",
+      "Finanzas",
+      "Marketing",
+      "Recursos humanos"
+    ],
+    "salidas_laborales": [
+      "Gestión de empresas",
+      "Emprendimiento",
+      "Operaciones"
+    ],
+    "requisitos": [
+      "Secundaria completa",
+      "examen de admisión"
+    ]
+  },
+  {
+    "id": "C17",
+    "nombre": "Contabilidad",
+    "tipo": "Carrera universitaria",
+    "area": "Negocios",
+    "duracion_anios": 5,
+    "duracion_detalle": "5 años (10 ciclos)",
+    "pension_min_soles": 0,
+    "pension_max_soles": 1800,
+    "tiene_opcion_publica": true,
+    "riasec": {
+      "R": 1,
+      "I": 5,
+      "A": 1,
+      "S": 2,
+      "E": 5,
+      "C": 10
+    },
+    "grupo_mtpe": "Contabilidad e Impuestos",
+    "puestos_proyectados_2026": 3415,
+    "cursos_relacionados": [
+      "Matemática"
+    ],
+    "intereses_afines": [
+      "orden",
+      "números"
+    ],
+    "salario_egresado_min_soles": 1000,
+    "salario_egresado_max_soles": 2800,
+    "salario_fuente": "Mi Carrera MTPE 2024",
+    "demanda_laboral": "Alta",
+    "tendencia_sector": "Estable",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE 2024 / INEI Encuesta Egresados",
+    "tiempo_primer_empleo_ref": "~4.4 meses prom. general formal (<1 mes con prácticas); área de inserción rápida",
+    "tiempo_primer_empleo_fuente": "SUNEDU III/IV Informe Bienal / INEI Egresados (dato por área, no por carrera)",
+    "impacto_ia": "Alta",
+    "impacto_ia_detalle": "Contabilidad rutinaria muy automatizable; los contadores que dominen tecnología y auditoría estratégica crecen",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Becas institucionales",
+    "universidades_referencia_publica": [
+      "UNMSM",
+      "UNFV",
+      "UNT",
+      "UNSAAC"
+    ],
+    "universidades_referencia_privada": [
+      "PUCP",
+      "UPC",
+      "UPN",
+      "UTP"
+    ],
+    "disponibilidad_regiones": [
+      "Lima",
+      "Arequipa",
+      "Trujillo",
+      "Cusco",
+      "Piura",
+      "Huancayo",
+      "Iquitos",
+      "Chiclayo",
+      "Puno",
+      "Huaraz",
+      "Chimbote",
+      "Cajamarca",
+      "Jaén",
+      "Tacna",
+      "Ica",
+      "Ayacucho",
+      "Huánuco",
+      "Tingo María",
+      "Pucallpa",
+      "Tarapoto",
+      "Moquegua",
+      "Abancay",
+      "Andahuaylas",
+      "Puerto Maldonado",
+      "Chachapoyas"
+    ],
+    "modalidad": [
+      "Presencial",
+      "Virtual"
+    ],
+    "instituciones_becas_fuente": "SUNEDU Licenciadas / QS Latam 2024-2025 / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C18",
+      "C16",
+      "C37"
+    ],
+    "ruta_continuidad": "Especialización en Tributación o NIIF; Certificaciones CPA · ACCA",
+    "cursos_representativos": [
+      "Contabilidad financiera",
+      "Tributación",
+      "Costos",
+      "Auditoría",
+      "Sistemas contables"
+    ],
+    "salidas_laborales": [
+      "Contabilidad",
+      "Auditoría",
+      "Tributación"
+    ],
+    "requisitos": [
+      "Secundaria completa",
+      "examen de admisión"
+    ]
+  },
+  {
+    "id": "C18",
+    "nombre": "Economía",
+    "tipo": "Carrera universitaria",
+    "area": "Negocios",
+    "duracion_anios": 5,
+    "duracion_detalle": "5 años (10 ciclos)",
+    "pension_min_soles": 0,
+    "pension_max_soles": 2500,
+    "tiene_opcion_publica": true,
+    "riasec": {
+      "R": 1,
+      "I": 9,
+      "A": 1,
+      "S": 3,
+      "E": 7,
+      "C": 8
+    },
+    "grupo_mtpe": "Gestión y Administración",
+    "puestos_proyectados_2026": 3889,
+    "cursos_relacionados": [
+      "Matemática",
+      "Ciencias Sociales"
+    ],
+    "intereses_afines": [
+      "analizar",
+      "datos",
+      "sociedad"
+    ],
+    "salario_egresado_min_soles": 2384,
+    "salario_egresado_max_soles": 4400,
+    "salario_fuente": "Mi Carrera MTPE 2024",
+    "demanda_laboral": "Media-Alta",
+    "tendencia_sector": "Estable",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE 2024 / INEI Encuesta Egresados",
+    "tiempo_primer_empleo_ref": "~4.4 meses prom. general formal (<1 mes con prácticas); área de inserción rápida",
+    "tiempo_primer_empleo_fuente": "SUNEDU III/IV Informe Bienal / INEI Egresados (dato por área, no por carrera)",
+    "impacto_ia": "Media",
+    "impacto_ia_detalle": "Análisis cuantitativo asistido por IA; interpretación de política económica y asesoría estratégica permanecen",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Becas institucionales",
+    "universidades_referencia_publica": [
+      "UNMSM",
+      "UNFV",
+      "UNT"
+    ],
+    "universidades_referencia_privada": [
+      "PUCP",
+      "UP",
+      "UPC"
+    ],
+    "disponibilidad_regiones": [
+      "Lima",
+      "Arequipa",
+      "Trujillo",
+      "Cusco",
+      "Piura",
+      "Huancayo",
+      "Chiclayo",
+      "Puno",
+      "Huaraz",
+      "Jaén",
+      "Tacna",
+      "Ica",
+      "Ayacucho",
+      "Huánuco",
+      "Tingo María",
+      "Pucallpa",
+      "Tarapoto",
+      "Tumbes",
+      "Puerto Maldonado",
+      "Chachapoyas"
+    ],
+    "modalidad": [
+      "Presencial",
+      "Virtual"
+    ],
+    "instituciones_becas_fuente": "SUNEDU Licenciadas / QS Latam 2024-2025 / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C16",
+      "C17",
+      "C02"
+    ],
+    "ruta_continuidad": "Maestría en Economía o Finanzas; CFA",
+    "cursos_representativos": [
+      "Microeconomía",
+      "Macroeconomía",
+      "Econometría",
+      "Finanzas públicas"
+    ],
+    "salidas_laborales": [
+      "Análisis económico",
+      "Banca",
+      "Sector público"
+    ],
+    "requisitos": [
+      "Secundaria completa",
+      "examen de admisión",
+      "fuerte base en Matemática"
+    ]
+  },
+  {
+    "id": "C19",
+    "nombre": "Marketing",
+    "tipo": "Carrera universitaria",
+    "area": "Negocios",
+    "duracion_anios": 5,
+    "duracion_detalle": "5 años (10 ciclos)",
+    "pension_min_soles": 700,
+    "pension_max_soles": 2400,
+    "tiene_opcion_publica": false,
+    "riasec": {
+      "R": 1,
+      "I": 5,
+      "A": 8,
+      "S": 6,
+      "E": 9,
+      "C": 4
+    },
+    "grupo_mtpe": "Gestión y Administración",
+    "puestos_proyectados_2026": 3889,
+    "cursos_relacionados": [
+      "Comunicación",
+      "Arte y Cultura"
+    ],
+    "intereses_afines": [
+      "creatividad",
+      "negocios",
+      "redes sociales"
+    ],
+    "salario_egresado_min_soles": 2384,
+    "salario_egresado_max_soles": 4400,
+    "salario_fuente": "Mi Carrera MTPE 2024",
+    "demanda_laboral": "Alta",
+    "tendencia_sector": "En alza",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE 2024 / INEI Encuesta Egresados",
+    "tiempo_primer_empleo_ref": "~4.4 meses prom. general formal (<1 mes con prácticas); área de inserción rápida",
+    "tiempo_primer_empleo_fuente": "SUNEDU III/IV Informe Bienal / INEI Egresados (dato por área, no por carrera)",
+    "impacto_ia": "Media",
+    "impacto_ia_detalle": "Generación de contenido y análisis de datos con IA creciente; creatividad estratégica y empatía con cliente permanecen",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Becas institucionales",
+    "universidades_referencia_publica": [
+      "UNMSM"
+    ],
+    "universidades_referencia_privada": [
+      "PUCP",
+      "UPC",
+      "UPN",
+      "USIL",
+      "UPN"
+    ],
+    "disponibilidad_regiones": [
+      "Lima",
+      "Arequipa",
+      "Trujillo",
+      "Cusco",
+      "Piura",
+      "Huancayo",
+      "Chiclayo",
+      "Jaén",
+      "Tacna",
+      "Ica",
+      "Ayacucho",
+      "Pucallpa",
+      "Puerto Maldonado"
+    ],
+    "modalidad": [
+      "Presencial",
+      "Virtual"
+    ],
+    "instituciones_becas_fuente": "SUNEDU Licenciadas / QS Latam 2024-2025 / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C22",
+      "C26",
+      "C39"
+    ],
+    "ruta_continuidad": "Certificaciones Google Ads · HubSpot · Meta Blueprint; Maestría en Marketing Digital",
+    "cursos_representativos": [
+      "Marketing digital",
+      "Comportamiento del consumidor",
+      "Publicidad",
+      "Investigación de mercados"
+    ],
+    "salidas_laborales": [
+      "Marketing digital",
+      "Investigación de mercados",
+      "Gestión de marca"
+    ],
+    "requisitos": [
+      "Secundaria completa",
+      "examen de admisión"
+    ]
+  },
+  {
+    "id": "C20",
+    "nombre": "Negocios Internacionales",
+    "tipo": "Carrera universitaria",
+    "area": "Negocios",
+    "duracion_anios": 5,
+    "duracion_detalle": "5 años (10 ciclos)",
+    "pension_min_soles": 700,
+    "pension_max_soles": 2500,
+    "tiene_opcion_publica": false,
+    "riasec": {
+      "R": 1,
+      "I": 4,
+      "A": 2,
+      "S": 6,
+      "E": 9,
+      "C": 7
+    },
+    "grupo_mtpe": "Gestión y Administración",
+    "puestos_proyectados_2026": 3889,
+    "cursos_relacionados": [
+      "Inglés",
+      "Matemática"
+    ],
+    "intereses_afines": [
+      "idiomas",
+      "negocios",
+      "viajar"
+    ],
+    "salario_egresado_min_soles": 2000,
+    "salario_egresado_max_soles": 5000,
+    "salario_fuente": "Referencial sector / LinkedIn Salary",
+    "demanda_laboral": "Media-Alta",
+    "tendencia_sector": "En alza",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE (referencial área) / INEI / LinkedIn Perú 2024",
+    "tiempo_primer_empleo_ref": "~4.4 meses prom. general formal (<1 mes con prácticas); área de inserción rápida",
+    "tiempo_primer_empleo_fuente": "SUNEDU III/IV Informe Bienal / INEI Egresados (dato por área, no por carrera)",
+    "impacto_ia": "Media",
+    "impacto_ia_detalle": "Gestión documental de comercio exterior automatizable; negociación y relaciones internacionales permanecen",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Becas institucionales",
+    "universidades_referencia_publica": [
+      "UNMSM"
+    ],
+    "universidades_referencia_privada": [
+      "PUCP",
+      "UPC",
+      "UP",
+      "UPN"
+    ],
+    "disponibilidad_regiones": [
+      "Lima",
+      "Arequipa",
+      "Trujillo",
+      "Cusco",
+      "Piura",
+      "Huancayo",
+      "Chiclayo",
+      "Jaén",
+      "Tacna",
+      "Ica",
+      "Ayacucho",
+      "Pucallpa",
+      "Puerto Maldonado"
+    ],
+    "modalidad": [
+      "Presencial",
+      "Virtual"
+    ],
+    "instituciones_becas_fuente": "SUNEDU Licenciadas / QS Latam 2024-2025 / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C16",
+      "C18",
+      "C21"
+    ],
+    "ruta_continuidad": "Maestría en Comercio Internacional; Certificaciones en Gestión Aduanera",
+    "cursos_representativos": [
+      "Comercio exterior",
+      "Logística internacional",
+      "Inglés técnico",
+      "Derecho internacional"
+    ],
+    "salidas_laborales": [
+      "Comercio exterior",
+      "Aduanas",
+      "Ventas internacionales"
+    ],
+    "requisitos": [
+      "Secundaria completa",
+      "examen de admisión",
+      "inglés intermedio recomendado"
+    ]
+  },
+  {
+    "id": "C21",
+    "nombre": "Derecho",
+    "tipo": "Carrera universitaria",
+    "area": "Sociales y comunicación",
+    "duracion_anios": 6,
+    "duracion_detalle": "6 años (12 ciclos)",
+    "pension_min_soles": 0,
+    "pension_max_soles": 2200,
+    "tiene_opcion_publica": true,
+    "riasec": {
+      "R": 1,
+      "I": 7,
+      "A": 3,
+      "S": 7,
+      "E": 9,
+      "C": 7
+    },
+    "grupo_mtpe": null,
+    "puestos_proyectados_2026": null,
+    "cursos_relacionados": [
+      "Comunicación",
+      "Ciencias Sociales"
+    ],
+    "intereses_afines": [
+      "debatir",
+      "leer",
+      "justicia"
+    ],
+    "salario_egresado_min_soles": 1800,
+    "salario_egresado_max_soles": 6955,
+    "salario_fuente": "Mi Carrera MTPE 2024",
+    "demanda_laboral": "Alta",
+    "tendencia_sector": "Estable",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE 2024 / INEI Encuesta Egresados",
+    "tiempo_primer_empleo_ref": "~4.4 meses prom. general formal (<1 mes con prácticas); área de alta demanda privada",
+    "tiempo_primer_empleo_fuente": "SUNEDU III/IV Informe Bienal / INEI Egresados (dato por área, no por carrera)",
+    "impacto_ia": "Media",
+    "impacto_ia_detalle": "Investigación legal y redacción de contratos asistidas por IA; defensa oral y asesoría estratégica permanecen",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Becas institucionales",
+    "universidades_referencia_publica": [
+      "UNMSM",
+      "UNT",
+      "UNSA",
+      "UNSAAC"
+    ],
+    "universidades_referencia_privada": [
+      "PUCP",
+      "UP",
+      "UPC",
+      "USMP",
+      "USIL"
+    ],
+    "disponibilidad_regiones": [
+      "Lima",
+      "Trujillo",
+      "Cusco",
+      "Huancayo",
+      "Iquitos",
+      "Chiclayo",
+      "Puno",
+      "Huaraz",
+      "Chimbote",
+      "Cajamarca",
+      "Tacna",
+      "Ica",
+      "Ayacucho",
+      "Huánuco",
+      "Pucallpa",
+      "Tarapoto",
+      "Moquegua",
+      "Tumbes",
+      "Abancay",
+      "Puerto Maldonado",
+      "Chachapoyas"
+    ],
+    "modalidad": [
+      "Presencial"
+    ],
+    "instituciones_becas_fuente": "SUNEDU Licenciadas / QS Latam 2024-2025 / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C13",
+      "C22",
+      "C18"
+    ],
+    "ruta_continuidad": "Maestría en Derecho Corporativo o Penal; Especializaciones sectoriales",
+    "cursos_representativos": [
+      "Derecho civil",
+      "Derecho penal",
+      "Derecho constitucional",
+      "Procesal",
+      "Redacción jurídica"
+    ],
+    "salidas_laborales": [
+      "Abogacía",
+      "Asesoría legal",
+      "Sector público"
+    ],
+    "requisitos": [
+      "Secundaria completa",
+      "examen de admisión",
+      "examen de suficiencia académica en algunas"
+    ]
+  },
+  {
+    "id": "C22",
+    "nombre": "Ciencias de la Comunicación",
+    "tipo": "Carrera universitaria",
+    "area": "Sociales y comunicación",
+    "duracion_anios": 5,
+    "duracion_detalle": "5 años (10 ciclos)",
+    "pension_min_soles": 0,
+    "pension_max_soles": 2200,
+    "tiene_opcion_publica": true,
+    "riasec": {
+      "R": 2,
+      "I": 4,
+      "A": 9,
+      "S": 7,
+      "E": 7,
+      "C": 3
+    },
+    "grupo_mtpe": null,
+    "puestos_proyectados_2026": null,
+    "cursos_relacionados": [
+      "Comunicación",
+      "Arte y Cultura"
+    ],
+    "intereses_afines": [
+      "contar historias",
+      "medios",
+      "creatividad"
+    ],
+    "salario_egresado_min_soles": 1300,
+    "salario_egresado_max_soles": 3200,
+    "salario_fuente": "Mi Carrera MTPE 2024 / referencial",
+    "demanda_laboral": "Media",
+    "tendencia_sector": "Estable-En alza",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE 2024 / INEI Encuesta Egresados",
+    "tiempo_primer_empleo_ref": "~4.4 meses prom. general formal (<1 mes con prácticas)",
+    "tiempo_primer_empleo_fuente": "SUNEDU III/IV Informe Bienal / INEI Egresados (dato por área, no por carrera)",
+    "impacto_ia": "Media-Alta",
+    "impacto_ia_detalle": "Generación de contenido automatizable; periodismo de investigación · storytelling y comunicación de crisis permanecen",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Becas institucionales",
+    "universidades_referencia_publica": [
+      "UNMSM",
+      "UNT",
+      "UNSA"
+    ],
+    "universidades_referencia_privada": [
+      "PUCP",
+      "UPC",
+      "USIL",
+      "UPN"
+    ],
+    "disponibilidad_regiones": [
+      "Lima",
+      "Tacna",
+      "Ayacucho",
+      "Pucallpa"
+    ],
+    "modalidad": [
+      "Presencial",
+      "Virtual"
+    ],
+    "instituciones_becas_fuente": "SUNEDU Licenciadas / QS Latam 2024-2025 / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C19",
+      "C13",
+      "C26"
+    ],
+    "ruta_continuidad": "Especializaciones en Comunicación Digital o Producción Audiovisual; Maestría en Comunicación",
+    "cursos_representativos": [
+      "Periodismo",
+      "Comunicación corporativa",
+      "Producción audiovisual",
+      "Publicidad",
+      "Redes sociales"
+    ],
+    "salidas_laborales": [
+      "Periodismo",
+      "Comunicación corporativa",
+      "Producción audiovisual"
+    ],
+    "requisitos": [
+      "Secundaria completa",
+      "examen de admisión"
+    ]
+  },
+  {
+    "id": "C23",
+    "nombre": "Educación",
+    "tipo": "Carrera universitaria",
+    "area": "Sociales y comunicación",
+    "duracion_anios": 5,
+    "duracion_detalle": "5 años (10 ciclos)",
+    "pension_min_soles": 0,
+    "pension_max_soles": 1200,
+    "tiene_opcion_publica": true,
+    "riasec": {
+      "R": 1,
+      "I": 4,
+      "A": 5,
+      "S": 10,
+      "E": 5,
+      "C": 5
+    },
+    "grupo_mtpe": "Otros Programas en Educación",
+    "puestos_proyectados_2026": 1203,
+    "cursos_relacionados": [
+      "Comunicación",
+      "Ciencias Sociales"
+    ],
+    "intereses_afines": [
+      "enseñar",
+      "ayudar a personas"
+    ],
+    "salario_egresado_min_soles": 1800,
+    "salario_egresado_max_soles": 3500,
+    "salario_fuente": "Mi Carrera MTPE 2024 / CPM Perú 2024",
+    "demanda_laboral": "Media",
+    "tendencia_sector": "Estable",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE 2024 / INEI Encuesta Egresados",
+    "tiempo_primer_empleo_ref": "~4.4 meses prom. general formal (mayor espera o subempleo inicial en Educación/Humanidades)",
+    "tiempo_primer_empleo_fuente": "SUNEDU III/IV Informe Bienal / INEI Egresados (dato por área, no por carrera)",
+    "impacto_ia": "Media",
+    "impacto_ia_detalle": "IA como herramienta pedagógica; el vínculo humano docente-estudiante es insustituible",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Becas Vocación de Maestro PRONABEC",
+    "universidades_referencia_publica": [
+      "UNMSM",
+      "UNE (La Cantuta)",
+      "UNSAAC",
+      "UNT"
+    ],
+    "universidades_referencia_privada": [
+      "PUCP",
+      "UPC",
+      "USIL"
+    ],
+    "disponibilidad_regiones": [
+      "Lima",
+      "Trujillo",
+      "Cusco",
+      "Huancayo",
+      "Puno",
+      "Huaraz",
+      "Chimbote",
+      "Cajamarca",
+      "Tacna",
+      "Ayacucho",
+      "Huánuco",
+      "Pucallpa",
+      "Tarapoto",
+      "Moquegua",
+      "Tumbes",
+      "Abancay",
+      "Andahuaylas",
+      "Puerto Maldonado",
+      "Chachapoyas"
+    ],
+    "modalidad": [
+      "Presencial",
+      "Semipresencial"
+    ],
+    "instituciones_becas_fuente": "SUNEDU Licenciadas / QS Latam 2024-2025 / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C13",
+      "C24",
+      "C22"
+    ],
+    "ruta_continuidad": "Maestría en Educación; Certificaciones en Tecnología Educativa · EIB",
+    "cursos_representativos": [
+      "Pedagogía",
+      "Currículo",
+      "Psicología educativa",
+      "Gestión escolar",
+      "Didáctica"
+    ],
+    "salidas_laborales": [
+      "Docencia",
+      "Tutoría",
+      "Diseño de materiales"
+    ],
+    "requisitos": [
+      "Secundaria completa",
+      "examen de admisión",
+      "en algunas se requiere aptitud pedagógica"
+    ]
+  },
+  {
+    "id": "C24",
+    "nombre": "Trabajo Social",
+    "tipo": "Carrera universitaria",
+    "area": "Sociales y comunicación",
+    "duracion_anios": 5,
+    "duracion_detalle": "5 años (10 ciclos)",
+    "pension_min_soles": 0,
+    "pension_max_soles": 1300,
+    "tiene_opcion_publica": true,
+    "riasec": {
+      "R": 1,
+      "I": 4,
+      "A": 2,
+      "S": 10,
+      "E": 5,
+      "C": 5
+    },
+    "grupo_mtpe": null,
+    "puestos_proyectados_2026": null,
+    "cursos_relacionados": [
+      "Ciencias Sociales",
+      "Comunicación"
+    ],
+    "intereses_afines": [
+      "ayudar a personas",
+      "comunidad"
+    ],
+    "salario_egresado_min_soles": 2000,
+    "salario_egresado_max_soles": 3500,
+    "salario_fuente": "Referencial MTPE / sector social",
+    "demanda_laboral": "Media",
+    "tendencia_sector": "Estable",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE (referencial área) / INEI / LinkedIn Perú 2024",
+    "tiempo_primer_empleo_ref": "~4.4 meses prom. general formal (<1 mes con prácticas)",
+    "tiempo_primer_empleo_fuente": "SUNEDU III/IV Informe Bienal / INEI Egresados (dato por área, no por carrera)",
+    "impacto_ia": "Baja",
+    "impacto_ia_detalle": "El trabajo con comunidades y la intervención social requieren presencia humana y empatía directa",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Becas institucionales",
+    "universidades_referencia_publica": [
+      "UNMSM",
+      "UNFV"
+    ],
+    "universidades_referencia_privada": [
+      "PUCP",
+      "UPC"
+    ],
+    "disponibilidad_regiones": [
+      "Lima",
+      "Ayacucho"
+    ],
+    "modalidad": [
+      "Presencial"
+    ],
+    "instituciones_becas_fuente": "SUNEDU Licenciadas / QS Latam 2024-2025 / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C13",
+      "C23",
+      "C12"
+    ],
+    "ruta_continuidad": "Maestría en Gestión Social o Desarrollo Humano",
+    "cursos_representativos": [
+      "Trabajo comunitario",
+      "Políticas sociales",
+      "Gestión de proyectos",
+      "Psicología social"
+    ],
+    "salidas_laborales": [
+      "Programas sociales",
+      "Salud",
+      "Recursos humanos"
+    ],
+    "requisitos": [
+      "Secundaria completa",
+      "examen de admisión"
+    ]
+  },
+  {
+    "id": "C25",
+    "nombre": "Arquitectura",
+    "tipo": "Carrera universitaria",
+    "area": "Arte y diseño",
+    "duracion_anios": 5,
+    "duracion_detalle": "5 años (10 ciclos) + titulación",
+    "pension_min_soles": 0,
+    "pension_max_soles": 2700,
+    "tiene_opcion_publica": true,
+    "riasec": {
+      "R": 6,
+      "I": 6,
+      "A": 9,
+      "S": 3,
+      "E": 5,
+      "C": 5
+    },
+    "grupo_mtpe": "Construcción e Ingeniería Civil",
+    "puestos_proyectados_2026": 3163,
+    "cursos_relacionados": [
+      "Arte y Cultura",
+      "Matemática"
+    ],
+    "intereses_afines": [
+      "dibujar",
+      "diseño",
+      "construcción"
+    ],
+    "salario_egresado_min_soles": 1500,
+    "salario_egresado_max_soles": 3100,
+    "salario_fuente": "Mi Carrera MTPE 2024 / referencial",
+    "demanda_laboral": "Media-Alta",
+    "tendencia_sector": "Estable",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE 2024 / INEI Encuesta Egresados",
+    "tiempo_primer_empleo_ref": "~4.4 meses prom. general formal (<1 mes con prácticas)",
+    "tiempo_primer_empleo_fuente": "SUNEDU III/IV Informe Bienal / INEI Egresados (dato por área, no por carrera)",
+    "impacto_ia": "Media",
+    "impacto_ia_detalle": "BIM e IA generativa para diseño creciente; la conceptualización y supervisión de obra siguen siendo humanas",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Becas institucionales",
+    "universidades_referencia_publica": [
+      "UNMSM",
+      "UNI",
+      "UNT"
+    ],
+    "universidades_referencia_privada": [
+      "PUCP",
+      "UPC",
+      "UPN",
+      "USIL"
+    ],
+    "disponibilidad_regiones": [
+      "Lima",
+      "Huancayo",
+      "Chiclayo",
+      "Puno",
+      "Huaraz",
+      "Tacna",
+      "Huánuco",
+      "Tarapoto",
+      "Chachapoyas"
+    ],
+    "modalidad": [
+      "Presencial"
+    ],
+    "instituciones_becas_fuente": "SUNEDU Licenciadas / QS Latam 2024-2025 / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C26",
+      "C07",
+      "C22"
+    ],
+    "ruta_continuidad": "Maestría en Arquitectura · Urbanismo · Gestión de proyectos; Certificaciones BIM (Revit)",
+    "cursos_representativos": [
+      "Historia de la arquitectura",
+      "Diseño arquitectónico",
+      "Estructuras",
+      "Urbanismo"
+    ],
+    "salidas_laborales": [
+      "Diseño arquitectónico",
+      "Urbanismo",
+      "Supervisión"
+    ],
+    "requisitos": [
+      "Secundaria completa",
+      "examen de admisión y de aptitud (dibujo/espacio)"
+    ]
+  },
+  {
+    "id": "C26",
+    "nombre": "Diseño Gráfico",
+    "tipo": "Carrera universitaria",
+    "area": "Arte y diseño",
+    "duracion_anios": 5,
+    "duracion_detalle": "5 años (10 ciclos)",
+    "pension_min_soles": 600,
+    "pension_max_soles": 2300,
+    "tiene_opcion_publica": false,
+    "riasec": {
+      "R": 2,
+      "I": 3,
+      "A": 10,
+      "S": 3,
+      "E": 5,
+      "C": 3
+    },
+    "grupo_mtpe": null,
+    "puestos_proyectados_2026": null,
+    "cursos_relacionados": [
+      "Arte y Cultura",
+      "Comunicación"
+    ],
+    "intereses_afines": [
+      "dibujar",
+      "creatividad",
+      "diseño"
+    ],
+    "salario_egresado_min_soles": 1200,
+    "salario_egresado_max_soles": 2800,
+    "salario_fuente": "Mi Carrera MTPE 2024 / ISIL / SISE 2024",
+    "demanda_laboral": "Media",
+    "tendencia_sector": "Estable-En alza",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE 2024 / INEI Encuesta Egresados",
+    "tiempo_primer_empleo_ref": "~4.4 meses prom. general formal (<1 mes con prácticas)",
+    "tiempo_primer_empleo_fuente": "SUNEDU III/IV Informe Bienal / INEI Egresados (dato por área, no por carrera)",
+    "impacto_ia": "Alta",
+    "impacto_ia_detalle": "Generación de imágenes y diseño básico muy automatizable; el branding estratégico y UX/UI siguen siendo humanos",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Becas institucionales",
+    "universidades_referencia_publica": [
+      "Sin oferta pública sólida a nivel nacional"
+    ],
+    "universidades_referencia_privada": [
+      "PUCP",
+      "ISIL",
+      "UCAL",
+      "UPN",
+      "UPC"
+    ],
+    "disponibilidad_regiones": [
+      "Lima"
+    ],
+    "modalidad": [
+      "Presencial",
+      "Virtual"
+    ],
+    "instituciones_becas_fuente": "SUNEDU Licenciadas / QS Latam 2024-2025 / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C22",
+      "C30",
+      "C39"
+    ],
+    "ruta_continuidad": "Especializaciones en UX/UI · Branding · Motion Graphics; Certificaciones Adobe",
+    "cursos_representativos": [
+      "Diseño tipográfico",
+      "Identidad visual",
+      "Fotografía",
+      "Diseño digital",
+      "Ilustración"
+    ],
+    "salidas_laborales": [
+      "Diseño de marca",
+      "Diseño digital",
+      "Ilustración"
+    ],
+    "requisitos": [
+      "Secundaria completa",
+      "algunas instituciones piden prueba de aptitud artística"
+    ]
+  },
+  {
+    "id": "C27",
+    "nombre": "Desarrollo de Software",
+    "tipo": "Programa técnico",
+    "area": "Tecnología",
+    "duracion_anios": 3,
+    "duracion_detalle": "3 años (6 ciclos)",
+    "pension_min_soles": 0,
+    "pension_max_soles": 900,
+    "tiene_opcion_publica": true,
+    "riasec": {
+      "R": 5,
+      "I": 9,
+      "A": 4,
+      "S": 2,
+      "E": 3,
+      "C": 7
+    },
+    "grupo_mtpe": "Sistemas y Cómputo",
+    "puestos_proyectados_2026": 1878,
+    "cursos_relacionados": [
+      "Matemática",
+      "Inglés"
+    ],
+    "intereses_afines": [
+      "programar",
+      "crear aplicaciones"
+    ],
+    "salario_egresado_min_soles": 1500,
+    "salario_egresado_max_soles": 3500,
+    "salario_fuente": "Referencial MTPE / sector tech",
+    "demanda_laboral": "Alta",
+    "tendencia_sector": "En alza fuerte",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE (referencial área) / INEI / LinkedIn Perú 2024",
+    "tiempo_primer_empleo_ref": "Dato no desagregado en fuentes abiertas (requiere consulta directa en Mi Carrera)",
+    "tiempo_primer_empleo_fuente": "No disponible en fuentes abiertas",
+    "impacto_ia": "Media-Alta",
+    "impacto_ia_detalle": "Automatiza partes del código; los perfiles técnicos con especialización en cloud y DevOps tienen alta demanda",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Beca18 (institutos públicos elegibles)",
+    "universidades_referencia_publica": [
+      "IEST públicos regionales"
+    ],
+    "universidades_referencia_privada": [
+      "CIBERTEC",
+      "IDAT",
+      "SENATI priv."
+    ],
+    "disponibilidad_regiones": [
+      "Lima",
+      "Arequipa",
+      "Trujillo"
+    ],
+    "modalidad": [
+      "Presencial",
+      "Semipresencial"
+    ],
+    "instituciones_becas_fuente": "MINEDU SIGA / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C30",
+      "C01",
+      "C03"
+    ],
+    "ruta_continuidad": "Puede convalidar materias en universidades con articulación; Certificaciones AWS/Google/Azure",
+    "cursos_representativos": [
+      "Programación web",
+      "Bases de datos",
+      "Control de versiones",
+      "Metodologías ágiles"
+    ],
+    "salidas_laborales": [
+      "Programación",
+      "Soporte de aplicaciones",
+      "Pruebas de software"
+    ],
+    "requisitos": [
+      "Secundaria completa",
+      "evaluación de ingreso"
+    ]
+  },
+  {
+    "id": "C28",
+    "nombre": "Redes y Computación en la Nube",
+    "tipo": "Programa técnico",
+    "area": "Tecnología",
+    "duracion_anios": 3,
+    "duracion_detalle": "3 años (6 ciclos)",
+    "pension_min_soles": 0,
+    "pension_max_soles": 900,
+    "tiene_opcion_publica": true,
+    "riasec": {
+      "R": 7,
+      "I": 8,
+      "A": 1,
+      "S": 2,
+      "E": 3,
+      "C": 7
+    },
+    "grupo_mtpe": "Sistemas y Cómputo",
+    "puestos_proyectados_2026": 1878,
+    "cursos_relacionados": [
+      "Matemática",
+      "Inglés"
+    ],
+    "intereses_afines": [
+      "tecnología",
+      "redes",
+      "armar cosas"
+    ],
+    "salario_egresado_min_soles": 1800,
+    "salario_egresado_max_soles": 4500,
+    "salario_fuente": "Referencial MTPE / sector tech",
+    "demanda_laboral": "Alta",
+    "tendencia_sector": "En alza fuerte",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE (referencial área) / INEI / LinkedIn Perú 2024",
+    "tiempo_primer_empleo_ref": "Dato no desagregado en fuentes abiertas (requiere consulta directa en Mi Carrera)",
+    "tiempo_primer_empleo_fuente": "No disponible en fuentes abiertas",
+    "impacto_ia": "Baja-Media",
+    "impacto_ia_detalle": "La gestión de infraestructura cloud crece enormemente; IA automatiza monitoreo básico pero no arquitectura",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Beca18 (institutos públicos)",
+    "universidades_referencia_publica": [
+      "IEST públicos regionales"
+    ],
+    "universidades_referencia_privada": [
+      "CIBERTEC",
+      "IDAT",
+      "Tecsup"
+    ],
+    "disponibilidad_regiones": [
+      "Lima",
+      "Arequipa",
+      "Trujillo"
+    ],
+    "modalidad": [
+      "Presencial",
+      "Semipresencial"
+    ],
+    "instituciones_becas_fuente": "MINEDU SIGA / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C04",
+      "C01",
+      "C29"
+    ],
+    "ruta_continuidad": "Certificaciones CCNA · AWS · Azure · Google Cloud; articulación universitaria disponible",
+    "cursos_representativos": [
+      "Redes de computadoras",
+      "Virtualización",
+      "Cloud AWS/Azure",
+      "Seguridad básica"
+    ],
+    "salidas_laborales": [
+      "Administración de redes",
+      "Soporte en la nube",
+      "Infraestructura"
+    ],
+    "requisitos": [
+      "Secundaria completa",
+      "evaluación de ingreso"
+    ]
+  },
+  {
+    "id": "C29",
+    "nombre": "Soporte de Tecnologías de la Información",
+    "tipo": "Programa técnico",
+    "area": "Tecnología",
+    "duracion_anios": 3,
+    "duracion_detalle": "3 años (6 ciclos)",
+    "pension_min_soles": 0,
+    "pension_max_soles": 700,
+    "tiene_opcion_publica": true,
+    "riasec": {
+      "R": 7,
+      "I": 6,
+      "A": 1,
+      "S": 6,
+      "E": 3,
+      "C": 7
+    },
+    "grupo_mtpe": "Sistemas y Cómputo",
+    "puestos_proyectados_2026": 1878,
+    "cursos_relacionados": [
+      "Matemática",
+      "Educación para el Trabajo"
+    ],
+    "intereses_afines": [
+      "reparar equipos",
+      "ayudar a personas"
+    ],
+    "salario_egresado_min_soles": 1450,
+    "salario_egresado_max_soles": 1800,
+    "salario_fuente": "Mi Carrera MTPE 2024 / Indeed Perú 2024",
+    "demanda_laboral": "Alta",
+    "tendencia_sector": "Estable",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE 2024 / INEI Encuesta Egresados",
+    "tiempo_primer_empleo_ref": "Dato no desagregado en fuentes abiertas (requiere consulta directa en Mi Carrera)",
+    "tiempo_primer_empleo_fuente": "No disponible en fuentes abiertas",
+    "impacto_ia": "Media",
+    "impacto_ia_detalle": "Soporte básico cada vez más automatizado; roles de N2/N3 y administración de sistemas mantienen alta demanda",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Beca18 (institutos públicos)",
+    "universidades_referencia_publica": [
+      "IEST públicos regionales (ej. IESTP)"
+    ],
+    "universidades_referencia_privada": [
+      "CIBERTEC",
+      "IDAT",
+      "UTP técnico"
+    ],
+    "disponibilidad_regiones": [
+      "Lima",
+      "Arequipa",
+      "Trujillo",
+      "Regiones"
+    ],
+    "modalidad": [
+      "Presencial"
+    ],
+    "instituciones_becas_fuente": "MINEDU SIGA / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C28",
+      "C27",
+      "C31"
+    ],
+    "ruta_continuidad": "Certificaciones CompTIA A+ · ITIL; articulación a Ing. de Sistemas en algunas universidades",
+    "cursos_representativos": [
+      "Soporte técnico",
+      "Sistemas operativos",
+      "Redes básicas",
+      "Atención al usuario"
+    ],
+    "salidas_laborales": [
+      "Mesa de ayuda",
+      "Soporte técnico",
+      "Mantenimiento"
+    ],
+    "requisitos": [
+      "Secundaria completa"
+    ]
+  },
+  {
+    "id": "C30",
+    "nombre": "Diseño y Desarrollo Web",
+    "tipo": "Programa técnico",
+    "area": "Tecnología",
+    "duracion_anios": 3,
+    "duracion_detalle": "3 años (6 ciclos)",
+    "pension_min_soles": 350,
+    "pension_max_soles": 900,
+    "tiene_opcion_publica": false,
+    "riasec": {
+      "R": 3,
+      "I": 6,
+      "A": 9,
+      "S": 3,
+      "E": 4,
+      "C": 5
+    },
+    "grupo_mtpe": "Sistemas y Cómputo",
+    "puestos_proyectados_2026": 1878,
+    "cursos_relacionados": [
+      "Arte y Cultura",
+      "Inglés"
+    ],
+    "intereses_afines": [
+      "diseño",
+      "programar"
+    ],
+    "salario_egresado_min_soles": 1200,
+    "salario_egresado_max_soles": 3000,
+    "salario_fuente": "Referencial sector / LinkedIn Perú 2024",
+    "demanda_laboral": "Alta",
+    "tendencia_sector": "En alza",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE (referencial área) / INEI / LinkedIn Perú 2024",
+    "tiempo_primer_empleo_ref": "Dato no desagregado en fuentes abiertas (requiere consulta directa en Mi Carrera)",
+    "tiempo_primer_empleo_fuente": "No disponible en fuentes abiertas",
+    "impacto_ia": "Alta",
+    "impacto_ia_detalle": "El diseño básico con plantillas se automatiza; el desarrollo frontend avanzado y UX/UI siguen siendo humanos",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Beca18 (institutos privados elegibles)",
+    "universidades_referencia_publica": [
+      "Sin oferta pública sólida"
+    ],
+    "universidades_referencia_privada": [
+      "CIBERTEC",
+      "ISIL",
+      "UPN técnico"
+    ],
+    "disponibilidad_regiones": [
+      "Lima",
+      "Arequipa",
+      "Trujillo"
+    ],
+    "modalidad": [
+      "Presencial",
+      "Virtual"
+    ],
+    "instituciones_becas_fuente": "MINEDU SIGA / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C26",
+      "C27",
+      "C39"
+    ],
+    "ruta_continuidad": "Certificaciones en React · UX Design (Google) · WordPress; portafolio como requisito laboral",
+    "cursos_representativos": [
+      "HTML/CSS",
+      "JavaScript",
+      "UX/UI",
+      "Bases de datos",
+      "Frameworks web"
+    ],
+    "salidas_laborales": [
+      "Desarrollo web",
+      "Maquetación",
+      "Diseño de interfaces"
+    ],
+    "requisitos": [
+      "Secundaria completa"
+    ]
+  },
+  {
+    "id": "C31",
+    "nombre": "Electrónica y Automatización Industrial",
+    "tipo": "Programa técnico",
+    "area": "Industria",
+    "duracion_anios": 3,
+    "duracion_detalle": "3 años (6 ciclos)",
+    "pension_min_soles": 0,
+    "pension_max_soles": 1000,
+    "tiene_opcion_publica": true,
+    "riasec": {
+      "R": 9,
+      "I": 7,
+      "A": 1,
+      "S": 1,
+      "E": 3,
+      "C": 6
+    },
+    "grupo_mtpe": "Electricidad y Energía",
+    "puestos_proyectados_2026": 2405,
+    "cursos_relacionados": [
+      "Matemática",
+      "Ciencia y Tecnología"
+    ],
+    "intereses_afines": [
+      "robótica",
+      "armar cosas",
+      "máquinas"
+    ],
+    "salario_egresado_min_soles": 1500,
+    "salario_egresado_max_soles": 4000,
+    "salario_fuente": "Referencial MTPE / sector industrial",
+    "demanda_laboral": "Alta",
+    "tendencia_sector": "En alza",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE (referencial área) / INEI / LinkedIn Perú 2024",
+    "tiempo_primer_empleo_ref": "Dato no desagregado en fuentes abiertas (requiere consulta directa en Mi Carrera)",
+    "tiempo_primer_empleo_fuente": "No disponible en fuentes abiertas",
+    "impacto_ia": "Media",
+    "impacto_ia_detalle": "La automatización crece pero necesita técnicos que instalen, programen y mantengan los sistemas",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Beca18 (institutos públicos)",
+    "universidades_referencia_publica": [
+      "IEST públicos regionales (ej. IESTP)"
+    ],
+    "universidades_referencia_privada": [
+      "Tecsup",
+      "SENATI",
+      "CIBERTEC"
+    ],
+    "disponibilidad_regiones": [
+      "Lima",
+      "Arequipa",
+      "Trujillo",
+      "Cusco",
+      "Piura",
+      "Huancayo",
+      "Iquitos",
+      "Chiclayo",
+      "Puno",
+      "Huaraz",
+      "Cajamarca",
+      "Tacna",
+      "Ica",
+      "Ayacucho",
+      "Huánuco",
+      "Pucallpa",
+      "Moquegua",
+      "Tumbes",
+      "Abancay"
+    ],
+    "modalidad": [
+      "Presencial"
+    ],
+    "instituciones_becas_fuente": "MINEDU SIGA / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C05",
+      "C33",
+      "C08"
+    ],
+    "ruta_continuidad": "Certificaciones en PLC Siemens · Allen Bradley; articulación a Ing. Electrónica",
+    "cursos_representativos": [
+      "Electrónica industrial",
+      "PLCs",
+      "Automatización",
+      "Instrumentación",
+      "Mantenimiento"
+    ],
+    "salidas_laborales": [
+      "Automatización",
+      "Instrumentación",
+      "Mantenimiento"
+    ],
+    "requisitos": [
+      "Secundaria completa",
+      "evaluación de ingreso"
+    ]
+  },
+  {
+    "id": "C32",
+    "nombre": "Mecatrónica Automotriz",
+    "tipo": "Programa técnico",
+    "area": "Industria",
+    "duracion_anios": 3,
+    "duracion_detalle": "3 años (6 ciclos)",
+    "pension_min_soles": 0,
+    "pension_max_soles": 1100,
+    "tiene_opcion_publica": true,
+    "riasec": {
+      "R": 10,
+      "I": 6,
+      "A": 1,
+      "S": 2,
+      "E": 3,
+      "C": 5
+    },
+    "grupo_mtpe": "Mecánica y Metalúrgica",
+    "puestos_proyectados_2026": 7338,
+    "cursos_relacionados": [
+      "Ciencia y Tecnología",
+      "Educación para el Trabajo"
+    ],
+    "intereses_afines": [
+      "autos",
+      "reparar equipos",
+      "máquinas"
+    ],
+    "salario_egresado_min_soles": 1200,
+    "salario_egresado_max_soles": 3500,
+    "salario_fuente": "Referencial MTPE / sector automotriz",
+    "demanda_laboral": "Alta",
+    "tendencia_sector": "Estable",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE (referencial área) / INEI / LinkedIn Perú 2024",
+    "tiempo_primer_empleo_ref": "Dato no desagregado en fuentes abiertas (requiere consulta directa en Mi Carrera)",
+    "tiempo_primer_empleo_fuente": "No disponible en fuentes abiertas",
+    "impacto_ia": "Media",
+    "impacto_ia_detalle": "Vehículos eléctricos e híbridos aumentan la demanda de técnicos especializados en diagnóstico computarizado",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Beca18 (institutos públicos)",
+    "universidades_referencia_publica": [
+      "IEST públicos regionales (ej. IESTP)"
+    ],
+    "universidades_referencia_privada": [
+      "Tecsup",
+      "SENATI",
+      "CIBERTEC"
+    ],
+    "disponibilidad_regiones": [
+      "Lima",
+      "Arequipa",
+      "Trujillo",
+      "Cusco",
+      "Piura",
+      "Huancayo",
+      "Iquitos",
+      "Chiclayo",
+      "Puno",
+      "Huaraz",
+      "Cajamarca",
+      "Tacna",
+      "Ica",
+      "Ayacucho",
+      "Huánuco",
+      "Pucallpa",
+      "Moquegua",
+      "Tumbes",
+      "Abancay"
+    ],
+    "modalidad": [
+      "Presencial"
+    ],
+    "instituciones_becas_fuente": "MINEDU SIGA / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C08",
+      "C31",
+      "C33"
+    ],
+    "ruta_continuidad": "Certificaciones de marca (Toyota · Hyundai); especialización en vehículos eléctricos",
+    "cursos_representativos": [
+      "Mecánica automotriz",
+      "Electricidad vehicular",
+      "Diagnóstico computarizado",
+      "Motores"
+    ],
+    "salidas_laborales": [
+      "Diagnóstico automotriz",
+      "Talleres",
+      "Concesionarios"
+    ],
+    "requisitos": [
+      "Secundaria completa",
+      "evaluación de ingreso"
+    ]
+  },
+  {
+    "id": "C33",
+    "nombre": "Electricidad Industrial",
+    "tipo": "Programa técnico",
+    "area": "Industria",
+    "duracion_anios": 3,
+    "duracion_detalle": "3 años (6 ciclos)",
+    "pension_min_soles": 0,
+    "pension_max_soles": 900,
+    "tiene_opcion_publica": true,
+    "riasec": {
+      "R": 10,
+      "I": 5,
+      "A": 1,
+      "S": 2,
+      "E": 3,
+      "C": 6
+    },
+    "grupo_mtpe": "Electricidad y Energía",
+    "puestos_proyectados_2026": 2405,
+    "cursos_relacionados": [
+      "Matemática",
+      "Ciencia y Tecnología"
+    ],
+    "intereses_afines": [
+      "instalaciones",
+      "trabajo manual de precisión"
+    ],
+    "salario_egresado_min_soles": 2000,
+    "salario_egresado_max_soles": 5000,
+    "salario_fuente": "Mi Carrera MTPE 2024 (Cibertec referencia)",
+    "demanda_laboral": "Alta",
+    "tendencia_sector": "En alza",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE 2024 / INEI Encuesta Egresados",
+    "tiempo_primer_empleo_ref": "Dato no desagregado en fuentes abiertas (requiere consulta directa en Mi Carrera)",
+    "tiempo_primer_empleo_fuente": "No disponible en fuentes abiertas",
+    "impacto_ia": "Baja-Media",
+    "impacto_ia_detalle": "Instalaciones eléctricas industriales crecen con la electrificación; presencia en campo es irreemplazable",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Beca18 (institutos públicos)",
+    "universidades_referencia_publica": [
+      "IEST públicos regionales (ej. IESTP)"
+    ],
+    "universidades_referencia_privada": [
+      "Tecsup",
+      "SENATI",
+      "CIBERTEC"
+    ],
+    "disponibilidad_regiones": [
+      "Lima",
+      "Arequipa",
+      "Trujillo",
+      "Cusco",
+      "Piura",
+      "Huancayo",
+      "Iquitos",
+      "Chiclayo",
+      "Puno",
+      "Huaraz",
+      "Cajamarca",
+      "Tacna",
+      "Ica",
+      "Ayacucho",
+      "Huánuco",
+      "Pucallpa",
+      "Moquegua",
+      "Tumbes",
+      "Abancay"
+    ],
+    "modalidad": [
+      "Presencial"
+    ],
+    "instituciones_becas_fuente": "MINEDU SIGA / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C31",
+      "C05",
+      "C08"
+    ],
+    "ruta_continuidad": "Certificaciones en instalaciones eléctricas · Tableros · Energías renovables",
+    "cursos_representativos": [
+      "Instalaciones eléctricas",
+      "Tableros eléctricos",
+      "Mantenimiento",
+      "Seguridad eléctrica"
+    ],
+    "salidas_laborales": [
+      "Instalaciones eléctricas",
+      "Mantenimiento",
+      "Energía"
+    ],
+    "requisitos": [
+      "Secundaria completa"
+    ]
+  },
+  {
+    "id": "C34",
+    "nombre": "Enfermería Técnica",
+    "tipo": "Programa técnico",
+    "area": "Salud",
+    "duracion_anios": 3,
+    "duracion_detalle": "3 años (6 ciclos)",
+    "pension_min_soles": 0,
+    "pension_max_soles": 700,
+    "tiene_opcion_publica": true,
+    "riasec": {
+      "R": 5,
+      "I": 5,
+      "A": 1,
+      "S": 10,
+      "E": 2,
+      "C": 6
+    },
+    "grupo_mtpe": "Enfermería",
+    "puestos_proyectados_2026": 713,
+    "cursos_relacionados": [
+      "Ciencia y Tecnología"
+    ],
+    "intereses_afines": [
+      "salud",
+      "ayudar a personas"
+    ],
+    "salario_egresado_min_soles": 1200,
+    "salario_egresado_max_soles": 2256,
+    "salario_fuente": "Mi Carrera MTPE 2024 / MINSA referencial",
+    "demanda_laboral": "Alta",
+    "tendencia_sector": "En alza",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE 2024 / INEI Encuesta Egresados",
+    "tiempo_primer_empleo_ref": "Dato no desagregado en fuentes abiertas (requiere consulta directa en Mi Carrera)",
+    "tiempo_primer_empleo_fuente": "No disponible en fuentes abiertas",
+    "impacto_ia": "Baja",
+    "impacto_ia_detalle": "El cuidado directo de pacientes es insustituible; la demanda crece con el envejecimiento poblacional",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Beca18 (institutos públicos)",
+    "universidades_referencia_publica": [
+      "ESTP MINSA",
+      "institutos públicos regionales"
+    ],
+    "universidades_referencia_privada": [
+      "Instituto San Fernando",
+      "institutos privados regionales"
+    ],
+    "disponibilidad_regiones": [
+      "Lima",
+      "Arequipa",
+      "Trujillo",
+      "Regiones (alta demanda)"
+    ],
+    "modalidad": [
+      "Presencial"
+    ],
+    "instituciones_becas_fuente": "MINEDU SIGA / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C12",
+      "C15",
+      "C11"
+    ],
+    "ruta_continuidad": "Articulación a Enfermería universitaria disponible; especializaciones en UCI o emergencias",
+    "cursos_representativos": [
+      "Anatomía",
+      "Clínica de enfermería",
+      "Primeros auxilios",
+      "Farmacología básica",
+      "Salud comunitaria"
+    ],
+    "salidas_laborales": [
+      "Clínicas y postas",
+      "Cuidado de pacientes",
+      "Campañas de salud"
+    ],
+    "requisitos": [
+      "Secundaria completa",
+      "examen médico para prácticas"
+    ]
+  },
+  {
+    "id": "C35",
+    "nombre": "Gastronomía",
+    "tipo": "Programa técnico",
+    "area": "Servicios",
+    "duracion_anios": 3,
+    "duracion_detalle": "3 años (6 ciclos)",
+    "pension_min_soles": 0,
+    "pension_max_soles": 1500,
+    "tiene_opcion_publica": true,
+    "riasec": {
+      "R": 7,
+      "I": 2,
+      "A": 8,
+      "S": 5,
+      "E": 6,
+      "C": 4
+    },
+    "grupo_mtpe": "Hotelería Restaurantes y Gastronomía",
+    "puestos_proyectados_2026": 593,
+    "cursos_relacionados": [
+      "Educación para el Trabajo",
+      "Arte y Cultura"
+    ],
+    "intereses_afines": [
+      "cocinar",
+      "creatividad",
+      "emprender"
+    ],
+    "salario_egresado_min_soles": 1000,
+    "salario_egresado_max_soles": 2400,
+    "salario_fuente": "Mi Carrera MTPE 2024 (tunorte.pe referencia)",
+    "demanda_laboral": "Media-Alta",
+    "tendencia_sector": "Estable-En alza",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE 2024 / INEI Encuesta Egresados",
+    "tiempo_primer_empleo_ref": "Dato no desagregado en fuentes abiertas (requiere consulta directa en Mi Carrera)",
+    "tiempo_primer_empleo_fuente": "No disponible en fuentes abiertas",
+    "impacto_ia": "Baja",
+    "impacto_ia_detalle": "La creatividad culinaria y la experiencia del comensal son irreemplazables; el sector gastronómico peruano crece globalmente",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Beca18 (institutos privados elegibles)",
+    "universidades_referencia_publica": [
+      "Sin oferta pública sólida"
+    ],
+    "universidades_referencia_privada": [
+      "Le Cordon Bleu",
+      "D'Gallia",
+      "institutos regionales"
+    ],
+    "disponibilidad_regiones": [
+      "Lima",
+      "Arequipa",
+      "Trujillo",
+      "Cusco"
+    ],
+    "modalidad": [
+      "Presencial"
+    ],
+    "instituciones_becas_fuente": "MINEDU SIGA / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C40",
+      "C36",
+      "C26"
+    ],
+    "ruta_continuidad": "Especializaciones en Pastelería · Cocina internacional · Gestión de restaurantes",
+    "cursos_representativos": [
+      "Técnicas culinarias",
+      "Pastelería",
+      "Gestión de cocina",
+      "Inocuidad alimentaria"
+    ],
+    "salidas_laborales": [
+      "Cocina",
+      "Pastelería",
+      "Negocio propio"
+    ],
+    "requisitos": [
+      "Secundaria completa",
+      "costo de insumos y uniforme propio"
+    ]
+  },
+  {
+    "id": "C36",
+    "nombre": "Administración de Empresas (técnica)",
+    "tipo": "Programa técnico",
+    "area": "Negocios",
+    "duracion_anios": 3,
+    "duracion_detalle": "3 años (6 ciclos)",
+    "pension_min_soles": 0,
+    "pension_max_soles": 800,
+    "tiene_opcion_publica": true,
+    "riasec": {
+      "R": 1,
+      "I": 3,
+      "A": 2,
+      "S": 6,
+      "E": 8,
+      "C": 9
+    },
+    "grupo_mtpe": "Gestión y Administración",
+    "puestos_proyectados_2026": 5943,
+    "cursos_relacionados": [
+      "Matemática",
+      "Comunicación"
+    ],
+    "intereses_afines": [
+      "organizar",
+      "negocios",
+      "emprender"
+    ],
+    "salario_egresado_min_soles": 1000,
+    "salario_egresado_max_soles": 2000,
+    "salario_fuente": "Referencial MTPE / sector servicios",
+    "demanda_laboral": "Alta",
+    "tendencia_sector": "Estable",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE (referencial área) / INEI / LinkedIn Perú 2024",
+    "tiempo_primer_empleo_ref": "Dato no desagregado en fuentes abiertas (requiere consulta directa en Mi Carrera)",
+    "tiempo_primer_empleo_fuente": "No disponible en fuentes abiertas",
+    "impacto_ia": "Alta",
+    "impacto_ia_detalle": "Tareas administrativas rutinarias muy automatizables; los técnicos que dominen herramientas digitales son más empleables",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Beca18 (institutos públicos)",
+    "universidades_referencia_publica": [
+      "IEST públicos regionales (ej. IESTP)"
+    ],
+    "universidades_referencia_privada": [
+      "CIBERTEC",
+      "IDAT",
+      "UTP técnico"
+    ],
+    "disponibilidad_regiones": [
+      "Lima",
+      "Arequipa",
+      "Trujillo",
+      "Regiones"
+    ],
+    "modalidad": [
+      "Presencial",
+      "Semipresencial"
+    ],
+    "instituciones_becas_fuente": "MINEDU SIGA / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C16",
+      "C38",
+      "C37"
+    ],
+    "ruta_continuidad": "Articulación a Administración universitaria disponible; Certificaciones en Excel · ERP · Contabilidad",
+    "cursos_representativos": [
+      "Administración",
+      "Recursos humanos básico",
+      "Contabilidad básica",
+      "Atención al cliente"
+    ],
+    "salidas_laborales": [
+      "Asistencia administrativa",
+      "Ventas",
+      "Negocio propio"
+    ],
+    "requisitos": [
+      "Secundaria completa"
+    ]
+  },
+  {
+    "id": "C37",
+    "nombre": "Contabilidad (técnica)",
+    "tipo": "Programa técnico",
+    "area": "Negocios",
+    "duracion_anios": 3,
+    "duracion_detalle": "3 años (6 ciclos)",
+    "pension_min_soles": 0,
+    "pension_max_soles": 700,
+    "tiene_opcion_publica": true,
+    "riasec": {
+      "R": 1,
+      "I": 4,
+      "A": 1,
+      "S": 2,
+      "E": 4,
+      "C": 10
+    },
+    "grupo_mtpe": "Contabilidad e Impuestos",
+    "puestos_proyectados_2026": 2449,
+    "cursos_relacionados": [
+      "Matemática"
+    ],
+    "intereses_afines": [
+      "orden",
+      "números"
+    ],
+    "salario_egresado_min_soles": 900,
+    "salario_egresado_max_soles": 1800,
+    "salario_fuente": "Referencial MTPE / sector contable",
+    "demanda_laboral": "Alta",
+    "tendencia_sector": "Estable",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE (referencial área) / INEI / LinkedIn Perú 2024",
+    "tiempo_primer_empleo_ref": "Dato no desagregado en fuentes abiertas (requiere consulta directa en Mi Carrera)",
+    "tiempo_primer_empleo_fuente": "No disponible en fuentes abiertas",
+    "impacto_ia": "Alta",
+    "impacto_ia_detalle": "Contabilidad rutinaria muy automatizable; los técnicos que aprendan software contable son más empleables",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Beca18 (institutos públicos)",
+    "universidades_referencia_publica": [
+      "Institutos públicos regionales"
+    ],
+    "universidades_referencia_privada": [
+      "CIBERTEC",
+      "IDAT",
+      "institutos privados"
+    ],
+    "disponibilidad_regiones": [
+      "Lima",
+      "Arequipa",
+      "Trujillo",
+      "Regiones"
+    ],
+    "modalidad": [
+      "Presencial",
+      "Semipresencial"
+    ],
+    "instituciones_becas_fuente": "MINEDU SIGA / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C17",
+      "C36",
+      "C38"
+    ],
+    "ruta_continuidad": "Articulación a Contabilidad universitaria; Certificaciones en CONCAR · CONTAMaq · SUNAT",
+    "cursos_representativos": [
+      "Contabilidad básica",
+      "Tributación",
+      "Planillas",
+      "Software contable"
+    ],
+    "salidas_laborales": [
+      "Asistencia contable",
+      "Caja",
+      "Planillas"
+    ],
+    "requisitos": [
+      "Secundaria completa"
+    ]
+  },
+  {
+    "id": "C38",
+    "nombre": "Logística y Operaciones",
+    "tipo": "Programa técnico",
+    "area": "Negocios",
+    "duracion_anios": 3,
+    "duracion_detalle": "3 años (6 ciclos)",
+    "pension_min_soles": 0,
+    "pension_max_soles": 900,
+    "tiene_opcion_publica": true,
+    "riasec": {
+      "R": 4,
+      "I": 5,
+      "A": 1,
+      "S": 3,
+      "E": 6,
+      "C": 9
+    },
+    "grupo_mtpe": "Gestión y Administración",
+    "puestos_proyectados_2026": 5943,
+    "cursos_relacionados": [
+      "Matemática",
+      "Educación para el Trabajo"
+    ],
+    "intereses_afines": [
+      "organizar",
+      "resolver problemas"
+    ],
+    "salario_egresado_min_soles": 1300,
+    "salario_egresado_max_soles": 2500,
+    "salario_fuente": "Mi Carrera MTPE 2024 / INLOG referencia",
+    "demanda_laboral": "Alta",
+    "tendencia_sector": "En alza",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE 2024 / INEI Encuesta Egresados",
+    "tiempo_primer_empleo_ref": "Dato no desagregado en fuentes abiertas (requiere consulta directa en Mi Carrera)",
+    "tiempo_primer_empleo_fuente": "No disponible en fuentes abiertas",
+    "impacto_ia": "Media",
+    "impacto_ia_detalle": "El e-commerce y el puerto de Chancay impulsan la demanda; la coordinación y negociación siguen siendo humanas",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Beca18 (institutos públicos)",
+    "universidades_referencia_publica": [
+      "Institutos públicos regionales"
+    ],
+    "universidades_referencia_privada": [
+      "IDAT",
+      "UTP técnico",
+      "institutos logísticos"
+    ],
+    "disponibilidad_regiones": [
+      "Lima",
+      "Callao",
+      "Arequipa",
+      "Trujillo"
+    ],
+    "modalidad": [
+      "Presencial"
+    ],
+    "instituciones_becas_fuente": "MINEDU SIGA / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C06",
+      "C36",
+      "C20"
+    ],
+    "ruta_continuidad": "Certificaciones en Almacenes · Supply Chain · ERP SAP; articulación a Ing. Industrial",
+    "cursos_representativos": [
+      "Almacenes",
+      "Distribución",
+      "Importaciones/exportaciones",
+      "Control de inventarios"
+    ],
+    "salidas_laborales": [
+      "Almacén",
+      "Despacho",
+      "Compras"
+    ],
+    "requisitos": [
+      "Secundaria completa"
+    ]
+  },
+  {
+    "id": "C39",
+    "nombre": "Marketing Digital y Publicidad",
+    "tipo": "Programa técnico",
+    "area": "Arte y diseño",
+    "duracion_anios": 3,
+    "duracion_detalle": "3 años (6 ciclos)",
+    "pension_min_soles": 350,
+    "pension_max_soles": 1100,
+    "tiene_opcion_publica": false,
+    "riasec": {
+      "R": 1,
+      "I": 4,
+      "A": 9,
+      "S": 5,
+      "E": 8,
+      "C": 4
+    },
+    "grupo_mtpe": "Marketing y Publicidad",
+    "puestos_proyectados_2026": 1314,
+    "cursos_relacionados": [
+      "Comunicación",
+      "Arte y Cultura"
+    ],
+    "intereses_afines": [
+      "redes sociales",
+      "creatividad"
+    ],
+    "salario_egresado_min_soles": 1000,
+    "salario_egresado_max_soles": 2500,
+    "salario_fuente": "Referencial sector / LinkedIn Perú 2024",
+    "demanda_laboral": "Alta",
+    "tendencia_sector": "En alza fuerte",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE (referencial área) / INEI / LinkedIn Perú 2024",
+    "tiempo_primer_empleo_ref": "Dato no desagregado en fuentes abiertas (requiere consulta directa en Mi Carrera)",
+    "tiempo_primer_empleo_fuente": "No disponible en fuentes abiertas",
+    "impacto_ia": "Alta",
+    "impacto_ia_detalle": "La IA genera contenido y campañas básicas; la estrategia creativa y análisis de marca siguen siendo humanos",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Beca18 (institutos privados elegibles)",
+    "universidades_referencia_publica": [
+      "Sin oferta pública sólida"
+    ],
+    "universidades_referencia_privada": [
+      "ISIL",
+      "CIBERTEC",
+      "UPN técnico"
+    ],
+    "disponibilidad_regiones": [
+      "Lima",
+      "Arequipa",
+      "Trujillo"
+    ],
+    "modalidad": [
+      "Presencial",
+      "Virtual"
+    ],
+    "instituciones_becas_fuente": "MINEDU SIGA / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C19",
+      "C26",
+      "C22"
+    ],
+    "ruta_continuidad": "Certificaciones Google Ads · Meta Blueprint · HubSpot; articulación a Marketing universitario",
+    "cursos_representativos": [
+      "Marketing digital",
+      "Redes sociales",
+      "Publicidad",
+      "Google Ads",
+      "Creación de contenido"
+    ],
+    "salidas_laborales": [
+      "Gestión de redes",
+      "Creación de contenido",
+      "Campañas digitales"
+    ],
+    "requisitos": [
+      "Secundaria completa"
+    ]
+  },
+  {
+    "id": "C40",
+    "nombre": "Turismo y Hotelería",
+    "tipo": "Programa técnico",
+    "area": "Servicios",
+    "duracion_anios": 3,
+    "duracion_detalle": "3 años (6 ciclos)",
+    "pension_min_soles": 0,
+    "pension_max_soles": 900,
+    "tiene_opcion_publica": true,
+    "riasec": {
+      "R": 2,
+      "I": 2,
+      "A": 4,
+      "S": 9,
+      "E": 7,
+      "C": 5
+    },
+    "grupo_mtpe": "Hotelería Restaurantes y Gastronomía",
+    "puestos_proyectados_2026": 593,
+    "cursos_relacionados": [
+      "Inglés",
+      "Ciencias Sociales"
+    ],
+    "intereses_afines": [
+      "idiomas",
+      "atender personas",
+      "viajar"
+    ],
+    "salario_egresado_min_soles": 1000,
+    "salario_egresado_max_soles": 2400,
+    "salario_fuente": "Mi Carrera MTPE 2024 (tunorte.pe referencia)",
+    "demanda_laboral": "Media-Alta",
+    "tendencia_sector": "En alza (post-pandemia)",
+    "demanda_tendencia_fuente": "Mi Carrera MTPE 2024 / INEI Encuesta Egresados",
+    "tiempo_primer_empleo_ref": "Dato no desagregado en fuentes abiertas (requiere consulta directa en Mi Carrera)",
+    "tiempo_primer_empleo_fuente": "No disponible en fuentes abiertas",
+    "impacto_ia": "Baja",
+    "impacto_ia_detalle": "El turismo vivencial y la atención personalizada son irreemplazables; guías y gestores turísticos en alta demanda",
+    "impacto_ia_fuente": "WEF Future of Jobs Report 2025 / OCDE (mapeo por categoría ocupacional)",
+    "beca18_elegible": true,
+    "becas_otras": "Beca18 (institutos públicos)",
+    "universidades_referencia_publica": [
+      "CENFOTUR (público)",
+      "institutos públicos regionales"
+    ],
+    "universidades_referencia_privada": [
+      "ISIL",
+      "institutos privados regionales"
+    ],
+    "disponibilidad_regiones": [
+      "Lima",
+      "Cusco",
+      "Arequipa",
+      "Iquitos",
+      "Trujillo",
+      "Puno"
+    ],
+    "modalidad": [
+      "Presencial"
+    ],
+    "instituciones_becas_fuente": "MINEDU SIGA / PRONABEC Beca 18-2025",
+    "carreras_afines_ids": [
+      "C35",
+      "C20",
+      "C22"
+    ],
+    "ruta_continuidad": "Certificaciones en Revenue Management · Inglés para turismo · Guía oficial",
+    "cursos_representativos": [
+      "Gestión hotelera",
+      "Atención al cliente",
+      "Inglés técnico",
+      "Geografía turística",
+      "Gastronomía básica"
+    ],
+    "salidas_laborales": [
+      "Guiado turístico",
+      "Hoteles",
+      "Agencias de viaje"
+    ],
+    "requisitos": [
+      "Secundaria completa",
+      "inglés básico recomendado"
+    ]
+  }
+]

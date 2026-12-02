@@ -1,0 +1,1498 @@
+[
+  {
+    "ciudad": "Lima",
+    "region": "Lima Metropolitana",
+    "institucion": "Universidad Nacional Mayor de San Marcos",
+    "sigla": "UNMSM",
+    "tipo_institucion": "Universidad",
+    "gestion": "Pública",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Tecnología",
+      "Ingeniería",
+      "Salud",
+      "Negocios",
+      "Sociales y comunicación",
+      "Arte y diseño"
+    ]
+  },
+  {
+    "ciudad": "Lima",
+    "region": "Lima Metropolitana",
+    "institucion": "Universidad Nacional de Ingeniería",
+    "sigla": "UNI",
+    "tipo_institucion": "Universidad",
+    "gestion": "Pública",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Tecnología",
+      "Ingeniería",
+      "Arquitectura"
+    ]
+  },
+  {
+    "ciudad": "Lima",
+    "region": "Lima Metropolitana",
+    "institucion": "Universidad Nacional Federico Villarreal",
+    "sigla": "UNFV",
+    "tipo_institucion": "Universidad",
+    "gestion": "Pública",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Tecnología",
+      "Ingeniería",
+      "Salud",
+      "Negocios",
+      "Sociales y comunicación"
+    ]
+  },
+  {
+    "ciudad": "Lima",
+    "region": "Lima Metropolitana",
+    "institucion": "Universidad Nacional Agraria La Molina",
+    "sigla": "UNALM",
+    "tipo_institucion": "Universidad",
+    "gestion": "Pública",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Ingeniería Ambiental",
+      "Nutrición y Dietética"
+    ]
+  },
+  {
+    "ciudad": "Lima",
+    "region": "Lima Metropolitana",
+    "institucion": "Universidad Nacional de Educación Enrique Guzmán y Valle",
+    "sigla": "UNE",
+    "tipo_institucion": "Universidad",
+    "gestion": "Pública",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Educación"
+    ]
+  },
+  {
+    "ciudad": "Lima",
+    "region": "Lima Metropolitana",
+    "institucion": "Pontificia Universidad Católica del Perú",
+    "sigla": "PUCP",
+    "tipo_institucion": "Universidad",
+    "gestion": "Privada",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Tecnología",
+      "Ingeniería",
+      "Negocios",
+      "Sociales y comunicación",
+      "Arte y diseño"
+    ]
+  },
+  {
+    "ciudad": "Lima",
+    "region": "Lima Metropolitana",
+    "institucion": "Universidad Peruana Cayetano Heredia",
+    "sigla": "UPCH",
+    "tipo_institucion": "Universidad",
+    "gestion": "Privada",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Medicina Humana",
+      "Enfermería",
+      "Odontología",
+      "Nutrición y Dietética",
+      "Psicología"
+    ]
+  },
+  {
+    "ciudad": "Lima",
+    "region": "Lima Metropolitana",
+    "institucion": "Universidad Peruana de Ciencias Aplicadas",
+    "sigla": "UPC",
+    "tipo_institucion": "Universidad",
+    "gestion": "Privada",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Tecnología",
+      "Ingeniería",
+      "Salud",
+      "Negocios",
+      "Sociales y comunicación",
+      "Arte y diseño"
+    ]
+  },
+  {
+    "ciudad": "Lima",
+    "region": "Lima Metropolitana",
+    "institucion": "Universidad del Pacífico",
+    "sigla": "UP",
+    "tipo_institucion": "Universidad",
+    "gestion": "Privada",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Administración",
+      "Contabilidad",
+      "Economía",
+      "Negocios Internacionales",
+      "Derecho"
+    ]
+  },
+  {
+    "ciudad": "Lima",
+    "region": "Lima Metropolitana",
+    "institucion": "Universidad de Ingeniería y Tecnología",
+    "sigla": "UTEC",
+    "tipo_institucion": "Universidad",
+    "gestion": "Privada",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Ciencia de Datos",
+      "Ingeniería de Software",
+      "Ingeniería Electrónica",
+      "Ingeniería Industrial",
+      "Ingeniería Civil",
+      "Ingeniería Mecánica",
+      "Ingeniería Ambiental"
+    ]
+  },
+  {
+    "ciudad": "Lima",
+    "region": "Lima Metropolitana",
+    "institucion": "Universidad Tecnológica del Perú",
+    "sigla": "UTP",
+    "tipo_institucion": "Universidad",
+    "gestion": "Privada",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Tecnología",
+      "Ingeniería",
+      "Negocios",
+      "Derecho",
+      "Psicología"
+    ]
+  },
+  {
+    "ciudad": "Lima",
+    "region": "Lima Metropolitana",
+    "institucion": "Universidad San Ignacio de Loyola",
+    "sigla": "USIL",
+    "tipo_institucion": "Universidad",
+    "gestion": "Privada",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Tecnología",
+      "Negocios",
+      "Salud",
+      "Sociales y comunicación",
+      "Arte y diseño"
+    ]
+  },
+  {
+    "ciudad": "Lima",
+    "region": "Lima Metropolitana",
+    "institucion": "TECSUP",
+    "sigla": "TECSUP",
+    "tipo_institucion": "Instituto",
+    "gestion": "Privada",
+    "licenciamiento_fuente": "MINEDU Licenciado",
+    "areas_carreras_confirmadas": [
+      "Desarrollo de Software",
+      "Redes y Computación en la Nube",
+      "Electrónica y Automatización Industrial",
+      "Mecatrónica Automotriz",
+      "Electricidad Industrial"
+    ]
+  },
+  {
+    "ciudad": "Lima",
+    "region": "Lima Metropolitana",
+    "institucion": "CIBERTEC",
+    "sigla": "CIBERTEC",
+    "tipo_institucion": "Instituto",
+    "gestion": "Privada",
+    "licenciamiento_fuente": "MINEDU Licenciado",
+    "areas_carreras_confirmadas": [
+      "Desarrollo de Software",
+      "Redes y Computación en la Nube",
+      "Soporte TI",
+      "Diseño y Desarrollo Web",
+      "Administración",
+      "Contabilidad",
+      "Marketing Digital"
+    ]
+  },
+  {
+    "ciudad": "Lima",
+    "region": "Lima Metropolitana",
+    "institucion": "SENATI",
+    "sigla": "SENATI",
+    "tipo_institucion": "Instituto/Escuela",
+    "gestion": "Privada/Aporte",
+    "licenciamiento_fuente": "Normativa MINEDU",
+    "areas_carreras_confirmadas": [
+      "Desarrollo de Software",
+      "Redes y Computación en la Nube",
+      "Soporte TI",
+      "Electrónica y Automatización Industrial",
+      "Mecatrónica Automotriz",
+      "Electricidad Industrial",
+      "Administración"
+    ]
+  },
+  {
+    "ciudad": "Arequipa",
+    "region": "Arequipa",
+    "institucion": "Universidad Nacional de San Agustín de Arequipa",
+    "sigla": "UNSA",
+    "tipo_institucion": "Universidad",
+    "gestion": "Pública",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Ingeniería Industrial",
+      "Ingeniería de Sistemas",
+      "Ingeniería Ambiental",
+      "Ingeniería Civil",
+      "Ingeniería Mecánica",
+      "Ingeniería Electrónica",
+      "Ingeniería de Minas",
+      "Medicina Humana",
+      "Enfermería",
+      "Psicología",
+      "Administración",
+      "Contabilidad",
+      "Economía",
+      "Marketing"
+    ]
+  },
+  {
+    "ciudad": "Arequipa",
+    "region": "Arequipa",
+    "institucion": "Universidad Católica de Santa María",
+    "sigla": "UCSM",
+    "tipo_institucion": "Universidad",
+    "gestion": "Privada",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Ingeniería de Sistemas",
+      "Ingeniería Industrial",
+      "Ingeniería Civil",
+      "Ingeniería Ambiental",
+      "Medicina Humana",
+      "Odontología",
+      "Enfermería",
+      "Psicología",
+      "Administración",
+      "Contabilidad",
+      "Marketing"
+    ]
+  },
+  {
+    "ciudad": "Arequipa",
+    "region": "Arequipa",
+    "institucion": "Universidad Católica San Pablo",
+    "sigla": "UCSP",
+    "tipo_institucion": "Universidad",
+    "gestion": "Privada",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Ciencia de la Computación",
+      "Ingeniería de Software",
+      "Ingeniería Industrial",
+      "Ingeniería Civil",
+      "Ingeniería Electrónica",
+      "Administración",
+      "Contabilidad"
+    ]
+  },
+  {
+    "ciudad": "Arequipa",
+    "region": "Arequipa",
+    "institucion": "Universidad La Salle",
+    "sigla": "ULaSalle",
+    "tipo_institucion": "Universidad",
+    "gestion": "Privada",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Ingeniería de Software",
+      "Negocios Internacionales"
+    ]
+  },
+  {
+    "ciudad": "Arequipa",
+    "region": "Arequipa",
+    "institucion": "TECSUP Arequipa",
+    "sigla": "TECSUP",
+    "tipo_institucion": "Instituto",
+    "gestion": "Privada",
+    "licenciamiento_fuente": "MINEDU Licenciado",
+    "areas_carreras_confirmadas": [
+      "Desarrollo de Software",
+      "Redes y Computación en la Nube",
+      "Electrónica y Automatización Industrial",
+      "Mecatrónica Automotriz",
+      "Electricidad Industrial"
+    ]
+  },
+  {
+    "ciudad": "Arequipa",
+    "region": "Arequipa",
+    "institucion": "CIBERTEC Arequipa",
+    "sigla": "CIBERTEC",
+    "tipo_institucion": "Instituto",
+    "gestion": "Privada",
+    "licenciamiento_fuente": "MINEDU Licenciado",
+    "areas_carreras_confirmadas": [
+      "Desarrollo de Software",
+      "Redes y Computación en la Nube",
+      "Soporte TI",
+      "Diseño y Desarrollo Web",
+      "Administración",
+      "Contabilidad"
+    ]
+  },
+  {
+    "ciudad": "Arequipa",
+    "region": "Arequipa",
+    "institucion": "SENATI Arequipa",
+    "sigla": "SENATI",
+    "tipo_institucion": "Instituto/Escuela",
+    "gestion": "Privada/Aporte",
+    "licenciamiento_fuente": "Normativa MINEDU",
+    "areas_carreras_confirmadas": [
+      "Electrónica y Automatización Industrial",
+      "Mecatrónica Automotriz",
+      "Electricidad Industrial",
+      "Soporte TI"
+    ]
+  },
+  {
+    "ciudad": "Trujillo",
+    "region": "La Libertad",
+    "institucion": "Universidad Nacional de Trujillo",
+    "sigla": "UNT",
+    "tipo_institucion": "Universidad",
+    "gestion": "Pública",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Ingeniería Industrial",
+      "Ingeniería Civil",
+      "Ingeniería Mecánica",
+      "Ingeniería de Sistemas",
+      "Ingeniería de Minas",
+      "Medicina Humana",
+      "Enfermería",
+      "Administración",
+      "Contabilidad",
+      "Economía",
+      "Derecho",
+      "Educación"
+    ]
+  },
+  {
+    "ciudad": "Trujillo",
+    "region": "La Libertad",
+    "institucion": "Universidad Privada Antenor Orrego",
+    "sigla": "UPAO",
+    "tipo_institucion": "Universidad",
+    "gestion": "Privada",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Ingeniería de Sistemas",
+      "Ingeniería Civil",
+      "Ingeniería Industrial",
+      "Medicina Humana",
+      "Odontología",
+      "Enfermería",
+      "Psicología",
+      "Administración",
+      "Contabilidad",
+      "Economía",
+      "Negocios Internacionales",
+      "Marketing"
+    ]
+  },
+  {
+    "ciudad": "Trujillo",
+    "region": "La Libertad",
+    "institucion": "Universidad Privada del Norte",
+    "sigla": "UPN",
+    "tipo_institucion": "Universidad",
+    "gestion": "Privada",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Ingeniería Industrial",
+      "Ingeniería Civil",
+      "Ingeniería Ambiental",
+      "Ingeniería de Sistemas",
+      "Ingeniería Mecánica",
+      "Enfermería",
+      "Administración",
+      "Negocios Internacionales",
+      "Marketing",
+      "Contabilidad"
+    ]
+  },
+  {
+    "ciudad": "Trujillo",
+    "region": "La Libertad",
+    "institucion": "Universidad César Vallejo",
+    "sigla": "UCV",
+    "tipo_institucion": "Universidad",
+    "gestion": "Privada",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Ingeniería Civil",
+      "Ingeniería de Sistemas",
+      "Ingeniería Industrial",
+      "Ingeniería Ambiental",
+      "Medicina Humana",
+      "Enfermería",
+      "Psicología",
+      "Nutrición y Dietética",
+      "Administración",
+      "Contabilidad",
+      "Marketing",
+      "Negocios Internacionales"
+    ]
+  },
+  {
+    "ciudad": "Trujillo",
+    "region": "La Libertad",
+    "institucion": "TECSUP Trujillo",
+    "sigla": "TECSUP",
+    "tipo_institucion": "Instituto",
+    "gestion": "Privada",
+    "licenciamiento_fuente": "MINEDU Licenciado",
+    "areas_carreras_confirmadas": [
+      "Desarrollo de Software",
+      "Redes y Computación en la Nube",
+      "Electrónica y Automatización Industrial",
+      "Mecatrónica Automotriz",
+      "Electricidad Industrial"
+    ]
+  },
+  {
+    "ciudad": "Trujillo",
+    "region": "La Libertad",
+    "institucion": "CIBERTEC Trujillo",
+    "sigla": "CIBERTEC",
+    "tipo_institucion": "Instituto",
+    "gestion": "Privada",
+    "licenciamiento_fuente": "MINEDU Licenciado",
+    "areas_carreras_confirmadas": [
+      "Desarrollo de Software",
+      "Redes y Computación en la Nube",
+      "Soporte TI",
+      "Diseño y Desarrollo Web",
+      "Administración",
+      "Contabilidad"
+    ]
+  },
+  {
+    "ciudad": "Trujillo",
+    "region": "La Libertad",
+    "institucion": "SENATI La Libertad",
+    "sigla": "SENATI",
+    "tipo_institucion": "Instituto/Escuela",
+    "gestion": "Privada/Aporte",
+    "licenciamiento_fuente": "Normativa MINEDU",
+    "areas_carreras_confirmadas": [
+      "Electrónica y Automatización Industrial",
+      "Mecatrónica Automotriz",
+      "Electricidad Industrial",
+      "Soporte TI"
+    ]
+  },
+  {
+    "ciudad": "Cusco",
+    "region": "Cusco",
+    "institucion": "Universidad Nacional de San Antonio Abad del Cusco",
+    "sigla": "UNSAAC",
+    "tipo_institucion": "Universidad",
+    "gestion": "Pública",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Ingeniería Civil",
+      "Ingeniería de Sistemas",
+      "Ingeniería Mecánica",
+      "Ingeniería de Minas",
+      "Medicina Humana",
+      "Odontología",
+      "Enfermería",
+      "Administración",
+      "Contabilidad",
+      "Economía",
+      "Educación",
+      "Derecho"
+    ]
+  },
+  {
+    "ciudad": "Cusco",
+    "region": "Cusco",
+    "institucion": "Universidad Andina del Cusco",
+    "sigla": "UAC",
+    "tipo_institucion": "Universidad",
+    "gestion": "Privada",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Ingeniería de Sistemas",
+      "Ingeniería Civil",
+      "Ingeniería Industrial",
+      "Ingeniería Ambiental",
+      "Odontología",
+      "Enfermería",
+      "Psicología",
+      "Administración",
+      "Contabilidad",
+      "Economía",
+      "Negocios Internacionales"
+    ]
+  },
+  {
+    "ciudad": "Cusco",
+    "region": "Cusco",
+    "institucion": "Universidad Continental (filial Cusco)",
+    "sigla": "UContinental",
+    "tipo_institucion": "Universidad",
+    "gestion": "Privada",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Ingeniería",
+      "Negocios",
+      "Derecho",
+      "Psicología"
+    ]
+  },
+  {
+    "ciudad": "Cusco",
+    "region": "Cusco",
+    "institucion": "SENATI Cusco",
+    "sigla": "SENATI",
+    "tipo_institucion": "Instituto/Escuela",
+    "gestion": "Privada/Aporte",
+    "licenciamiento_fuente": "Normativa MINEDU",
+    "areas_carreras_confirmadas": [
+      "Mecatrónica Automotriz",
+      "Electricidad Industrial",
+      "Electrónica y Automatización Industrial",
+      "Soporte TI"
+    ]
+  },
+  {
+    "ciudad": "Piura",
+    "region": "Piura",
+    "institucion": "Universidad Nacional de Piura",
+    "sigla": "UNP",
+    "tipo_institucion": "Universidad",
+    "gestion": "Pública",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Ingeniería Industrial",
+      "Ingeniería Civil",
+      "Ingeniería Mecánica",
+      "Ingeniería de Minas",
+      "Medicina Humana",
+      "Enfermería",
+      "Administración",
+      "Contabilidad",
+      "Economía"
+    ]
+  },
+  {
+    "ciudad": "Piura",
+    "region": "Piura",
+    "institucion": "Universidad de Piura",
+    "sigla": "UDEP",
+    "tipo_institucion": "Universidad",
+    "gestion": "Privada",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Ingeniería Industrial",
+      "Ingeniería Civil",
+      "Ingeniería Mecánica",
+      "Medicina Humana",
+      "Administración",
+      "Economía",
+      "Contabilidad",
+      "Negocios Internacionales",
+      "Marketing"
+    ]
+  },
+  {
+    "ciudad": "Piura",
+    "region": "Piura",
+    "institucion": "SENATI Piura",
+    "sigla": "SENATI",
+    "tipo_institucion": "Instituto/Escuela",
+    "gestion": "Privada/Aporte",
+    "licenciamiento_fuente": "Normativa MINEDU",
+    "areas_carreras_confirmadas": [
+      "Electrónica y Automatización Industrial",
+      "Mecatrónica Automotriz",
+      "Electricidad Industrial",
+      "Soporte TI"
+    ]
+  },
+  {
+    "ciudad": "Huancayo",
+    "region": "Junín",
+    "institucion": "Universidad Nacional del Centro del Perú",
+    "sigla": "UNCP",
+    "tipo_institucion": "Universidad",
+    "gestion": "Pública",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Ingeniería Civil",
+      "Ingeniería Industrial",
+      "Ingeniería de Sistemas",
+      "Medicina Humana",
+      "Arquitectura",
+      "Derecho",
+      "Contabilidad",
+      "Administración",
+      "Enfermería",
+      "Educación"
+    ]
+  },
+  {
+    "ciudad": "Huancayo",
+    "region": "Junín",
+    "institucion": "Universidad Continental",
+    "sigla": "UContinental",
+    "tipo_institucion": "Universidad",
+    "gestion": "Privada",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Medicina Humana",
+      "Ingeniería Civil",
+      "Ingeniería Industrial",
+      "Administración",
+      "Negocios Internacionales",
+      "Derecho",
+      "Psicología",
+      "Contabilidad",
+      "Marketing",
+      "Ingeniería de Sistemas"
+    ]
+  },
+  {
+    "ciudad": "Huancayo",
+    "region": "Junín",
+    "institucion": "Universidad Peruana Los Andes",
+    "sigla": "UPLA",
+    "tipo_institucion": "Universidad",
+    "gestion": "Privada",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Medicina Humana",
+      "Odontología",
+      "Psicología",
+      "Ingeniería Civil",
+      "Ingeniería Industrial",
+      "Derecho",
+      "Contabilidad",
+      "Administración"
+    ]
+  },
+  {
+    "ciudad": "Huancayo",
+    "region": "Junín",
+    "institucion": "Universidad Privada de Huancayo Franklin Roosevelt",
+    "sigla": "UPHR",
+    "tipo_institucion": "Universidad",
+    "gestion": "Privada",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Enfermería",
+      "Odontología",
+      "Administración",
+      "Negocios Internacionales",
+      "Derecho",
+      "Psicología"
+    ]
+  },
+  {
+    "ciudad": "Huancayo",
+    "region": "Junín",
+    "institucion": "SENATI Junín",
+    "sigla": "SENATI",
+    "tipo_institucion": "Instituto/Escuela",
+    "gestion": "Privada/Aporte",
+    "licenciamiento_fuente": "Normativa MINEDU",
+    "areas_carreras_confirmadas": [
+      "Mecatrónica Automotriz",
+      "Electricidad Industrial",
+      "Electrónica y Automatización Industrial",
+      "Soporte TI"
+    ]
+  },
+  {
+    "ciudad": "Iquitos",
+    "region": "Loreto",
+    "institucion": "Universidad Nacional de la Amazonía Peruana",
+    "sigla": "UNAP (Iquitos)",
+    "tipo_institucion": "Universidad",
+    "gestion": "Pública",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Medicina Humana",
+      "Derecho",
+      "Ingeniería Civil",
+      "Ingeniería de Sistemas",
+      "Enfermería",
+      "Nutrición y Dietética",
+      "Contabilidad",
+      "Administración",
+      "Turismo y Hotelería"
+    ]
+  },
+  {
+    "ciudad": "Iquitos",
+    "region": "Loreto",
+    "institucion": "Universidad Científica del Perú",
+    "sigla": "UCP",
+    "tipo_institucion": "Universidad",
+    "gestion": "Privada",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Administración",
+      "Contabilidad",
+      "Derecho",
+      "Enfermería",
+      "Odontología",
+      "Turismo y Hotelería",
+      "Ingeniería Ambiental"
+    ]
+  },
+  {
+    "ciudad": "Iquitos",
+    "region": "Loreto",
+    "institucion": "SENATI Loreto",
+    "sigla": "SENATI",
+    "tipo_institucion": "Instituto/Escuela",
+    "gestion": "Privada/Aporte",
+    "licenciamiento_fuente": "Normativa MINEDU",
+    "areas_carreras_confirmadas": [
+      "Mecatrónica Automotriz",
+      "Electricidad Industrial",
+      "Soporte TI"
+    ]
+  },
+  {
+    "ciudad": "Chiclayo",
+    "region": "Lambayeque",
+    "institucion": "Universidad Nacional Pedro Ruiz Gallo",
+    "sigla": "UNPRG",
+    "tipo_institucion": "Universidad",
+    "gestion": "Pública",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Ingeniería Civil",
+      "Derecho",
+      "Economía",
+      "Ingeniería de Sistemas",
+      "Enfermería",
+      "Psicología"
+    ]
+  },
+  {
+    "ciudad": "Chiclayo",
+    "region": "Lambayeque",
+    "institucion": "Universidad Católica Santo Toribio de Mogrovejo",
+    "sigla": "USAT",
+    "tipo_institucion": "Universidad",
+    "gestion": "Privada",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Medicina Humana",
+      "Administración",
+      "Psicología",
+      "Enfermería",
+      "Ingeniería Civil",
+      "Ingeniería Industrial",
+      "Derecho",
+      "Contabilidad",
+      "Turismo y Hotelería"
+    ]
+  },
+  {
+    "ciudad": "Chiclayo",
+    "region": "Lambayeque",
+    "institucion": "Universidad Señor de Sipán",
+    "sigla": "USS",
+    "tipo_institucion": "Universidad",
+    "gestion": "Privada",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Ingeniería Civil",
+      "Ingeniería Mecánica",
+      "Arquitectura",
+      "Psicología",
+      "Administración",
+      "Contabilidad",
+      "Derecho",
+      "Enfermería",
+      "Odontología",
+      "Negocios Internacionales"
+    ]
+  },
+  {
+    "ciudad": "Chiclayo",
+    "region": "Lambayeque",
+    "institucion": "SENATI Lambayeque",
+    "sigla": "SENATI",
+    "tipo_institucion": "Instituto/Escuela",
+    "gestion": "Privada/Aporte",
+    "licenciamiento_fuente": "Normativa MINEDU",
+    "areas_carreras_confirmadas": [
+      "Electrónica y Automatización Industrial",
+      "Mecatrónica Automotriz",
+      "Electricidad Industrial",
+      "Soporte TI"
+    ]
+  },
+  {
+    "ciudad": "Puno",
+    "region": "Puno",
+    "institucion": "Universidad Nacional del Altiplano",
+    "sigla": "UNAP (Puno)",
+    "tipo_institucion": "Universidad",
+    "gestion": "Pública",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Medicina Humana",
+      "Ingeniería Civil",
+      "Arquitectura",
+      "Economía",
+      "Ingeniería de Sistemas",
+      "Derecho",
+      "Contabilidad",
+      "Administración",
+      "Enfermería",
+      "Educación"
+    ]
+  },
+  {
+    "ciudad": "Puno",
+    "region": "Puno",
+    "institucion": "Universidad Peruana Unión (filial Juliaca)",
+    "sigla": "UPeU",
+    "tipo_institucion": "Universidad",
+    "gestion": "Privada",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Ingeniería Civil",
+      "Ingeniería de Sistemas",
+      "Administración",
+      "Contabilidad",
+      "Psicología",
+      "Enfermería",
+      "Nutrición y Dietética",
+      "Educación"
+    ]
+  },
+  {
+    "ciudad": "Puno",
+    "region": "Puno",
+    "institucion": "SENATI Puno",
+    "sigla": "SENATI",
+    "tipo_institucion": "Instituto/Escuela",
+    "gestion": "Privada/Aporte",
+    "licenciamiento_fuente": "Normativa MINEDU",
+    "areas_carreras_confirmadas": [
+      "Mecatrónica Automotriz",
+      "Electricidad Industrial",
+      "Soporte TI"
+    ]
+  },
+  {
+    "ciudad": "Huaraz",
+    "region": "Áncash",
+    "institucion": "Universidad Nacional Santiago Antúnez de Mayolo",
+    "sigla": "UNASAM",
+    "tipo_institucion": "Universidad",
+    "gestion": "Pública",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Ingeniería Civil",
+      "Ingeniería de Minas",
+      "Ingeniería de Sistemas",
+      "Arquitectura",
+      "Derecho",
+      "Enfermería",
+      "Economía",
+      "Administración",
+      "Contabilidad",
+      "Educación"
+    ]
+  },
+  {
+    "ciudad": "Chimbote",
+    "region": "Áncash",
+    "institucion": "Universidad Nacional del Santa",
+    "sigla": "UNS",
+    "tipo_institucion": "Universidad",
+    "gestion": "Pública",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Ingeniería Civil",
+      "Ingeniería de Sistemas",
+      "Enfermería",
+      "Educación",
+      "Derecho"
+    ]
+  },
+  {
+    "ciudad": "Chimbote",
+    "region": "Áncash",
+    "institucion": "Universidad Católica Los Ángeles de Chimbote",
+    "sigla": "ULADECH",
+    "tipo_institucion": "Universidad",
+    "gestion": "Privada",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Derecho",
+      "Contabilidad",
+      "Administración",
+      "Ingeniería Civil",
+      "Ingeniería de Sistemas",
+      "Enfermería",
+      "Psicología",
+      "Educación"
+    ]
+  },
+  {
+    "ciudad": "Huaraz",
+    "region": "Áncash",
+    "institucion": "SENATI Áncash",
+    "sigla": "SENATI",
+    "tipo_institucion": "Instituto/Escuela",
+    "gestion": "Privada/Aporte",
+    "licenciamiento_fuente": "Normativa MINEDU",
+    "areas_carreras_confirmadas": [
+      "Mecatrónica Automotriz",
+      "Electricidad Industrial",
+      "Electrónica y Automatización Industrial",
+      "Soporte TI"
+    ]
+  },
+  {
+    "ciudad": "Cajamarca",
+    "region": "Cajamarca",
+    "institucion": "Universidad Nacional de Cajamarca",
+    "sigla": "UNC",
+    "tipo_institucion": "Universidad",
+    "gestion": "Pública",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Medicina Humana",
+      "Ingeniería Civil",
+      "Derecho",
+      "Ingeniería de Minas",
+      "Enfermería",
+      "Ingeniería de Sistemas",
+      "Contabilidad",
+      "Educación"
+    ]
+  },
+  {
+    "ciudad": "Jaén",
+    "region": "Cajamarca",
+    "institucion": "Universidad Nacional de Jaén",
+    "sigla": "UNJ",
+    "tipo_institucion": "Universidad",
+    "gestion": "Pública",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Ingeniería Civil",
+      "Ingeniería Mecánica",
+      "Administración",
+      "Negocios Internacionales"
+    ]
+  },
+  {
+    "ciudad": "Cajamarca",
+    "region": "Cajamarca",
+    "institucion": "SENATI Cajamarca",
+    "sigla": "SENATI",
+    "tipo_institucion": "Instituto/Escuela",
+    "gestion": "Privada/Aporte",
+    "licenciamiento_fuente": "Normativa MINEDU",
+    "areas_carreras_confirmadas": [
+      "Mecatrónica Automotriz",
+      "Electricidad Industrial",
+      "Soporte TI"
+    ]
+  },
+  {
+    "ciudad": "Tacna",
+    "region": "Tacna",
+    "institucion": "Universidad Nacional Jorge Basadre Grohmann",
+    "sigla": "UNJBG",
+    "tipo_institucion": "Universidad",
+    "gestion": "Pública",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Medicina Humana",
+      "Ingeniería Civil",
+      "Derecho",
+      "Administración",
+      "Contabilidad",
+      "Odontología",
+      "Ingeniería de Sistemas",
+      "Educación"
+    ]
+  },
+  {
+    "ciudad": "Tacna",
+    "region": "Tacna",
+    "institucion": "Universidad Privada de Tacna",
+    "sigla": "UPT",
+    "tipo_institucion": "Universidad",
+    "gestion": "Privada",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Arquitectura",
+      "Derecho",
+      "Ingeniería Civil",
+      "Ingeniería de Sistemas",
+      "Medicina Humana",
+      "Odontología",
+      "Psicología",
+      "Ciencias de la Comunicación",
+      "Negocios Internacionales",
+      "Turismo y Hotelería",
+      "Contabilidad"
+    ]
+  },
+  {
+    "ciudad": "Tacna",
+    "region": "Tacna",
+    "institucion": "SENATI Tacna",
+    "sigla": "SENATI",
+    "tipo_institucion": "Instituto/Escuela",
+    "gestion": "Privada/Aporte",
+    "licenciamiento_fuente": "Normativa MINEDU",
+    "areas_carreras_confirmadas": [
+      "Mecatrónica Automotriz",
+      "Electricidad Industrial",
+      "Soporte TI"
+    ]
+  },
+  {
+    "ciudad": "Ica",
+    "region": "Ica",
+    "institucion": "Universidad Nacional San Luis Gonzaga",
+    "sigla": "UNICA",
+    "tipo_institucion": "Universidad",
+    "gestion": "Pública",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Medicina Humana",
+      "Derecho",
+      "Ingeniería Civil",
+      "Ingeniería Mecánica",
+      "Ingeniería de Minas",
+      "Psicología",
+      "Enfermería",
+      "Administración",
+      "Contabilidad"
+    ]
+  },
+  {
+    "ciudad": "Ica",
+    "region": "Ica",
+    "institucion": "Universidad Autónoma de Ica",
+    "sigla": "UAI",
+    "tipo_institucion": "Universidad",
+    "gestion": "Privada",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Administración",
+      "Negocios Internacionales",
+      "Derecho",
+      "Contabilidad",
+      "Ingeniería de Sistemas",
+      "Psicología",
+      "Enfermería"
+    ]
+  },
+  {
+    "ciudad": "Ica",
+    "region": "Ica",
+    "institucion": "SENATI Ica",
+    "sigla": "SENATI",
+    "tipo_institucion": "Instituto/Escuela",
+    "gestion": "Privada/Aporte",
+    "licenciamiento_fuente": "Normativa MINEDU",
+    "areas_carreras_confirmadas": [
+      "Mecatrónica Automotriz",
+      "Electricidad Industrial",
+      "Electrónica y Automatización Industrial",
+      "Soporte TI"
+    ]
+  },
+  {
+    "ciudad": "Ayacucho",
+    "region": "Ayacucho",
+    "institucion": "Universidad Nacional de San Cristóbal de Huamanga",
+    "sigla": "UNSCH",
+    "tipo_institucion": "Universidad",
+    "gestion": "Pública",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Medicina Humana",
+      "Ingeniería de Minas",
+      "Ingeniería Civil",
+      "Enfermería",
+      "Contabilidad",
+      "Administración",
+      "Economía",
+      "Derecho",
+      "Ciencias de la Comunicación",
+      "Educación",
+      "Trabajo Social"
+    ]
+  },
+  {
+    "ciudad": "Ayacucho",
+    "region": "Ayacucho",
+    "institucion": "Universidad Continental (filial Ayacucho)",
+    "sigla": "UContinental",
+    "tipo_institucion": "Universidad",
+    "gestion": "Privada",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Ingeniería",
+      "Negocios",
+      "Derecho"
+    ]
+  },
+  {
+    "ciudad": "Ayacucho",
+    "region": "Ayacucho",
+    "institucion": "SENATI Ayacucho",
+    "sigla": "SENATI",
+    "tipo_institucion": "Instituto/Escuela",
+    "gestion": "Privada/Aporte",
+    "licenciamiento_fuente": "Normativa MINEDU",
+    "areas_carreras_confirmadas": [
+      "Mecatrónica Automotriz",
+      "Electricidad Industrial",
+      "Soporte TI"
+    ]
+  },
+  {
+    "ciudad": "Huánuco",
+    "region": "Huánuco",
+    "institucion": "Universidad Nacional Hermilio Valdizán",
+    "sigla": "UNHEVAL",
+    "tipo_institucion": "Universidad",
+    "gestion": "Pública",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Medicina Humana",
+      "Ingeniería Civil",
+      "Ingeniería Industrial",
+      "Arquitectura",
+      "Enfermería",
+      "Derecho",
+      "Contabilidad",
+      "Administración",
+      "Economía",
+      "Psicología",
+      "Educación"
+    ]
+  },
+  {
+    "ciudad": "Tingo María",
+    "region": "Huánuco",
+    "institucion": "Universidad Nacional Agraria de la Selva",
+    "sigla": "UNAS",
+    "tipo_institucion": "Universidad",
+    "gestion": "Pública",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Economía",
+      "Contabilidad",
+      "Administración",
+      "Ingeniería Ambiental",
+      "Ingeniería de Sistemas",
+      "Ingeniería Mecánica"
+    ]
+  },
+  {
+    "ciudad": "Huánuco",
+    "region": "Huánuco",
+    "institucion": "Universidad de Huánuco",
+    "sigla": "UDH",
+    "tipo_institucion": "Universidad",
+    "gestion": "Privada",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Derecho",
+      "Enfermería",
+      "Psicología",
+      "Odontología",
+      "Ingeniería Civil",
+      "Ingeniería de Sistemas",
+      "Arquitectura",
+      "Administración",
+      "Contabilidad",
+      "Educación"
+    ]
+  },
+  {
+    "ciudad": "Huánuco",
+    "region": "Huánuco",
+    "institucion": "SENATI Huánuco",
+    "sigla": "SENATI",
+    "tipo_institucion": "Instituto/Escuela",
+    "gestion": "Privada/Aporte",
+    "licenciamiento_fuente": "Normativa MINEDU",
+    "areas_carreras_confirmadas": [
+      "Mecatrónica Automotriz",
+      "Electricidad Industrial",
+      "Soporte TI"
+    ]
+  },
+  {
+    "ciudad": "Pucallpa",
+    "region": "Ucayali",
+    "institucion": "Universidad Nacional de Ucayali",
+    "sigla": "UNU",
+    "tipo_institucion": "Universidad",
+    "gestion": "Pública",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Medicina Humana",
+      "Enfermería",
+      "Ingeniería Ambiental",
+      "Ingeniería Civil",
+      "Ingeniería de Sistemas",
+      "Derecho",
+      "Economía",
+      "Negocios Internacionales",
+      "Administración",
+      "Contabilidad",
+      "Ciencias de la Comunicación",
+      "Psicología",
+      "Educación"
+    ]
+  },
+  {
+    "ciudad": "Pucallpa",
+    "region": "Ucayali",
+    "institucion": "SENATI Ucayali",
+    "sigla": "SENATI",
+    "tipo_institucion": "Instituto/Escuela",
+    "gestion": "Privada/Aporte",
+    "licenciamiento_fuente": "Normativa MINEDU",
+    "areas_carreras_confirmadas": [
+      "Mecatrónica Automotriz",
+      "Electricidad Industrial",
+      "Soporte TI"
+    ]
+  },
+  {
+    "ciudad": "Tarapoto",
+    "region": "San Martín",
+    "institucion": "Universidad Nacional de San Martín",
+    "sigla": "UNSM",
+    "tipo_institucion": "Universidad",
+    "gestion": "Pública",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Medicina Humana",
+      "Ingeniería Civil",
+      "Arquitectura",
+      "Ingeniería de Sistemas",
+      "Administración",
+      "Contabilidad",
+      "Economía",
+      "Derecho",
+      "Educación"
+    ]
+  },
+  {
+    "ciudad": "Moquegua",
+    "region": "Moquegua",
+    "institucion": "Universidad Nacional de Moquegua",
+    "sigla": "UNAM",
+    "tipo_institucion": "Universidad",
+    "gestion": "Pública",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Ingeniería de Minas",
+      "Ingeniería Civil",
+      "Ingeniería Ambiental",
+      "Ingeniería de Sistemas",
+      "Administración",
+      "Contabilidad",
+      "Medicina Humana"
+    ]
+  },
+  {
+    "ciudad": "Moquegua",
+    "region": "Moquegua",
+    "institucion": "Universidad José Carlos Mariátegui",
+    "sigla": "UJCM",
+    "tipo_institucion": "Universidad",
+    "gestion": "Privada",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Derecho",
+      "Ingeniería Civil",
+      "Contabilidad",
+      "Administración",
+      "Educación",
+      "Psicología"
+    ]
+  },
+  {
+    "ciudad": "Moquegua",
+    "region": "Moquegua",
+    "institucion": "SENATI Moquegua",
+    "sigla": "SENATI",
+    "tipo_institucion": "Instituto/Escuela",
+    "gestion": "Privada/Aporte",
+    "licenciamiento_fuente": "Normativa MINEDU",
+    "areas_carreras_confirmadas": [
+      "Mecatrónica Automotriz",
+      "Electricidad Industrial",
+      "Soporte TI"
+    ]
+  },
+  {
+    "ciudad": "Tumbes",
+    "region": "Tumbes",
+    "institucion": "Universidad Nacional de Tumbes",
+    "sigla": "UNTUMBES",
+    "tipo_institucion": "Universidad",
+    "gestion": "Pública",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Ingeniería Ambiental",
+      "Enfermería",
+      "Medicina Humana",
+      "Derecho",
+      "Administración",
+      "Economía",
+      "Educación"
+    ]
+  },
+  {
+    "ciudad": "Tumbes",
+    "region": "Tumbes",
+    "institucion": "SENATI Tumbes",
+    "sigla": "SENATI",
+    "tipo_institucion": "Instituto/Escuela",
+    "gestion": "Privada/Aporte",
+    "licenciamiento_fuente": "Normativa MINEDU",
+    "areas_carreras_confirmadas": [
+      "Mecatrónica Automotriz",
+      "Electricidad Industrial",
+      "Soporte TI"
+    ]
+  },
+  {
+    "ciudad": "Abancay",
+    "region": "Apurímac",
+    "institucion": "Universidad Tecnológica de los Andes",
+    "sigla": "UTEA",
+    "tipo_institucion": "Universidad",
+    "gestion": "Privada",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Ingeniería Civil",
+      "Ingeniería Ambiental",
+      "Ingeniería de Sistemas",
+      "Derecho",
+      "Contabilidad",
+      "Administración",
+      "Turismo y Hotelería",
+      "Gastronomía",
+      "Enfermería",
+      "Odontología",
+      "Educación"
+    ]
+  },
+  {
+    "ciudad": "Andahuaylas",
+    "region": "Apurímac",
+    "institucion": "Universidad Nacional José María Arguedas",
+    "sigla": "UNAJMA",
+    "tipo_institucion": "Universidad",
+    "gestion": "Pública",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Ingeniería Ambiental",
+      "Ingeniería de Sistemas",
+      "Ingeniería Civil",
+      "Administración",
+      "Contabilidad",
+      "Educación",
+      "Enfermería",
+      "Psicología"
+    ]
+  },
+  {
+    "ciudad": "Abancay",
+    "region": "Apurímac",
+    "institucion": "SENATI Apurímac",
+    "sigla": "SENATI",
+    "tipo_institucion": "Instituto/Escuela",
+    "gestion": "Privada/Aporte",
+    "licenciamiento_fuente": "Normativa MINEDU",
+    "areas_carreras_confirmadas": [
+      "Mecatrónica Automotriz",
+      "Electricidad Industrial",
+      "Soporte TI"
+    ]
+  },
+  {
+    "ciudad": "Puerto Maldonado",
+    "region": "Madre de Dios",
+    "institucion": "Universidad Nacional Amazónica de Madre de Dios",
+    "sigla": "UNAMAD",
+    "tipo_institucion": "Universidad",
+    "gestion": "Pública",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Ingeniería Ambiental",
+      "Ingeniería de Minas",
+      "Ingeniería Civil",
+      "Ingeniería de Sistemas",
+      "Turismo y Hotelería",
+      "Administración",
+      "Negocios Internacionales",
+      "Contabilidad",
+      "Derecho",
+      "Educación",
+      "Enfermería",
+      "Medicina Humana"
+    ]
+  },
+  {
+    "ciudad": "Chachapoyas",
+    "region": "Amazonas",
+    "institucion": "Universidad Nacional Toribio Rodríguez de Mendoza",
+    "sigla": "UNTRM",
+    "tipo_institucion": "Universidad",
+    "gestion": "Pública",
+    "licenciamiento_fuente": "SUNEDU Licenciada",
+    "areas_carreras_confirmadas": [
+      "Ingeniería Civil",
+      "Arquitectura",
+      "Ingeniería Ambiental",
+      "Ingeniería de Sistemas",
+      "Ingeniería Mecánica",
+      "Medicina Humana",
+      "Enfermería",
+      "Administración",
+      "Economía",
+      "Contabilidad",
+      "Derecho",
+      "Educación"
+    ]
+  }
+]

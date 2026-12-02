@@ -1,0 +1,272 @@
+[
+  {
+    "id": "P01",
+    "edad": 16,
+    "grado": "5.° de secundaria",
+    "ciudad": "Lima",
+    "intereses": [
+      "tecnología",
+      "programar",
+      "videojuegos"
+    ],
+    "fortalezas": [
+      "lógica",
+      "paciencia"
+    ],
+    "notas": {
+      "Matemática": "AD",
+      "Comunicación": "A",
+      "Ciencia y Tecnología": "A",
+      "Ciencias Sociales": "B",
+      "Inglés": "A",
+      "Arte y Cultura": "B",
+      "Educación para el Trabajo": "B"
+    },
+    "presupuesto_mensual_soles": 800,
+    "preferencia": "carrera corta para trabajar pronto",
+    "preocupacion": "que la universidad sea muy cara"
+  },
+  {
+    "id": "P02",
+    "edad": 15,
+    "grado": "4.° de secundaria",
+    "ciudad": "Arequipa",
+    "intereses": [
+      "salud",
+      "ayudar a personas",
+      "deporte"
+    ],
+    "fortalezas": [
+      "empatía",
+      "constancia"
+    ],
+    "notas": {
+      "Matemática": "B",
+      "Comunicación": "A",
+      "Ciencia y Tecnología": "AD",
+      "Ciencias Sociales": "A",
+      "Inglés": "B",
+      "Arte y Cultura": "B",
+      "Educación para el Trabajo": "A"
+    },
+    "presupuesto_mensual_soles": 1500,
+    "preferencia": "universidad",
+    "preocupacion": "no saber si aguantará una carrera larga"
+  },
+  {
+    "id": "P03",
+    "edad": 17,
+    "grado": "5.° de secundaria",
+    "ciudad": "Trujillo",
+    "intereses": [
+      "dibujar",
+      "diseño",
+      "redes sociales"
+    ],
+    "fortalezas": [
+      "creatividad",
+      "comunicación visual"
+    ],
+    "notas": {
+      "Matemática": "C",
+      "Comunicación": "A",
+      "Ciencia y Tecnología": "B",
+      "Ciencias Sociales": "A",
+      "Inglés": "B",
+      "Arte y Cultura": "AD",
+      "Educación para el Trabajo": "A"
+    },
+    "presupuesto_mensual_soles": 600,
+    "preferencia": "algo creativo con salida laboral",
+    "preocupacion": "que en casa piensen que el arte no da trabajo"
+  },
+  {
+    "id": "P04",
+    "edad": 16,
+    "grado": "5.° de secundaria",
+    "ciudad": "Cusco",
+    "intereses": [
+      "idiomas",
+      "viajar",
+      "atender personas"
+    ],
+    "fortalezas": [
+      "sociabilidad",
+      "inglés"
+    ],
+    "notas": {
+      "Matemática": "B",
+      "Comunicación": "A",
+      "Ciencia y Tecnología": "B",
+      "Ciencias Sociales": "AD",
+      "Inglés": "AD",
+      "Arte y Cultura": "A",
+      "Educación para el Trabajo": "B"
+    },
+    "presupuesto_mensual_soles": 500,
+    "preferencia": "estudiar cerca de casa",
+    "preocupacion": "el costo de mudarse"
+  },
+  {
+    "id": "P05",
+    "edad": 16,
+    "grado": "5.° de secundaria",
+    "ciudad": "Piura",
+    "intereses": [
+      "negocios",
+      "emprender",
+      "liderar"
+    ],
+    "fortalezas": [
+      "organización",
+      "iniciativa"
+    ],
+    "notas": {
+      "Matemática": "A",
+      "Comunicación": "A",
+      "Ciencia y Tecnología": "B",
+      "Ciencias Sociales": "A",
+      "Inglés": "B",
+      "Arte y Cultura": "B",
+      "Educación para el Trabajo": "AD"
+    },
+    "presupuesto_mensual_soles": 1200,
+    "preferencia": "trabajar y estudiar a la vez",
+    "preocupacion": "elegir mal y perder dinero"
+  },
+  {
+    "id": "P06",
+    "edad": 15,
+    "grado": "4.° de secundaria",
+    "ciudad": "Huancayo",
+    "intereses": [
+      "máquinas",
+      "reparar equipos",
+      "autos"
+    ],
+    "fortalezas": [
+      "trabajo manual",
+      "resolver problemas"
+    ],
+    "notas": {
+      "Matemática": "B",
+      "Comunicación": "C",
+      "Ciencia y Tecnología": "B",
+      "Ciencias Sociales": "B",
+      "Inglés": "C",
+      "Arte y Cultura": "B",
+      "Educación para el Trabajo": "AD"
+    },
+    "presupuesto_mensual_soles": 400,
+    "preferencia": "programa técnico",
+    "preocupacion": "que su rendimiento en letras no alcance"
+  },
+  {
+    "id": "P07",
+    "edad": 17,
+    "grado": "5.° de secundaria",
+    "ciudad": "Iquitos",
+    "intereses": [
+      "medio ambiente",
+      "naturaleza",
+      "investigar"
+    ],
+    "fortalezas": [
+      "curiosidad",
+      "observación"
+    ],
+    "notas": {
+      "Matemática": "A",
+      "Comunicación": "A",
+      "Ciencia y Tecnología": "AD",
+      "Ciencias Sociales": "A",
+      "Inglés": "B",
+      "Arte y Cultura": "B",
+      "Educación para el Trabajo": "B"
+    },
+    "presupuesto_mensual_soles": 900,
+    "preferencia": "universidad pública",
+    "preocupacion": "que no haya la carrera en su ciudad"
+  },
+  {
+    "id": "P08",
+    "edad": 16,
+    "grado": "5.° de secundaria",
+    "ciudad": "Chiclayo",
+    "intereses": [
+      "debatir",
+      "leer",
+      "sociedad"
+    ],
+    "fortalezas": [
+      "argumentación",
+      "redacción"
+    ],
+    "notas": {
+      "Matemática": "B",
+      "Comunicación": "AD",
+      "Ciencia y Tecnología": "B",
+      "Ciencias Sociales": "AD",
+      "Inglés": "A",
+      "Arte y Cultura": "B",
+      "Educación para el Trabajo": "B"
+    },
+    "presupuesto_mensual_soles": 1800,
+    "preferencia": "universidad",
+    "preocupacion": "la presión familiar por estudiar medicina"
+  },
+  {
+    "id": "P09",
+    "edad": 17,
+    "grado": "5.° de secundaria",
+    "ciudad": "Puno",
+    "intereses": [
+      "números",
+      "orden",
+      "analizar"
+    ],
+    "fortalezas": [
+      "cálculo",
+      "responsabilidad"
+    ],
+    "notas": {
+      "Matemática": "AD",
+      "Comunicación": "B",
+      "Ciencia y Tecnología": "A",
+      "Ciencias Sociales": "A",
+      "Inglés": "C",
+      "Arte y Cultura": "C",
+      "Educación para el Trabajo": "A"
+    },
+    "presupuesto_mensual_soles": 300,
+    "preferencia": "opción pública o con beca",
+    "preocupacion": "no poder pagar pensión"
+  },
+  {
+    "id": "P10",
+    "edad": 15,
+    "grado": "4.° de secundaria",
+    "ciudad": "Lima",
+    "intereses": [
+      "música",
+      "videos",
+      "varias cosas"
+    ],
+    "fortalezas": [
+      "creatividad",
+      "curiosidad"
+    ],
+    "notas": {
+      "Matemática": "B",
+      "Comunicación": "B",
+      "Ciencia y Tecnología": "B",
+      "Ciencias Sociales": "B",
+      "Inglés": "B",
+      "Arte y Cultura": "A",
+      "Educación para el Trabajo": "B"
+    },
+    "presupuesto_mensual_soles": 1000,
+    "preferencia": "todavía no sabe",
+    "preocupacion": "sentir que todos ya decidieron menos él o ella"
+  }
+]

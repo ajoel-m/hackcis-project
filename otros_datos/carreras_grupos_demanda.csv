@@ -1,0 +1,41 @@
+id_carrera,carrera,nivel_formativo,grupo_mtpe_relacionado,hay_dato_individual,nota
+C01,Ingeniería de Sistemas,Universitario,Sistemas y Cómputo,No,Grupo relacionado no exclusivo
+C02,Ciencia de Datos,Universitario,Sistemas y Cómputo,No,Grupo relacionado no exclusivo
+C03,Ingeniería de Software,Universitario,Sistemas y Cómputo,No,Grupo relacionado no exclusivo
+C04,Ciberseguridad,Universitario,Sistemas y Cómputo,No,Grupo relacionado no exclusivo
+C05,Ingeniería Electrónica,Universitario,Electricidad y Energía,No,Grupo relacionado no exclusivo
+C06,Ingeniería Industrial,Universitario,Industria y Productos Transformados,No,Grupo relacionado no exclusivo
+C07,Ingeniería Civil,Universitario,Construcción e Ingeniería Civil,No,Grupo relacionado no exclusivo
+C08,Ingeniería Mecánica,Universitario,Mecánica y Metalúrgica,No,Grupo relacionado no exclusivo
+C09,Ingeniería Ambiental,Universitario,,No,Sin grupo directo identificado en la tabla resumida
+C10,Ingeniería de Minas,Universitario,Ciencias de la Tierra,No,Grupo relacionado no exclusivo
+C11,Medicina Humana,Universitario,,No,Sin grupo directo identificado en la tabla resumida
+C12,Enfermería,Universitario,,No,La tabla resumida no presenta grupo universitario específico de enfermería
+C13,Psicología,Universitario,,No,Sin grupo directo identificado en la tabla resumida
+C14,Odontología,Universitario,,No,Sin grupo directo identificado en la tabla resumida
+C15,Nutrición y Dietética,Universitario,,No,Sin grupo directo identificado en la tabla resumida
+C16,Administración,Universitario,Gestión y Administración,No,Grupo relacionado no exclusivo
+C17,Contabilidad,Universitario,Contabilidad e Impuestos,No,Grupo relacionado no exclusivo
+C18,Economía,Universitario,Gestión y Administración,No,Asociación orientativa no exclusiva
+C19,Marketing,Universitario,Gestión y Administración,No,Asociación orientativa no exclusiva
+C20,Negocios Internacionales,Universitario,Gestión y Administración,No,Asociación orientativa no exclusiva
+C21,Derecho,Universitario,,No,Sin grupo directo identificado en la tabla resumida
+C22,Ciencias de la Comunicación,Universitario,,No,Sin grupo directo identificado en la tabla resumida
+C23,Educación,Universitario,Otros Programas en Educación,No,Grupo relacionado no exclusivo
+C24,Trabajo Social,Universitario,,No,Sin grupo directo identificado en la tabla resumida
+C25,Arquitectura,Universitario,Construcción e Ingeniería Civil,No,Asociación orientativa no exclusiva
+C26,Diseño Gráfico,Universitario,,No,Sin grupo directo identificado en la tabla resumida
+C27,Desarrollo de Software,Técnico profesional,Sistemas y Cómputo,No,Grupo relacionado no exclusivo
+C28,Redes y Computación en la Nube,Técnico profesional,Sistemas y Cómputo,No,Grupo relacionado no exclusivo
+C29,Soporte de Tecnologías de la Información,Técnico profesional,Sistemas y Cómputo,No,Grupo relacionado no exclusivo
+C30,Diseño y Desarrollo Web,Técnico profesional,Sistemas y Cómputo,No,Grupo relacionado no exclusivo
+C31,Electrónica y Automatización Industrial,Técnico profesional,Electricidad y Energía,No,Grupo relacionado no exclusivo
+C32,Mecatrónica Automotriz,Técnico profesional,Mecánica y Metalúrgica,No,Grupo relacionado no exclusivo
+C33,Electricidad Industrial,Técnico profesional,Electricidad y Energía,No,Grupo relacionado no exclusivo
+C34,Enfermería Técnica,Técnico profesional,Enfermería,No,Grupo relacionado no exclusivo
+C35,Gastronomía,Técnico profesional,Hotelería Restaurantes y Gastronomía,No,Grupo relacionado no exclusivo
+C36,Administración de Empresas,Técnico profesional,Gestión y Administración,No,Grupo relacionado no exclusivo
+C37,Contabilidad,Técnico profesional,Contabilidad e Impuestos,No,Grupo relacionado no exclusivo
+C38,Logística y Operaciones,Técnico profesional,Gestión y Administración,No,Asociación orientativa no exclusiva
+C39,Marketing Digital y Publicidad,Técnico profesional,Marketing y Publicidad,No,Grupo relacionado no exclusivo
+C40,Turismo y Hotelería,Técnico profesional,Hotelería Restaurantes y Gastronomía,No,Grupo relacionado no exclusivo
