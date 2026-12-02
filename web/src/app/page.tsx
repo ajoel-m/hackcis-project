@@ -1,7 +1,7 @@
 "use client";
 
-import { useMemo, useRef, useState } from "react";
-import { X } from "lucide-react";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { Volume2, VolumeX, X } from "lucide-react";
 import carrerasData from "@/data/carreras_maestro.json";
 import institucionesData from "@/data/instituciones_region.json";
 import perfilesData from "@/data/perfiles_prueba.json";
@@ -16,12 +16,26 @@ import type {
   Institution,
   StudentProfile,
 } from "@/lib/types";
-import { BrandIsotype } from "@/components/HandDrawnAssets";
 import { GuidedChat } from "@/components/GuidedChat";
 import { ResultsView } from "@/components/ResultsView";
 import { MinigameDialog } from "@/components/MinigameDialog";
 import { VoiceToggle, speakShort } from "@/components/VoiceControls";
 import { RocketTransition } from "@/components/RocketTransition";
+import {
+  RumboAvatar,
+  RumboMascot,
+  type AppFlowStage,
+} from "@/components/RumboMascot";
+import {
+  setSoundEnabled as applySoundSetting,
+  playClick,
+  playDiscover,
+  playResultsReveal,
+  playRocketLaunch,
+  playToggle,
+  stopAmbientSoundscape,
+  syncAmbientStage,
+} from "@/lib/soundEffects";
 
 const carreras = carrerasData as Career[];
 const instituciones = institucionesData as Institution[];
@@ -29,6 +43,8 @@ const perfilesDemo = perfilesData as StudentProfile[];
 
 export default function HomePage() {
   const [voiceEnabled, setVoiceEnabled] = useState(false);
+  const [soundEnabled, setSoundEnabled] = useState(true);
+  const [chatStage, setChatStage] = useState<AppFlowStage>("step-0-dusk");
   const [viewMode, setViewMode] = useState<"estudiante" | "familia">("estudiante");
   const [activeProfile, setActiveProfile] = useState<StudentProfile | null>(null);
   const [evaluation, setEvaluation] = useState<EvaluationResult | null>(null);
@@ -37,6 +53,44 @@ export default function HomePage() {
   const [minigameCareer, setMinigameCareer] = useState<Career | null>(null);
   const juryDialogRef = useRef<HTMLDialogElement>(null);
 
+  const handleToggleSound = () => {
+    setSoundEnabled((prev) => {
+      const next = !prev;
+      applySoundSetting(next);
+      if (next) playClick();
+      return next;
+    });
+  };
+
+  const currentStage: AppFlowStage = loading
+    ? "loading"
+    : evaluation && activeProfile && explanation
+    ? viewMode === "familia"
+      ? "results-family"
+      : "results-student"
+    : chatStage;
+
+  useEffect(() => {
+    syncAmbientStage(currentStage, soundEnabled);
+
+    if (!soundEnabled) return;
+    const wakeAmbient = () => {
+      syncAmbientStage(currentStage, true);
+    };
+    window.addEventListener("pointerdown", wakeAmbient, { once: true });
+    window.addEventListener("keydown", wakeAmbient, { once: true });
+    return () => {
+      window.removeEventListener("pointerdown", wakeAmbient);
+      window.removeEventListener("keydown", wakeAmbient);
+    };
+  }, [currentStage, soundEnabled]);
+
+  useEffect(() => {
+    return () => {
+      stopAmbientSoundscape();
+    };
+  }, []);
+
   const cities = useMemo(
     () => Array.from(new Set(instituciones.map((i) => i.ciudad))).sort(),
     []
@@ -44,6 +98,7 @@ export default function HomePage() {
 
   const runEvaluation = async (profile: StudentProfile) => {
     setLoading(true);
+    playRocketLaunch();
 
     const evalRes = evaluateProfile(profile, carreras, instituciones);
     const fallback = buildFallbackExplanation(profile, evalRes);
@@ -72,6 +127,7 @@ export default function HomePage() {
     setExplanation(finalExplanation);
     speakShort(finalExplanation.empathyMessage, voiceEnabled);
     setLoading(false);
+    playResultsReveal();
   };
 
   const handleSelectDemo = (profileId: string) => {
@@ -85,11 +141,13 @@ export default function HomePage() {
   const handleSelectAffine = (careerId: string) => {
     const found = carreras.find((c) => c.id === careerId);
     if (found) {
+      playDiscover();
       setMinigameCareer(found);
     }
   };
 
   const handleReset = () => {
+    playClick();
     setActiveProfile(null);
     setEvaluation(null);
     setExplanation(null);
@@ -98,17 +156,30 @@ export default function HomePage() {
   return (
     <div className="min-h-screen flex flex-col">
       <RocketTransition active={loading} />
-      {/* Uncluttered Header: Left Isotype | Center Student/Family Switch | Right Quiet Jury Mode */}
+      {/* Uncluttered Header: Left Rumbo Logo | Center Student/Family Switch | Right Quiet Controls */}
       <header className="w-full px-6 py-5 no-print">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4">
           <button
             type="button"
             onClick={handleReset}
-            className="inline-flex items-center gap-2.5 text-left"
+            className="inline-flex items-center gap-2.5 text-left group"
           >
-            <BrandIsotype />
-            <span className="font-editorial text-lg font-bold text-[#1F2937]">
-              Ruta Vocacional
+            <RumboAvatar
+              mood={
+                currentStage === "results-student" || currentStage === "results-family"
+                  ? "celebrating"
+                  : "happy"
+              }
+              size={40}
+              className="transition-transform group-hover:scale-105"
+            />
+            <span className="leading-tight">
+              <span className="font-editorial text-xl font-bold text-[#1F2937] block">
+                Rumbo
+              </span>
+              <span className="text-[11px] font-semibold tracking-wide text-[#2A9D8F] block">
+                Tu guía vocacional
+              </span>
             </span>
           </button>
 
@@ -120,7 +191,10 @@ export default function HomePage() {
           >
             <button
               type="button"
-              onClick={() => setViewMode("estudiante")}
+              onClick={() => {
+                playToggle(true);
+                setViewMode("estudiante");
+              }}
               className={`rounded-full px-4 py-1.5 transition-colors ${
                 viewMode === "estudiante"
                   ? "bg-[#2A9D8F] text-white"
@@ -131,7 +205,10 @@ export default function HomePage() {
             </button>
             <button
               type="button"
-              onClick={() => setViewMode("familia")}
+              onClick={() => {
+                playToggle(false);
+                setViewMode("familia");
+              }}
               className={`rounded-full px-4 py-1.5 transition-colors ${
                 viewMode === "familia"
                   ? "bg-[#1E40AF] text-white"
@@ -143,7 +220,26 @@ export default function HomePage() {
           </div>
 
           {/* Right Quiet Controls */}
-          <div className="flex items-center gap-4">
+          <div className="flex items-center gap-3">
+            <button
+              type="button"
+              onClick={handleToggleSound}
+              aria-label={soundEnabled ? "Silenciar sonidos" : "Activar sonidos"}
+              className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-medium transition-colors ${
+                soundEnabled
+                  ? "border-[#2A9D8F]/40 bg-[#2A9D8F]/10 text-[#1F2937]"
+                  : "border-[#CBD5E1] bg-white/70 text-[#52606D]"
+              }`}
+            >
+              {soundEnabled ? (
+                <Volume2 className="w-3.5 h-3.5 text-[#2A9D8F]" />
+              ) : (
+                <VolumeX className="w-3.5 h-3.5" />
+              )}
+              <span className="hidden sm:inline">
+                {soundEnabled ? "Sonidos" : "Silencio"}
+              </span>
+            </button>
             <VoiceToggle
               enabled={voiceEnabled}
               onToggle={() => setVoiceEnabled((v) => !v)}
@@ -160,11 +256,12 @@ export default function HomePage() {
       </header>
 
       {/* Main Open Canvas */}
-      <main className="mx-auto w-full max-w-6xl flex-1 px-6 py-4 sm:py-8">
+      <main className="mx-auto w-full max-w-6xl flex-1 px-6 py-2 sm:py-4">
         {!evaluation || !activeProfile || !explanation ? (
           <GuidedChat
             cities={cities}
             voiceEnabled={voiceEnabled}
+            onStageChange={setChatStage}
             onComplete={(profile) => void runEvaluation(profile)}
           />
         ) : (
@@ -181,7 +278,10 @@ export default function HomePage() {
               viewMode={viewMode}
               voiceEnabled={voiceEnabled}
               onReset={handleReset}
-              onPlayMinigame={(c) => setMinigameCareer(c)}
+              onPlayMinigame={(c) => {
+                playDiscover();
+                setMinigameCareer(c);
+              }}
               onSelectAffine={handleSelectAffine}
             />
           </div>
@@ -261,7 +361,17 @@ export default function HomePage() {
       <MinigameDialog
         career={minigameCareer}
         onClose={() => setMinigameCareer(null)}
+        soundEnabled={soundEnabled}
+        onToggleSound={handleToggleSound}
       />
+
+      {!minigameCareer && (
+        <RumboMascot
+          stage={currentStage}
+          soundEnabled={soundEnabled}
+          onToggleSound={handleToggleSound}
+        />
+      )}
     </div>
   );
 }

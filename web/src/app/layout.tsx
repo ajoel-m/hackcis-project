@@ -15,9 +15,9 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Ruta Vocacional · Orientación Educativa",
+  title: "Rumbo · Tu guía vocacional",
   description:
-    "Cuaderno interactivo de orientación educativa y financiera para jóvenes y sus familias.",
+    "Rumbo: cuaderno interactivo de orientación educativa y financiera para jóvenes y sus familias.",
 };
 
 export default function RootLayout({

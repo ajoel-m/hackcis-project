@@ -323,6 +323,54 @@ details:not([open])::details-content {
 }
 
 @media (prefers-reduced-motion: no-preference) {
+  @keyframes rumbo-bob {
+    0%, 100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-4px);
+    }
+  }
+  @keyframes rumbo-float {
+    0%, 100% {
+      transform: translateY(0px) rotate(-1deg);
+    }
+    50% {
+      transform: translateY(-11px) rotate(1.8deg);
+    }
+  }
+  @keyframes rumbo-shadow-pulse {
+    0%, 100% {
+      transform: scaleX(1);
+      opacity: 0.22;
+    }
+    50% {
+      transform: scaleX(0.84);
+      opacity: 0.12;
+    }
+  }
+  @keyframes rumbo-blink {
+    0%, 92%, 100% {
+      transform: scaleY(1);
+    }
+    96% {
+      transform: scaleY(0.15);
+    }
+  }
+  .rumbo-bob {
+    animation: rumbo-bob 3.2s ease-in-out infinite;
+  }
+  .rumbo-float {
+    animation: rumbo-float 3.8s cubic-bezier(0.37, 0, 0.63, 1) infinite;
+  }
+  .rumbo-shadow-pulse {
+    animation: rumbo-shadow-pulse 3.8s cubic-bezier(0.37, 0, 0.63, 1) infinite;
+  }
+  .rumbo-blink {
+    transform-origin: center;
+    transform-box: fill-box;
+    animation: rumbo-blink 4.5s ease-in-out infinite;
+  }
   details::details-content {
     transition: block-size, content-visibility, display;
     transition-duration: 0.26s;

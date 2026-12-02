@@ -9,11 +9,21 @@ import {
   LandingHeroIllustration,
 } from "./HandDrawnAssets";
 import { DictationButton, speakShort } from "./VoiceControls";
+import { RumboAvatar, type AppFlowStage } from "./RumboMascot";
+import {
+  playClick,
+  playFireflySpark,
+  playMascotChirp,
+  playStepAdvance,
+  playStepBack,
+  playToggle,
+} from "@/lib/soundEffects";
 
 interface GuidedChatProps {
   cities: string[];
   voiceEnabled: boolean;
   onComplete: (profile: StudentProfile) => void;
+  onStageChange?: (stage: AppFlowStage) => void;
 }
 
 const INTEREST_CHIPS = [
@@ -116,6 +126,7 @@ export function GuidedChat({
   cities,
   voiceEnabled,
   onComplete,
+  onStageChange,
 }: GuidedChatProps) {
   const [step, setStep] = useState(0);
   const [interests, setInterests] = useState<string[]>([]);
@@ -168,7 +179,11 @@ export function GuidedChat({
       .split(",")
       .map((s) => s.trim())
       .filter(Boolean);
-    setInterests((prev) => Array.from(new Set([...prev, ...parts])));
+    const merged = Array.from(new Set([...interests, ...parts]));
+    if (merged.length > interests.length) {
+      playFireflySpark(merged.length);
+    }
+    setInterests(merged);
     setFreeInterest("");
   };
 
@@ -209,6 +224,19 @@ export function GuidedChat({
   const totalInterests = interests.length + (hasPendingInterest ? 1 : 0);
   const inDusk = step === 0 && totalInterests < 3;
 
+  useEffect(() => {
+    if (!onStageChange) return;
+    if (step === 0) {
+      onStageChange(inDusk ? "step-0-dusk" : "step-0-lit");
+    } else if (step === 1) {
+      onStageChange("step-1");
+    } else if (step === 2) {
+      onStageChange("step-2");
+    } else {
+      onStageChange("step-3");
+    }
+  }, [step, inDusk, onStageChange]);
+
   const clarity = Math.min(
     1,
     step === 0
@@ -224,12 +252,12 @@ export function GuidedChat({
     <div className="relative">
       <FireflySpotlightLayer selectedCount={totalInterests} step={step} />
       <BackgroundChaosLayer clarity={clarity} />
-      <div className="relative z-10 grid grid-cols-1 lg:grid-cols-[340px_1fr] gap-10 lg:gap-14 items-start py-4 sm:py-8">
+      <div className="relative z-10 grid grid-cols-1 lg:grid-cols-[370px_1fr] gap-8 lg:gap-12 items-start py-2 sm:py-3">
         {/* Left Editorial Anchor */}
-        <aside className="space-y-5 lg:sticky lg:top-8">
-          <div className="space-y-3">
+        <aside className="space-y-4 lg:sticky lg:top-4">
+          <div className="space-y-2.5">
             <h2
-              className={`font-editorial text-3xl sm:text-4xl font-bold leading-[1.15] tracking-tight transition-colors duration-700 ${
+              className={`font-editorial text-3xl sm:text-[34px] font-bold leading-[1.12] tracking-tight transition-colors duration-700 ${
                 inDusk ? "text-[#FAF7F2]" : "text-[#1F2937]"
               }`}
             >
@@ -246,11 +274,49 @@ export function GuidedChat({
             </p>
           </div>
 
-          <div className="animate-float-slow">
-            <LandingHeroIllustration clarity={clarity} />
+          {/* Prominent floating Rumbo hero showcase + compact notebook illustration side-by-side */}
+          <div className="flex items-center justify-between gap-3 pt-1">
+            <button
+              type="button"
+              onClick={() => playMascotChirp()}
+              title="Toca a Rumbo"
+              className="group relative flex shrink-0 flex-col items-center focus:outline-none"
+            >
+              <div
+                className={`pointer-events-none absolute -inset-3 rounded-full blur-xl transition-opacity duration-700 ${
+                  inDusk ? "bg-[#2A9D8F]/35 opacity-100" : "bg-[#E9C46A]/25 opacity-75"
+                }`}
+              />
+              <div className="rumbo-float relative z-10">
+                <RumboAvatar
+                  mood={inDusk ? "curious" : "happy"}
+                  size={128}
+                  paused
+                  className="drop-shadow-[0_10px_16px_rgba(31,41,55,0.16)] transition-transform group-hover:scale-105"
+                />
+              </div>
+              <div
+                aria-hidden="true"
+                className="rumbo-shadow-pulse mt-1 h-2 w-18 rounded-full bg-[#1F2937]/25 blur-[2px]"
+              />
+              <span
+                className={`mt-1.5 inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[10px] font-semibold transition-colors ${
+                  inDusk
+                    ? "border-[#E9C46A]/45 bg-[#1E293B]/80 text-[#FAF7F2]"
+                    : "border-[#CBD5E1] bg-white/85 text-[#1F2937]"
+                }`}
+              >
+                <span className="h-1.5 w-1.5 rounded-full bg-[#2A9D8F]" />
+                Rumbo te acompaña
+              </span>
+            </button>
+
+            <div className="animate-float-slow flex-1 max-w-[175px] opacity-90">
+              <LandingHeroIllustration clarity={clarity} />
+            </div>
           </div>
 
-          <div className="flex flex-wrap gap-2 text-[11px] font-semibold text-[#1F2937]">
+          <div className="flex flex-wrap gap-1.5 text-[10px] font-semibold text-[#1F2937]">
             <span className="brush-sage bg-[#FAF7F2]/90">40 carreras y técnicos</span>
             <span className="brush-cobalt bg-[#FAF7F2]/90">26 ciudades</span>
             <span className="brush-terracotta bg-[#FAF7F2]/90">Beca 18 y S/ 0 pública</span>
@@ -297,7 +363,18 @@ export function GuidedChat({
                       <button
                         key={chip}
                         type="button"
-                        onClick={() => toggleItem(chip, setInterests)}
+                        onClick={() => {
+                          const removing = interests.includes(chip);
+                          const nextCount = removing
+                            ? Math.max(0, interests.length - 1)
+                            : interests.length + 1;
+                          if (removing) {
+                            playToggle(false);
+                          } else {
+                            playFireflySpark(nextCount);
+                          }
+                          toggleItem(chip, setInterests);
+                        }}
                         style={
                           inDusk && !active
                             ? { animationDelay: `${(idx % 5) * 0.45}s` }
@@ -366,7 +443,10 @@ export function GuidedChat({
                     <button
                       key={d.id}
                       type="button"
-                      onClick={() => setRoleChoice(d.id)}
+                      onClick={() => {
+                        playToggle(true);
+                        setRoleChoice(d.id);
+                      }}
                       className={`flex items-center gap-3 rounded-lg border px-4 py-3 text-left text-sm font-medium transition-colors ${
                         active
                           ? "border-[#2A9D8F] bg-[#2A9D8F] text-white"
@@ -392,7 +472,10 @@ export function GuidedChat({
                     <button
                       key={d.id}
                       type="button"
-                      onClick={() => setProblemChoice(d.id)}
+                      onClick={() => {
+                        playToggle(true);
+                        setProblemChoice(d.id);
+                      }}
                       className={`rounded-lg border px-4 py-3 text-left text-sm font-medium transition-colors ${
                         active
                           ? "border-[#1E40AF] bg-[#1E40AF] text-white"
@@ -423,6 +506,7 @@ export function GuidedChat({
                       key={subj}
                       type="button"
                       onClick={() => {
+                        playToggle(!active);
                         toggleItem(subj, setStrongSubjects);
                         setHardSubjects((prev) => prev.filter((x) => x !== subj));
                       }}
@@ -451,6 +535,7 @@ export function GuidedChat({
                       key={subj}
                       type="button"
                       onClick={() => {
+                        playToggle(!active);
                         toggleItem(subj, setHardSubjects);
                         setStrongSubjects((prev) => prev.filter((x) => x !== subj));
                       }}
@@ -548,7 +633,10 @@ export function GuidedChat({
                     <button
                       key={chip}
                       type="button"
-                      onClick={() => setPreocupacion(chip)}
+                      onClick={() => {
+                        playClick();
+                        setPreocupacion(chip);
+                      }}
                       className={`organic-pill px-3.5 py-1.5 text-xs font-medium border text-left transition-colors ${
                         active
                           ? "bg-[#E07A5F] text-white border-[#E07A5F]"
@@ -585,7 +673,10 @@ export function GuidedChat({
         <div className="flex items-center justify-between pt-4 border-t border-dashed border-[#CBD5E1]">
           <button
             type="button"
-            onClick={() => setStep((s) => Math.max(0, s - 1))}
+            onClick={() => {
+              playStepBack();
+              setStep((s) => Math.max(0, s - 1));
+            }}
             disabled={step === 0}
             className="text-xs font-medium text-[#52606D] hover:text-[#1F2937] disabled:opacity-30"
           >
@@ -600,6 +691,7 @@ export function GuidedChat({
                 if (step === 0 && hasPendingInterest) {
                   addFreeInterest();
                 }
+                playStepAdvance(step + 1);
                 setStep((s) => s + 1);
               }}
               className="inline-flex items-center gap-2 organic-pill bg-[#1E40AF] px-6 py-2.5 text-xs font-semibold text-white hover:bg-[#1e3a8a] disabled:opacity-40 disabled:cursor-not-allowed"
