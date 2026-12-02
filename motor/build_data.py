@@ -5,7 +5,10 @@ import json
 from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent.parent
-DATA_DIR = BASE_DIR / "data"
+RAW_DIR = BASE_DIR / "datasets" / "raw"
+ENRICHED_DIR = BASE_DIR / "datasets" / "enriched"
+DATA_DIR = BASE_DIR / "datasets" / "processed"
+WEB_DATA_DIR = BASE_DIR / "web" / "src" / "data"
 
 # Calibrated Holland RIASEC vectors (0..10) for each of the 40 careers
 RIASEC_BY_ID: dict[str, dict[str, int]] = {
@@ -63,10 +66,10 @@ def build_datasets() -> None:
     """Merge original and enriched CSVs into normalized JSON files."""
     DATA_DIR.mkdir(parents=True, exist_ok=True)
 
-    orig_path = BASE_DIR / "manantial-carreras.csv"
-    enr_path = BASE_DIR / "manantial-carreras-enriquecido.csv"
-    inst_path = BASE_DIR / "instituciones-por-region.csv"
-    perf_path = BASE_DIR / "manantial-perfiles.csv"
+    orig_path = RAW_DIR / "manantial-carreras.csv"
+    enr_path = ENRICHED_DIR / "manantial-carreras-enriquecido.csv"
+    inst_path = ENRICHED_DIR / "instituciones-por-region.csv"
+    perf_path = RAW_DIR / "manantial-perfiles.csv"
 
     with orig_path.open("r", encoding="utf-8-sig", newline="") as f:
         orig_by_id = {row["id"]: row for row in csv.DictReader(f)}
@@ -75,7 +78,7 @@ def build_datasets() -> None:
         enr_rows = list(csv.DictReader(f))
 
     # Load MTPE EDO 2026 demand by group and career mapping
-    otros_dir = BASE_DIR / "otros_datos"
+    otros_dir = RAW_DIR
     mtpe_demanda: dict[tuple[str, str], int] = {}
     with (otros_dir / "demanda_grupos_mtpe.csv").open("r", encoding="utf-8-sig", newline="") as f:
         for row in csv.DictReader(f):
@@ -214,21 +217,18 @@ def build_datasets() -> None:
                 "url": row["web_oficial"].strip(),
             })
 
-    (DATA_DIR / "carreras_maestro.json").write_text(
-        json.dumps(carreras, ensure_ascii=False, indent=2), encoding="utf-8"
-    )
-    (DATA_DIR / "instituciones_region.json").write_text(
-        json.dumps(instituciones, ensure_ascii=False, indent=2), encoding="utf-8"
-    )
-    (DATA_DIR / "perfiles_prueba.json").write_text(
-        json.dumps(perfiles, ensure_ascii=False, indent=2), encoding="utf-8"
-    )
-    (DATA_DIR / "oferta_sunedu_resumen.json").write_text(
-        json.dumps(sunedu_resumen, ensure_ascii=False, indent=2), encoding="utf-8"
-    )
-    (DATA_DIR / "becas.json").write_text(
-        json.dumps(becas, ensure_ascii=False, indent=2), encoding="utf-8"
-    )
+    outputs = {
+        "carreras_maestro.json": carreras,
+        "instituciones_region.json": instituciones,
+        "perfiles_prueba.json": perfiles,
+        "oferta_sunedu_resumen.json": sunedu_resumen,
+        "becas.json": becas,
+    }
+    WEB_DATA_DIR.mkdir(parents=True, exist_ok=True)
+    for filename, payload in outputs.items():
+        text = json.dumps(payload, ensure_ascii=False, indent=2)
+        (DATA_DIR / filename).write_text(text, encoding="utf-8")
+        (WEB_DATA_DIR / filename).write_text(text, encoding="utf-8")
 
     print(
         f"Generated JSONs: {len(carreras)} carreras, "

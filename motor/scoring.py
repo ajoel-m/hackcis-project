@@ -6,7 +6,7 @@ import unicodedata
 from pathlib import Path
 from typing import Any
 
-DATA_DIR = Path(__file__).resolve().parent.parent / "data"
+DATA_DIR = Path(__file__).resolve().parent.parent / "datasets" / "processed"
 GRADE_POINTS = {"AD": 4.0, "A": 3.0, "B": 2.0, "C": 1.0}
 RIASEC_KEYS = ("R", "I", "A", "S", "E", "C")
 

@@ -3,3 +3,4 @@ web/.next/
 web/.env*
 motor/__pycache__/
 *.log
+AGENTS.md
