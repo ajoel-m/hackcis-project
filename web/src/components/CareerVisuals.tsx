@@ -523,7 +523,10 @@ export function ParallelDualComparison({
                 <p className="text-[11px] text-[#52606D] pl-7">
                   {c.tipo === "Programa técnico" ? "Técnica" : "Universitaria"} ·{" "}
                   {item.instituciones_locales.length > 0
-                    ? item.instituciones_locales.slice(0, 2).map((i) => i.sigla).join(", ")
+                    ? item.instituciones_locales
+                        .slice(0, 2)
+                        .map((i) => i.nombre || i.sigla)
+                        .join(", ")
                     : "Virtual / otra ciudad"}
                 </p>
               </div>

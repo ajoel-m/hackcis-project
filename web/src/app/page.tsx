@@ -50,6 +50,7 @@ export default function HomePage() {
   const [evaluation, setEvaluation] = useState<EvaluationResult | null>(null);
   const [explanation, setExplanation] = useState<ExplainedResult | null>(null);
   const [loading, setLoading] = useState(false);
+  const [aiAvailable, setAiAvailable] = useState<boolean | null>(null);
   const [minigameCareer, setMinigameCareer] = useState<Career | null>(null);
   const juryDialogRef = useRef<HTMLDialogElement>(null);
 
@@ -86,7 +87,17 @@ export default function HomePage() {
   }, [currentStage, soundEnabled]);
 
   useEffect(() => {
+    let active = true;
+    fetch("/api/chat")
+      .then((res) => (res.ok ? res.json() : { aiAvailable: false }))
+      .then((data: { aiAvailable?: boolean }) => {
+        if (active) setAiAvailable(Boolean(data.aiAvailable));
+      })
+      .catch(() => {
+        if (active) setAiAvailable(false);
+      });
     return () => {
+      active = false;
       stopAmbientSoundscape();
     };
   }, []);
@@ -104,21 +115,26 @@ export default function HomePage() {
     const fallback = buildFallbackExplanation(profile, evalRes);
 
     const minDelay = new Promise((resolve) => setTimeout(resolve, 1750));
-    let finalExplanation = fallback;
+    let finalExplanation: ExplainedResult =
+      aiAvailable === false ? { ...fallback, source: "no-api-key" } : fallback;
 
-    try {
-      const [res] = await Promise.all([
-        fetch("/api/chat", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ profile, evaluation: evalRes }),
-        }),
-        minDelay,
-      ]);
-      if (res.ok) {
-        finalExplanation = (await res.json()) as ExplainedResult;
+    if (aiAvailable !== false) {
+      try {
+        const [res] = await Promise.all([
+          fetch("/api/chat", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ profile, evaluation: evalRes }),
+          }),
+          minDelay,
+        ]);
+        if (res.ok) {
+          finalExplanation = (await res.json()) as ExplainedResult;
+        }
+      } catch {
+        await minDelay;
       }
-    } catch {
+    } else {
       await minDelay;
     }
 
@@ -257,6 +273,17 @@ export default function HomePage() {
 
       {/* Main Open Canvas */}
       <main className="mx-auto w-full max-w-6xl flex-1 px-6 py-2 sm:py-4">
+        {aiAvailable === false && !evaluation && (
+          <div
+            role="status"
+            className="mb-3 rounded-xl border border-dashed border-[#D97706]/60 bg-[#E9C46A]/20 px-4 py-2.5 text-xs text-[#1F2937] no-print"
+          >
+            <strong className="font-bold text-[#92400E]">
+              Funcionalidad con IA no disponible:{" "}
+            </strong>
+            El módulo de inteligencia artificial está bloqueado porque no tiene una clave de acceso configurada. Puede continuar usando la evaluación vocacional local.
+          </div>
+        )}
         {!evaluation || !activeProfile || !explanation ? (
           <GuidedChat
             cities={cities}

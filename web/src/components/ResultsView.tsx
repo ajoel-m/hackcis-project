@@ -59,7 +59,7 @@ export function ResultsView({
 
   const primaryInst = activeItem.instituciones_locales[0];
   const instLabel = primaryInst
-    ? `${primaryInst.sigla} (${primaryInst.gestion})`
+    ? `${primaryInst.nombre || primaryInst.sigla} (${primaryInst.gestion})`
     : c.tiene_opcion_publica
     ? c.universidades_referencia_publica[0] || "Universidad Pública"
     : c.universidades_referencia_privada[0] || "Modalidad Virtual";
@@ -77,6 +77,18 @@ export function ResultsView({
 
   return (
     <div className="space-y-10">
+      {explanation.source === "no-api-key" && (
+        <div
+          role="status"
+          className="rounded-xl border border-dashed border-[#D97706]/60 bg-[#E9C46A]/20 px-4 py-3 text-xs text-[#1F2937] no-print"
+        >
+          <strong className="font-bold text-[#92400E]">
+            Funcionalidad con IA no disponible:{" "}
+          </strong>
+          El servicio de inteligencia artificial está deshabilitado porque no cuenta con una clave de acceso configurada. Se muestran los resultados calculados localmente.
+        </div>
+      )}
+
       {/* Subtle top path switcher (no card boxes, editorial underline) */}
       <div className="flex flex-wrap items-end justify-between gap-4 border-b border-dashed border-[#CBD5E1] pb-4 no-print">
         <div role="tablist" aria-label="Caminos recomendados" className="flex flex-wrap gap-6">

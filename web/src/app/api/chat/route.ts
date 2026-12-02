@@ -7,6 +7,11 @@ interface ExplainRequest {
   evaluation: EvaluationResult;
 }
 
+export async function GET() {
+  const aiAvailable = Boolean(process.env.GEMINI_API_KEY?.trim());
+  return NextResponse.json({ aiAvailable });
+}
+
 export async function POST(req: Request) {
   try {
     const body = (await req.json()) as ExplainRequest;
@@ -20,10 +25,13 @@ export async function POST(req: Request) {
     }
 
     const fallback = buildFallbackExplanation(profile, evaluation);
-    const apiKey = process.env.GEMINI_API_KEY;
+    const apiKey = process.env.GEMINI_API_KEY?.trim();
 
     if (!apiKey) {
-      return NextResponse.json(fallback);
+      return NextResponse.json({
+        ...fallback,
+        source: "no-api-key",
+      });
     }
 
     const compactTop3 = evaluation.top3.map((item) => ({
@@ -35,7 +43,7 @@ export async function POST(req: Request) {
       etiqueta_economica: item.etiqueta_economica,
       etiqueta_geografica: item.etiqueta_geografica,
       instituciones_locales: item.instituciones_locales.map(
-        (i) => `${i.sigla} (${i.gestion})`
+        (i) => `${i.nombre || i.sigla} (${i.gestion})`
       ),
       salario_min: item.carrera.salario_egresado_min_soles,
       salario_max: item.carrera.salario_egresado_max_soles,

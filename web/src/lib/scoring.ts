@@ -268,10 +268,7 @@ function scoreGeographic(
       ciudad,
       region: depto,
       institucion: u.universidad,
-      sigla: u.universidad
-        .replace(/Universidad Nacional /i, "UN ")
-        .replace(/Universidad /i, "U. ")
-        .slice(0, 24),
+      sigla: u.universidad,
       tipo_institucion: "Universidad",
       gestion: u.gestion === "Público" ? "Pública" : "Privada",
       licenciamiento_fuente: "SUNEDU 2026",

@@ -4,7 +4,7 @@ export interface ExplainedResult {
   empathyMessage: string;
   careerReasons: Record<string, string>;
   familyNotes: Record<string, string>;
-  source: "gemini" | "fallback";
+  source: "gemini" | "no-api-key" | "fallback";
 }
 
 function buildCareerReason(item: ScoredCareer, perfil: StudentProfile): string {
@@ -15,7 +15,7 @@ function buildCareerReason(item: ScoredCareer, perfil: StudentProfile): string {
     item.instituciones_locales.length > 0
       ? ` Además, cuenta con opciones licenciadas en ${perfil.ciudad} (${item.instituciones_locales
           .slice(0, 2)
-          .map((i) => i.sigla)
+          .map((i) => i.nombre || i.sigla)
           .join(", ")}).`
       : "";
 
